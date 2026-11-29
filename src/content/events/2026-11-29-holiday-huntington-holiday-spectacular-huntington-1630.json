@@ -1,0 +1,25 @@
+{
+  "title": "Holiday Social dance at Huntington Holiday Spectacular",
+  "summary": "An evening of social dancing.",
+  "category": "social-dance",
+  "start": "2026-11-29T16:30",
+  "end": "2026-11-29T17:00",
+  "timezone": "America/New_York",
+  "venueId": "huntington-holiday-spectacular-huntington",
+  "town": "Huntington",
+  "isFree": true,
+  "skillLevel": "all-levels",
+  "infoUrl": "https://huntingtonmatters.com/events/dance-show-elwood-ms-kickline-holiday-spectacular-free-987/?occurrence=2026-11-29",
+  "status": "active",
+  "sourceId": "huntington-matters",
+  "sourceUrl": "https://huntingtonmatters.com/events/dance-show-elwood-ms-kickline-holiday-spectacular-free-987/?occurrence=2026-11-29",
+  "sourceName": "Huntington Matters events",
+  "sourceRef": "event data on the page 2026-11-29",
+  "firstSeen": "2026-11-29",
+  "lastSeen": "2026-11-29",
+  "dancingCues": [
+    "afternoon"
+  ],
+  "confidence": 0.85,
+  "matchKey": "huntington-matters|huntington-holiday-spectacular-huntington||sunday|16:30|social-dance|||2026-11-29|holiday"
+}

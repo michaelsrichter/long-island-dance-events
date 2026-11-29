@@ -1,0 +1,28 @@
+{
+  "title": "Ballroom and Latin social dance with a lesson at First Dance Wedding and Social Dance Studio",
+  "summary": "A group lesson at 7:30 PM, then open social dancing. Dance styles: Ballroom and Latin.",
+  "category": "lesson-party",
+  "danceStyles": [
+    "ballroom",
+    "latin-ballroom"
+  ],
+  "start": "2026-12-11T19:30",
+  "end": "2026-12-11T22:00",
+  "timezone": "America/New_York",
+  "lessonTime": "19:30",
+  "venueId": "first-dance-studio",
+  "town": "Farmingdale",
+  "organizerId": "first-dance-studio",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://www.1st-dance.com",
+  "status": "active",
+  "sourceId": "thedancecalendar",
+  "sourceUrl": "https://www.thedancecalendar.com/_files/ugd/bda0a7_924408ea6fe4454a9ec5d21a0d0049b7.pdf",
+  "sourceName": "The Dance Calendar, December 2026",
+  "sourceRef": "page 15",
+  "firstSeen": "2026-11-29",
+  "lastSeen": "2026-11-29",
+  "confidence": 0.95,
+  "matchKey": "thedancecalendar|first-dance-studio|first-dance-studio|friday|19:30|lesson-party||ballroom+latin-ballroom||2026-12-11",
+  "reviewNotes": "Dance styles come from the organizer, not this listing."
+}

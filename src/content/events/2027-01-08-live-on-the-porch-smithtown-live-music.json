@@ -1,0 +1,21 @@
+{
+  "title": "Women of Rock — with Jill Gioia at Live On The Porch",
+  "summary": "Live music by Women of Rock — with Jill Gioia at Live On The Porch. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-01-08T20:00",
+  "timezone": "America/New_York",
+  "venueId": "live-on-the-porch-smithtown",
+  "town": "Smithtown",
+  "price": 35,
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "live-on-the-porch",
+  "sourceUrl": "https://liveontheporch.com/events/",
+  "sourceName": "Live On The Porch (Smithtown) - show calendar",
+  "sourceRef": "event data on the page 2027-01-08",
+  "firstSeen": "2026-11-29",
+  "lastSeen": "2026-11-29",
+  "confidence": 0.85,
+  "matchKey": "live-on-the-porch|live-on-the-porch-smithtown||friday|20:00|live-music|womenofrockwithjillgioia||2027-01-08",
+  "reviewNotes": "Band or DJ not researched yet: Women of Rock — with Jill Gioia."
+}

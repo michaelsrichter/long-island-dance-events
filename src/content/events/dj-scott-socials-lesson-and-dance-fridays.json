@@ -9,7 +9,7 @@
   "end": "2026-10-02T23:00",
   "timezone": "America/New_York",
   "recurrence": {
-    "rrule": "FREQ=MONTHLY;BYDAY=1FR,3FR;UNTIL=20261120"
+    "rrule": "FREQ=MONTHLY;BYDAY=1FR,3FR;UNTIL=20261218"
   },
   "cadence": "1st and 3rd Fridays of the month",
   "lessonTime": "18:00",
@@ -25,13 +25,13 @@
   "price": 20,
   "priceNotes": "Free lesson included",
   "skillLevel": "all-levels",
-  "status": "past",
+  "status": "active",
   "sourceId": "thedancecalendar",
-  "sourceUrl": "https://www.thedancecalendar.com/_files/ugd/bda0a7_7a210c400603404db2aa73c031d48b7c.pdf",
+  "sourceUrl": "https://www.thedancecalendar.com/_files/ugd/bda0a7_2f09448509904f9f99eb3af851017281.pdf",
   "sourceName": "The Dance Calendar, November 2026",
-  "sourceRef": "pages 16, 20",
+  "sourceRef": "pages 14, 16, 17, 20",
   "firstSeen": "2026-10-03",
-  "lastSeen": "2026-11-22",
+  "lastSeen": "2026-11-29",
   "confidence": 1,
   "matchKey": "thedancecalendar|knights-of-columbus-patchogue|dj-scott-socials|friday|18:00|lesson-party|dj-scott|ballroom||repeat"
 }

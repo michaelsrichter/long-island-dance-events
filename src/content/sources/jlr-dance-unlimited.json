@@ -15,11 +15,11 @@
   "focus": "dance",
   "lastCounts": {
     "found": 29,
-    "kept": 3,
+    "kept": 2,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-11-22T17:23:11.653Z",
+  "lastScraped": "2026-11-29T18:10:49.925Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep with care. Wix sitemap and hidden page data confirm a few Bay Shore dance socials.",

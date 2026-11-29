@@ -8,7 +8,7 @@
   "start": "2026-10-07T19:00",
   "timezone": "America/New_York",
   "recurrence": {
-    "rrule": "FREQ=WEEKLY;BYDAY=WE;UNTIL=20261125"
+    "rrule": "FREQ=WEEKLY;BYDAY=WE;UNTIL=20261230"
   },
   "venueId": "the-studio-by-hill-street",
   "town": "Southampton",
@@ -19,13 +19,13 @@
   "skillLevel": "all-levels",
   "ageGroup": "adults",
   "infoUrl": "https://www.thestudiobyhillstreet.com",
-  "status": "past",
+  "status": "active",
   "sourceId": "thedancecalendar",
-  "sourceUrl": "https://www.thedancecalendar.com/_files/ugd/bda0a7_7a210c400603404db2aa73c031d48b7c.pdf",
-  "sourceName": "The Dance Calendar, November 2026",
-  "sourceRef": "pages 16, 18, 19, 21",
+  "sourceUrl": "https://www.thedancecalendar.com/_files/ugd/bda0a7_924408ea6fe4454a9ec5d21a0d0049b7.pdf",
+  "sourceName": "The Dance Calendar, December 2026",
+  "sourceRef": "pages 13, 15, 16, 18, 19, 21",
   "firstSeen": "2026-10-03",
-  "lastSeen": "2026-11-22",
+  "lastSeen": "2026-11-29",
   "confidence": 0.95,
   "matchKey": "thedancecalendar|the-studio-by-hill-street|the-studio-by-hill-street|wednesday|19:00|class-lesson||latin-ballroom|adults|repeat"
 }

@@ -14,12 +14,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 16,
-    "kept": 4,
+    "found": 18,
+    "kept": 5,
     "needsReview": 0,
     "outOfArea": 5
   },
-  "lastScraped": "2026-11-22T17:24:15.868Z",
+  "lastScraped": "2026-11-29T18:11:52.147Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep as a strong source because it has many future LI public gigs and clear venue details.",

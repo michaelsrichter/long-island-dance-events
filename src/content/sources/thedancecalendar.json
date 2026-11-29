@@ -9,12 +9,12 @@
   "enabled": true,
   "focus": "dance",
   "lastCounts": {
-    "found": 151,
-    "kept": 87,
+    "found": 286,
+    "kept": 166,
     "needsReview": 0,
-    "outOfArea": 64
+    "outOfArea": 120
   },
-  "lastScraped": "2026-11-22T17:26:35.861Z",
+  "lastScraped": "2026-11-29T18:14:08.621Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "url": "https://www.thedancecalendar.com/dance-calendar"

@@ -1,0 +1,26 @@
+{
+  "title": "Holiday live music at Huntington Holiday Spectacular",
+  "summary": "Live music at Huntington Holiday Spectacular. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-11-29T13:30",
+  "end": "2026-11-29T16:00",
+  "timezone": "America/New_York",
+  "venueId": "huntington-holiday-spectacular-huntington",
+  "town": "Huntington",
+  "isFree": true,
+  "skillLevel": "all-levels",
+  "infoUrl": "https://huntingtonmatters.com/events/live-music-wincoma-huntington-holiday-spectacular-free-493/?occurrence=2026-11-29",
+  "status": "active",
+  "sourceId": "huntington-matters",
+  "sourceUrl": "https://huntingtonmatters.com/events/live-music-wincoma-huntington-holiday-spectacular-free-493/?occurrence=2026-11-29",
+  "sourceName": "Huntington Matters events",
+  "sourceRef": "event data on the page 2026-11-29",
+  "firstSeen": "2026-11-29",
+  "lastSeen": "2026-11-29",
+  "dancingCues": [
+    "afternoon"
+  ],
+  "confidence": 0.85,
+  "matchKey": "huntington-matters|huntington-holiday-spectacular-huntington||sunday|13:30|live-music|||2026-11-29|holiday",
+  "reviewNotes": "New venue was added automatically. Check it."
+}

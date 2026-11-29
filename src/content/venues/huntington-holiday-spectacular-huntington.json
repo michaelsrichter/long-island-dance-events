@@ -1,0 +1,11 @@
+{
+  "name": "Huntington Holiday Spectacular",
+  "address": "12 Wall St",
+  "county": "Suffolk",
+  "reviewNotes": "Added automatically from Huntington Matters events. Check the name and address; research the dance floor.",
+  "state": "NY",
+  "town": "Huntington",
+  "latitude": 40.871384,
+  "longitude": -73.427366,
+  "coordinatesSource": "U.S. Census Bureau Geocoder"
+}

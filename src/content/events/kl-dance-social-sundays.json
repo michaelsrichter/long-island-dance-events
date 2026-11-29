@@ -19,7 +19,7 @@
   "organizerId": "kl-dance",
   "price": 20.5,
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "jlr-dance-unlimited",
   "sourceUrl": "https://www.jlrdanceunlimited.com/events/ballroom-dance-social-3",
   "sourceName": "JLR Dance Unlimited (Bay Shore) - events",
@@ -27,5 +27,6 @@
   "firstSeen": "2026-11-08",
   "lastSeen": "2026-11-22",
   "confidence": 0.9,
-  "matchKey": "jlr-dance-unlimited|jlr-dance-unlimited|kl-dance|sunday|19:00|social-dance||ballroom|repeat"
+  "matchKey": "jlr-dance-unlimited|jlr-dance-unlimited|kl-dance|sunday|19:00|social-dance||ballroom|repeat",
+  "reviewNotes": "Hidden automatically because it was not found in the latest jlr-dance-unlimited run on 2026-11-29; it may have been cancelled or moved."
 }

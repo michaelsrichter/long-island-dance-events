@@ -9,14 +9,13 @@
   "enabled": true,
   "focus": "dance",
   "lastCounts": {
-    "found": 55,
-    "kept": 0,
+    "found": 52,
+    "kept": 1,
     "needsReview": 0,
-    "outOfArea": 26
+    "outOfArea": 24
   },
-  "lastMessage": "The adapter found 55 listings but none could be used. The source layout may have changed.",
-  "lastScraped": "2026-11-22T17:26:08.200Z",
-  "lastStatus": "empty",
+  "lastScraped": "2026-11-29T18:13:40.639Z",
+  "lastStatus": "ok",
   "pageUrls": [
     "https://sabaki.dance/events/Levittown"
   ],
