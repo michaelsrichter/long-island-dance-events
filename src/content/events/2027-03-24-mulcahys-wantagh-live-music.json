@@ -1,0 +1,22 @@
+{
+  "title": "Marcy Playground & Wheatus at Mulcahy's",
+  "summary": "Live music by Marcy Playground & Wheatus at Mulcahy's. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-03-24T20:00",
+  "end": "2027-03-24T23:30",
+  "timezone": "America/New_York",
+  "venueId": "mulcahys-wantagh",
+  "town": "Wantagh",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://mulcahyslongisland.com/event/marcy-playground-wheatus/",
+  "status": "active",
+  "sourceId": "mulcahys-wantagh",
+  "sourceUrl": "https://mulcahyslongisland.com/event/marcy-playground-wheatus/",
+  "sourceName": "Mulcahy's (Wantagh) - concerts and dance parties",
+  "sourceRef": "calendar feed 2027-03-24",
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
+  "confidence": 0.85,
+  "matchKey": "mulcahys-wantagh|mulcahys-wantagh||wednesday|20:00|live-music|marcyplaygroundandwheatus||2027-03-24",
+  "reviewNotes": "Band or DJ not researched yet: Marcy Playground & Wheatus."
+}

@@ -9,15 +9,15 @@
   "performerIds": [
     "plan-your-visit"
   ],
+  "price": 21.99,
   "skillLevel": "all-levels",
-  "status": "hidden",
+  "status": "active",
   "sourceId": "amityville-music-hall",
   "sourceUrl": "https://amh.live/",
   "sourceName": "Amityville Music Hall - show list",
   "sourceRef": "events page 2027-01-09",
   "firstSeen": "2026-11-02",
-  "lastSeen": "2026-11-02",
+  "lastSeen": "2026-11-30",
   "confidence": 0.8,
-  "matchKey": "amityville-music-hall|amityville-music-hall-amityville||saturday|21:00|live-music|plan-your-visit||2027-01-09",
-  "reviewNotes": "Hidden automatically because it was not found in the latest amityville-music-hall run on 2026-11-05; it may have been cancelled or moved."
+  "matchKey": "amityville-music-hall|amityville-music-hall-amityville||saturday|21:00|live-music|plan-your-visit||2027-01-09"
 }

@@ -14,11 +14,11 @@
   "focus": "music",
   "lastCounts": {
     "found": 65,
-    "kept": 35,
+    "kept": 34,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-11-26T19:50:58.135Z",
+  "lastScraped": "2026-11-30T23:44:20.015Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep only if the site wants broader live music. It is a concert source, not a social-dance source.",
