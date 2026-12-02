@@ -8,7 +8,7 @@
   "venueId": "prohibition-massapequa-park",
   "town": "Massapequa Park",
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "iraslist",
   "sourceUrl": "https://www.iraslistli.com/",
   "sourceName": "Ira's List calendar",
@@ -17,5 +17,5 @@
   "lastSeen": "2026-11-30",
   "confidence": 0.7,
   "matchKey": "iraslist|2026-12-12|prohibition-massapequa-park|tasty-wave-at-prohibition-12-12-8|2026-12-12|special",
-  "reviewNotes": "Band or DJ not researched yet: TASTY WAVE."
+  "reviewNotes": "Band or DJ not researched yet: TASTY WAVE. Hidden automatically because it was not found in the latest iraslist run on 2026-12-02; it may have been cancelled or moved."
 }
