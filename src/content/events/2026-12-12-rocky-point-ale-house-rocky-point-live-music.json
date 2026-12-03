@@ -8,7 +8,7 @@
   "venueId": "rocky-point-ale-house-rocky-point",
   "town": "Rocky Point",
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "iraslist",
   "sourceUrl": "https://www.iraslistli.com/",
   "sourceName": "Ira's List calendar",
@@ -17,5 +17,5 @@
   "lastSeen": "2026-12-02",
   "confidence": 0.7,
   "matchKey": "iraslist|2026-12-12|rocky-point-ale-house-rocky-point|the-long-island-sound-band-returns-to|2026-12-12|special",
-  "reviewNotes": "Band or DJ not researched yet: The Long Island Sound band."
+  "reviewNotes": "Band or DJ not researched yet: The Long Island Sound band. Hidden automatically because it was not found in the latest iraslist run on 2026-12-03; it may have been cancelled or moved."
 }

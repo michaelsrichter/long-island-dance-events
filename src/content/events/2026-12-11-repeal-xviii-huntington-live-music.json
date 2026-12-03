@@ -8,7 +8,7 @@
   "venueId": "repeal-xviii-huntington",
   "town": "Huntington",
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "iraslist",
   "sourceUrl": "https://www.iraslistli.com/",
   "sourceName": "Ira's List calendar",
@@ -17,5 +17,5 @@
   "lastSeen": "2026-12-02",
   "confidence": 0.7,
   "matchKey": "iraslist|2026-12-11|repeal-xviii-huntington|manno-debut|2026-12-11|special",
-  "reviewNotes": "Band or DJ not researched yet: Manno debut."
+  "reviewNotes": "Band or DJ not researched yet: Manno debut. Hidden automatically because it was not found in the latest iraslist run on 2026-12-03; it may have been cancelled or moved."
 }
