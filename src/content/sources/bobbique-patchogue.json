@@ -13,12 +13,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 11,
-    "kept": 11,
+    "found": 10,
+    "kept": 10,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-11-30T23:44:32.905Z",
+  "lastScraped": "2026-12-04T07:16:20.038Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Patchogue barbecue venue calendar lists live bands and jams most Wednesdays, Fridays, and Saturdays through October.",

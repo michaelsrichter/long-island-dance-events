@@ -1,0 +1,25 @@
+{
+  "title": "Christmas live music at Grace United Methodist Church",
+  "summary": "Live music at Grace United Methodist Church. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-05T14:00",
+  "end": "2026-12-05T14:00",
+  "timezone": "America/New_York",
+  "venueId": "grace-united-methodist-church-lindenhurst",
+  "town": "Lindenhurst",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://ilovebabylon.com/event/concert-of-sacred-christmas-music/",
+  "status": "active",
+  "sourceId": "i-love-babylon",
+  "sourceUrl": "https://ilovebabylon.com/event/concert-of-sacred-christmas-music/",
+  "sourceName": "I Love Babylon events",
+  "sourceRef": "calendar feed 2026-12-05",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "dancingCues": [
+    "afternoon"
+  ],
+  "confidence": 0.85,
+  "matchKey": "i-love-babylon|grace-united-methodist-church-lindenhurst||saturday|14:00|live-music|||2026-12-05|christmas",
+  "reviewNotes": "New venue was added automatically. Check it."
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Second Verse Sound at Daisy's Nashville Lounge (Patchogue)",
+  "summary": "Live music by Second Verse Sound at Daisy's Nashville Lounge (Patchogue). The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-04T19:00",
+  "end": "2026-12-04T23:00",
+  "timezone": "America/New_York",
+  "venueId": "daisys-nashville-lounge-patchogue",
+  "town": "Patchogue",
+  "performerIds": [
+    "second-verse-sound"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://daisysli.com/event/second-verse-sound-2/",
+  "status": "active",
+  "sourceId": "daisys-miller-place",
+  "sourceUrl": "https://daisysli.com/event/second-verse-sound-2/",
+  "sourceName": "Daisy's (Miller Place) - live music calendar",
+  "sourceRef": "calendar feed 2026-12-04",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "confidence": 0.9,
+  "matchKey": "daisys-miller-place|daisys-nashville-lounge-patchogue||friday|19:00|live-music|second-verse-sound||2026-12-04"
+}

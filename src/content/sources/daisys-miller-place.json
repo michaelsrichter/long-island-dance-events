@@ -14,14 +14,13 @@
   "feedUrl": "https://daisysli.com/events/?ical=1",
   "focus": "music",
   "lastCounts": {
-    "found": 0,
-    "kept": 0,
+    "found": 26,
+    "kept": 13,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastMessage": "https://daisysli.com/events/?ical=1 is not a calendar feed (no BEGIN:VCALENDAR). The site may have moved its feed.",
-  "lastScraped": "2026-11-30T23:44:38.848Z",
-  "lastStatus": "error",
+  "lastScraped": "2026-12-04T07:16:25.239Z",
+  "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it. It has many current Long Island events, a feed, and clear dance-floor wording.",
   "url": "https://daisysli.com/calendar/"

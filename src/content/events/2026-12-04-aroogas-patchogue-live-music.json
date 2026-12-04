@@ -1,0 +1,23 @@
+{
+  "title": "Live music at Arooga’s",
+  "summary": "Live music at Arooga’s. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-04T21:00",
+  "end": "2026-12-04T02:00",
+  "timezone": "America/New_York",
+  "venueId": "aroogas-patchogue",
+  "town": "Patchogue",
+  "price": 5,
+  "skillLevel": "all-levels",
+  "infoUrl": "https://outonthetownli.com/event/fireball-fridays/2026-12-04/",
+  "status": "active",
+  "sourceId": "out-on-the-town-li",
+  "sourceUrl": "https://outonthetownli.com/event/fireball-fridays/2026-12-04/",
+  "sourceName": "Out on the Town - Long Island event calendar",
+  "sourceRef": "calendar feed 2026-12-04",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "confidence": 0.85,
+  "matchKey": "out-on-the-town-li|aroogas-patchogue||friday|21:00|live-music|||2026-12-04",
+  "reviewNotes": "New venue was added automatically. Check it."
+}
