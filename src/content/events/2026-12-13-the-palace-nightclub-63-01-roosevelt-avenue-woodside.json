@@ -1,0 +1,28 @@
+{
+  "title": "Salsa social dance at THE PALACE NIGHTCLUB, 63-01 Roosevelt Avenue, woodside, NY 11377, US",
+  "summary": "An evening of Salsa social dancing.",
+  "category": "social-dance",
+  "danceStyles": [
+    "salsa"
+  ],
+  "start": "2026-12-13T01:00",
+  "end": "2026-12-13T07:00",
+  "timezone": "America/New_York",
+  "venueId": "the-palace-nightclub-63-01-roosevelt-avenue-woodside-ny",
+  "town": "Roosevelt",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://sabaki.dance/event/206882a6-c962-4cf6-9f3a-6a401077c1eb",
+  "status": "hidden",
+  "sourceId": "sabaki-dance",
+  "sourceUrl": "https://sabaki.dance/event/206882a6-c962-4cf6-9f3a-6a401077c1eb",
+  "sourceName": "sabaki.dance (Latin dance aggregator) - city pages",
+  "sourceRef": "event data on the page 2026-12-13",
+  "firstSeen": "2026-11-29",
+  "lastSeen": "2026-11-29",
+  "dancingCues": [
+    "afternoon"
+  ],
+  "confidence": 0.4,
+  "matchKey": "sabaki-dance|the-palace-nightclub-63-01-roosevelt-avenue-woodside-ny||sunday|01:00|social-dance||salsa|2026-12-13",
+  "reviewNotes": "New venue was added automatically. Check it. Start time looks wrong (1:00 in the morning). Check the source. Hidden automatically because its confidence score (0.40) is below the 0.60 publishing threshold."
+}

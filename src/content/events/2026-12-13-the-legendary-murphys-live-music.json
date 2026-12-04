@@ -1,0 +1,29 @@
+{
+  "title": "The Legendary Murphys at Shandon Court",
+  "summary": "Live music by The Legendary Murphys at Shandon Court in East Islip. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "live-music",
+  "danceStyles": [
+    "freestyle"
+  ],
+  "start": "2026-12-13T18:00",
+  "end": "2026-12-13T21:00",
+  "timezone": "America/New_York",
+  "venueId": "shandon-court-east-islip",
+  "town": "East Islip",
+  "performerIds": [
+    "the-legendary-murphys"
+  ],
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "dancingCues": [
+    "acoustic"
+  ],
+  "confidence": 0.75,
+  "matchKey": "iraslist|2026-12-13|shandon-court-east-islip|legendary-murphys-duo-play-shandon-court|2026-12-13|special"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Live music at Mulcahy's",
+  "summary": "Live music at Mulcahy's. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-10T20:00",
+  "end": "2026-12-10T23:30",
+  "timezone": "America/New_York",
+  "recurrence": {
+    "rdates": [
+      "2027-03-25"
+    ]
+  },
+  "venueId": "mulcahys-wantagh",
+  "town": "Wantagh",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://mulcahyslongisland.com/event/taking-back-sunday/",
+  "status": "hidden",
+  "sourceId": "mulcahys-wantagh",
+  "sourceUrl": "https://mulcahyslongisland.com/event/taking-back-sunday/",
+  "sourceName": "Mulcahy's (Wantagh) - concerts and dance parties",
+  "sourceRef": "pages 2026, 2027",
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
+  "confidence": 0.85,
+  "matchKey": "mulcahys-wantagh|mulcahys-wantagh||thursday|20:00|live-music|||repeat",
+  "reviewNotes": "Hidden automatically because it was not found in the latest mulcahys-wantagh run on 2026-12-04; it may have been cancelled or moved."
+}

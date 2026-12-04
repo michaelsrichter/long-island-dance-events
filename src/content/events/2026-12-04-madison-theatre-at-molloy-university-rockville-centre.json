@@ -1,0 +1,25 @@
+{
+  "title": "Live music at Madison Theatre at Molloy University",
+  "summary": "Live music at Madison Theatre at Molloy University. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-04T19:00",
+  "end": "2026-12-04T22:00",
+  "timezone": "America/New_York",
+  "venueId": "madison-theatre-at-molloy-university-rockville-centre",
+  "town": "Rockville Centre",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://outonthetownli.com/event/%f0%9f%8e%84%e2%9c%a8-the-rvc-guild-for-the-arts-and-leggz-ltd-dance-present-tchaikovskys-nutcracker-ballet-%e2%9c%a8%f0%9f%8e%84/2026-12-04/",
+  "status": "active",
+  "sourceId": "out-on-the-town-li",
+  "sourceUrl": "https://outonthetownli.com/event/%f0%9f%8e%84%e2%9c%a8-the-rvc-guild-for-the-arts-and-leggz-ltd-dance-present-tchaikovskys-nutcracker-ballet-%e2%9c%a8%f0%9f%8e%84/2026-12-04/",
+  "sourceName": "Out on the Town - Long Island event calendar",
+  "sourceRef": "calendar feed 2026-12-04",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "dancingCues": [
+    "theater"
+  ],
+  "confidence": 0.85,
+  "matchKey": "out-on-the-town-li|madison-theatre-at-molloy-university-rockville-centre||friday|19:00|live-music|||2026-12-04",
+  "reviewNotes": "New venue was added automatically. Check it."
+}

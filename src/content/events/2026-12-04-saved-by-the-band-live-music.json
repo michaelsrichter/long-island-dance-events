@@ -1,0 +1,24 @@
+{
+  "title": "Saved by the Band at Daisy's Nashville Lounge (Miller Place)",
+  "summary": "Live music by Saved by the Band at Daisy's Nashville Lounge (Miller Place). The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-04T20:00",
+  "end": "2026-12-04T23:00",
+  "timezone": "America/New_York",
+  "venueId": "daisys-nashville-lounge-miller-place",
+  "town": "Miller Place",
+  "performerIds": [
+    "saved-by-the-band"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://daisysli.com/event/saved-by-the-band-3/",
+  "status": "active",
+  "sourceId": "daisys-miller-place",
+  "sourceUrl": "https://daisysli.com/event/saved-by-the-band-3/",
+  "sourceName": "Daisy's (Miller Place) - live music calendar",
+  "sourceRef": "calendar feed 2026-12-04",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "confidence": 0.9,
+  "matchKey": "daisys-miller-place|daisys-nashville-lounge-miller-place||friday|20:00|live-music|saved-by-the-band||2026-12-04"
+}

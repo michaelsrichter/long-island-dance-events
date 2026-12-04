@@ -1,6 +1,6 @@
 {
   "title": "Argentine Tango social dance with a lesson at Mirelle's",
-  "summary": "A group lesson with Eran Polat and Adam H., then open social dancing. Dance styles: Argentine Tango. Food is included. Call ahead to confirm.",
+  "summary": "A group lesson with Eran Polat, then open social dancing. Dance styles: Argentine Tango. Food is included. Call ahead to confirm.",
   "category": "lesson-party",
   "danceStyles": [
     "argentine-tango"
@@ -9,25 +9,27 @@
   "end": "2026-10-06T22:30",
   "timezone": "America/New_York",
   "recurrence": {
-    "rrule": "FREQ=WEEKLY;BYDAY=TU;UNTIL=20261124"
+    "rrule": "FREQ=WEEKLY;BYDAY=TU;UNTIL=20261229",
+    "exdates": [
+      "2026-12-15"
+    ]
   },
   "venueId": "mirelles",
   "town": "Westbury",
   "organizerId": "argentine-tango-lovers",
   "instructorIds": [
-    "eran-polat",
-    "adam-h"
+    "eran-polat"
   ],
   "price": 35,
   "skillLevel": "all-levels",
   "infoUrl": "https://www.argentinetangolovers.org",
   "status": "active",
   "sourceId": "thedancecalendar",
-  "sourceUrl": "https://www.thedancecalendar.com/_files/ugd/bda0a7_b4a4dbcacff14843992f6a1b46fa6f07.pdf",
-  "sourceName": "The Dance Calendar, November 2026",
-  "sourceRef": "pages 15, 17, 19, 21",
+  "sourceUrl": "https://www.thedancecalendar.com/_files/ugd/bda0a7_924408ea6fe4454a9ec5d21a0d0049b7.pdf",
+  "sourceName": "The Dance Calendar, December 2026",
+  "sourceRef": "pages 13, 14, 15, 17, 18, 19, 21",
   "firstSeen": "2026-10-03",
-  "lastSeen": "2026-11-01",
+  "lastSeen": "2026-11-29",
   "confidence": 1,
   "matchKey": "thedancecalendar|mirelles|argentine-tango-lovers|tuesday|19:00|lesson-party||argentine-tango||repeat",
   "reviewNotes": "The listing says \"every other tuesday\", so check the date with the organizer."

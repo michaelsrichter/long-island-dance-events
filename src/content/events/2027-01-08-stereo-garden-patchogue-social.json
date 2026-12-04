@@ -1,0 +1,27 @@
+{
+  "title": "Dance party with DJ Jeff Yahney A Night at Studio 54 and The Tramps at Stereo Garden",
+  "summary": "A dance party with DJ Jeff Yahney A Night at Studio 54 and The Tramps at Stereo Garden in Patchogue. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "social-dance",
+  "danceStyles": [
+    "freestyle"
+  ],
+  "start": "2027-01-08T19:00",
+  "end": "2027-01-08T20:00",
+  "timezone": "America/New_York",
+  "venueId": "stereo-garden-patchogue",
+  "town": "Patchogue",
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
+  "dancingCues": [
+    "dj"
+  ],
+  "confidence": 0.7,
+  "matchKey": "iraslist|2027-01-08|stereo-garden-patchogue|dj-jeff-yahney-a-night-at-studio-54-the|2027-01-08|special",
+  "reviewNotes": "Band or DJ not researched yet: DJ Jeff Yahney A Night at Studio 54, The Tramps."
+}

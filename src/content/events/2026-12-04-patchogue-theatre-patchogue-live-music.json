@@ -1,0 +1,25 @@
+{
+  "title": "Act Out Theatre: Into The Woods: Opening Night at Patchogue Theatre for the Performing Arts",
+  "summary": "Live music by Act Out Theatre: Into The Woods: Opening Night at Patchogue Theatre for the Performing Arts. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-04T19:00",
+  "end": "2026-12-04T22:00",
+  "timezone": "America/New_York",
+  "venueId": "patchogue-theatre-patchogue",
+  "town": "Patchogue",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/fc69338ddeabab55423317679ea7108300af4d00",
+  "status": "active",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/fc69338ddeabab55423317679ea7108300af4d00",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-04",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "dancingCues": [
+    "theater"
+  ],
+  "confidence": 0.85,
+  "matchKey": "webtunes-li|patchogue-theatre-patchogue||friday|19:00|live-music|actouttheatreintothewoodsopeningnight||2026-12-04",
+  "reviewNotes": "Band or DJ not researched yet: Act Out Theatre: Into The Woods: Opening Night."
+}

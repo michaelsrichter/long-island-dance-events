@@ -1,0 +1,22 @@
+{
+  "title": "Peter & Nico at Bacaro Italian Tavern",
+  "summary": "Live music by Peter & Nico at Bacaro Italian Tavern. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-04T18:30",
+  "end": "2026-12-04T21:30",
+  "timezone": "America/New_York",
+  "venueId": "bacaro-italian-tavern-massapequa-park",
+  "town": "Massapequa Park",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/e17b6166-dfeb-4520-8bf5-a865f6e74b9a",
+  "status": "active",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/e17b6166-dfeb-4520-8bf5-a865f6e74b9a",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-04",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "confidence": 0.85,
+  "matchKey": "webtunes-li|bacaro-italian-tavern-massapequa-park||friday|18:30|live-music|peterandnico||2026-12-04",
+  "reviewNotes": "Band or DJ not researched yet: Peter & Nico."
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Melrose Avenue at Amityville Music Hall",
+  "summary": "Live music by Melrose Avenue at Amityville Music Hall. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-03-19",
+  "timezone": "America/New_York",
+  "venueId": "amityville-music-hall-amityville",
+  "town": "Amityville",
+  "performerIds": [
+    "melrose-avenue"
+  ],
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "amityville-music-hall",
+  "sourceUrl": "https://amh.live/",
+  "sourceName": "Amityville Music Hall - show list",
+  "sourceRef": "events page 2027-03-19",
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
+  "confidence": 0.6,
+  "matchKey": "amityville-music-hall|amityville-music-hall-amityville||friday|tba|live-music|melrose-avenue||2027-03-19",
+  "reviewNotes": "No start time found."
+}
