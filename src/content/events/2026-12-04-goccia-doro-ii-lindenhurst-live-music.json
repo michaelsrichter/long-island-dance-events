@@ -7,6 +7,9 @@
   "timezone": "America/New_York",
   "venueId": "goccia-doro-ii-lindenhurst",
   "town": "Lindenhurst",
+  "performerIds": [
+    "high-street"
+  ],
   "skillLevel": "all-levels",
   "status": "active",
   "sourceId": "iraslist",
@@ -14,8 +17,7 @@
   "sourceName": "Ira's List calendar",
   "sourceRef": "calendar",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-03",
-  "confidence": 0.7,
-  "matchKey": "iraslist|2026-12-04|goccia-doro-ii-lindenhurst|high-street|2026-12-04|special",
-  "reviewNotes": "Band or DJ not researched yet: High Street."
+  "lastSeen": "2026-12-04",
+  "confidence": 0.75,
+  "matchKey": "iraslist|2026-12-04|goccia-doro-ii-lindenhurst|high-street|2026-12-04|special"
 }
