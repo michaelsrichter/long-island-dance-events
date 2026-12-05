@@ -60,13 +60,13 @@ function args(argv: string[]) {
 
 export function reportMarkdown(r: RunReport): string {
   const lines = [`# Weekly event update: ${r.today}`, '', r.dryRun ? '_Dry run: no files were written._\n' : ''];
-  lines.push('| Source | Result | Listings found | Kept (Long Island) | New | Updated | Unchanged | Ended | Missing | Hidden automatically |');
+  lines.push('| Source | Result | Listings found | Kept (in scope) | New | Updated | Unchanged | Ended | Missing | Hidden automatically |');
   lines.push('| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |');
   for (const s of r.sources) {
     const m = s.merge;
     lines.push(`| ${s.name} | ${s.status === 'ok' ? 'OK' : `**${s.status.toUpperCase()}**`} | ${s.found} | ${s.kept} | ${m?.new ?? 0} | ${m?.updated ?? 0} | ${m?.unchanged ?? 0} | ${m?.expired ?? 0} | ${m?.missing ?? 0} | ${s.hidden.length} |`);
   }
-  lines.push('', 'What the columns mean: **Listings found** = everything in the source. **Kept** = listings in Nassau or Suffolk. **New** = events we had not seen before. **Updated** = events whose details changed. **Ended** = events whose last date has passed. **Missing** = listings that disappeared from current source coverage. **Hidden automatically** = uncertain, missing, or superseded listings kept in the history but not shown on the public site.', '');
+  lines.push('', 'What the columns mean: **Listings found** = everything in the source. **Kept** = listings in Nassau, Suffolk, or a narrowly approved nearby area for that source. **New** = events we had not seen before. **Updated** = events whose details changed. **Ended** = events whose last date has passed. **Missing** = listings that disappeared from current source coverage. **Hidden automatically** = uncertain, missing, or superseded listings kept in the history but not shown on the public site.', '');
   for (const s of r.sources) {
     if (s.message) lines.push(`- **${s.name}:** ${s.message}`);
     if (s.outOfArea.length) lines.push(`- ${s.name}: skipped ${s.outOfArea.reduce((n, o) => n + o.count, 0)} listings outside Long Island (${s.outOfArea.map((o) => `${o.town} ${o.count}`).join(', ')}).`);

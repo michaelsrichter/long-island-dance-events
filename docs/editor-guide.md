@@ -181,7 +181,9 @@ Event statuses: **Listed**, **Past**, **Cancelled** (shown with "Cancelled"), **
 
 **How often** says when the program reads the source (every day, twice a week, weekly, monthly, only in season, or only by hand). **What it lists** tells the site whether everything in the source is a dance (a dance calendar) or whether each listing needs a dancing score (a live-music list).
 
-New sources need a small program (an "adapter") written by a developer, and the owner's approval. Many calendars can share the general calendar-feed (`ical`) and event-page (`jsonld`) adapters: then you only fill in **Feed address**, **Facts to use when a listing leaves them out** and, if needed, the **Only keep** / **Skip** patterns. See the README.
+Newly discovered public sources are safety-checked, matched to an existing reader, tested with the
+real collector and added automatically when all checks pass. No “worth adding” approval is needed.
+Sources that need a new format still need a small program (an "adapter") before automation can accept them. Many calendars can share the general calendar-feed (`ical`) and event-page (`jsonld`) adapters: then you only fill in **Feed address**, **Facts to use when a listing leaves them out** and, if needed, the **Only keep** / **Skip** patterns. See the README.
 
 ## Writing tips
 

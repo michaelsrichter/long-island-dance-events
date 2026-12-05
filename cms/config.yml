@@ -546,6 +546,9 @@ collections:
           - { label: 'Type of event', name: category, widget: select, required: false, options: [social-dance, class-lesson, lesson-party, live-music, festival] }
       - { label: 'Only keep listings matching', name: include, widget: string, required: false, hint: 'Advanced. A pattern (regular expression), for example "swing|lindy". Leave blank to keep everything.' }
       - { label: 'Skip listings matching', name: exclude, widget: string, required: false, hint: 'Advanced. A pattern (regular expression), for example "comedy|trivia".' }
+      - { label: 'Approved nearby towns', name: additionalTowns, widget: list, required: false, hint: 'Advanced. Nearby places this one source may include outside Nassau and Suffolk.' }
+      - { label: 'Show unresearched nearby venue names', name: allowUnresearchedVenueNames, widget: boolean, required: false, default: false, hint: 'For approved nearby dance sources only. Shows the source venue name without adding it to the Long Island venue directory.' }
+      - { label: 'Keep source event titles', name: preserveEventTitles, widget: boolean, required: false, default: false, hint: 'Use when distinct events on the same day would otherwise receive the same generated title.' }
       - label: 'Catalog status'
         name: catalogStatus
         widget: select

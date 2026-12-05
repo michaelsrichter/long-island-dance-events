@@ -1,0 +1,31 @@
+{
+  "name": "This Week in Swing NYC",
+  "url": "https://thisweekinswingnyc.com/",
+  "type": "html",
+  "adapter": "thisweekinswingnyc",
+  "cadence": "weekly",
+  "focus": "dance",
+  "enabled": true,
+  "feedUrl": "https://thisweekinswingnyc.com/feed/",
+  "defaults": {
+    "town": "New York City",
+    "danceStyles": [
+      "lindy-hop"
+    ],
+    "category": "social-dance"
+  },
+  "additionalTowns": [
+    "New York City",
+    "Brooklyn",
+    "Queens",
+    "Bronx",
+    "Staten Island"
+  ],
+  "allowUnresearchedVenueNames": true,
+  "preserveEventTitles": true,
+  "attribution": "Some nearby swing listings come from This Week in Swing NYC. We write our own short summaries and link back to the weekly roundup.",
+  "description": "Selected Lindy Hop, swing, Balboa and blues dances in New York City that are useful to Long Island dancers.",
+  "rateLimitSeconds": 5,
+  "catalogStatus": "verified",
+  "reviewNotes": "Owner-requested nearby NYC source. The public WordPress RSS feed is allowed by robots.txt and avoids the Cloudflare challenge on the visual home page and JSON endpoint."
+}

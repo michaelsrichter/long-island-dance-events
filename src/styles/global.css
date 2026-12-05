@@ -1342,6 +1342,10 @@ h3.day-heading { font-size: 1rem; }
 .source-card { display: grid; gap: 0.4rem; align-content: start; }
 .source-card__name { font-size: 1.15rem; margin: 0; }
 .source-card__host { margin: 0; font-size: 0.92rem; overflow-wrap: anywhere; }
+.update-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--space-4); margin: 0; }
+.update-metrics > div { display: grid; gap: 0.4rem; align-content: start; }
+.update-metrics dt { color: var(--color-text-muted); font-weight: 700; }
+.update-metrics dd { margin: 0; font-size: clamp(1.25rem, 3vw, 1.8rem); font-weight: 800; line-height: 1.2; }
 .source-card__meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; margin: 0.3rem 0 0; }
 .source-card__meta dt { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c-ink-soft); }
 .source-card__meta dd { margin: 0; font-weight: 600; }

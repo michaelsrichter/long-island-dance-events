@@ -28,6 +28,9 @@ costs, and what you (the owner) need to do. Technical details live in
   below. A Copilot session is the helper you call in when something new needs research or a fix,
   not the thing that runs every week.
 - **Is it working?** Yes. See [Is it running?](#is-it-running) for the latest runs.
+- **What visitors can see:** the public [Update status page](https://longisland.dance/updates/) shows
+  the last recorded source check, latest-day additions, source counts, active event records and the
+  time the current site snapshot was built.
 
 ## The picture
 
@@ -37,7 +40,7 @@ flowchart TD
     T1["Timer: every morning,\nMon + Thu, Sunday"] --> C["Collect events\n(ingest-scheduled.yml)"]
     T2["Timer: 1st of the month"] --> D["Find and recheck sources\n(source-discovery.yml)"]
     C --> R1["Read each switched-on source\npublic addresses only, robots.txt first,\nslow and polite"]
-    R1 --> R2["Pull out facts, write our own words,\nmatch venues and bands, skip non-dance\nand off-island items, remove duplicates"]
+    R1 --> R2["Pull out facts, write our own words,\nmatch venues and bands, skip non-dance\nand out-of-scope items, remove duplicates"]
     R2 --> R3["Map pins for new venues\n(Census geocoder, then OpenStreetMap)"]
     R3 --> R4["Check every file\n(npm run check)"]
     R4 --> PR["One rolling pull request\n'Collected events: auto-publish after checks'"]
@@ -117,7 +120,9 @@ The Dance Calendar's PDF, which is set to weekly for that reason) shows up withi
    Center"), a venue file named in the listing is used, but only one in that same town.
 7. **Skip what does not belong:**
    - anything outside Nassau and Suffolk counties (checked against our list of 303 Long Island towns,
-     villages and hamlets);
+     villages and hamlets), except owner-requested nearby sources with an explicit town list. This Week
+     in Swing NYC may add selected events in New York City's five boroughs, but not New Jersey,
+     Connecticut, Westchester or other areas;
    - anything that is not dancing or live music in its own words (trivia, karaoke, comedy, movies,
      fairs, food specials);
    - deadlines ("RSVP by Oct 10"), "no class on" days, and dates whose weekday does not match;
@@ -255,6 +260,10 @@ GitHub secrets (`AGENTMAIL_INBOX`, `AGENTMAIL_API_KEY`), never in the code.
    updates. No "Worth adding" approval is required.
 
 The October 2026 town-by-town search is described in [source-catalog.md](source-catalog.md#town-by-town-search-october-2026).
+This Week in Swing NYC is a deliberate nearby-area exception requested by the owner. Its visual home
+page uses a Cloudflare challenge, so the collector reads the site's public WordPress RSS feed instead.
+That feed is allowed by `robots.txt`, and the collector still applies its normal public-address,
+redirect, delay, date and content checks.
 
 ## What you still do
 

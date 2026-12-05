@@ -227,11 +227,23 @@ test.describe('directory pages link everything together', () => {
   test('the sources page credits every source and explains corrections and takedowns', async ({ pinned: page }) => {
     await page.goto('/sources/');
     await expect(page.getByRole('link', { name: 'The Dance Calendar' })).toHaveAttribute('href', /^https:\/\/www\.thedancecalendar\.com\//);
+    await expect(page.getByRole('link', { name: 'This Week in Swing NYC' })).toHaveAttribute('href', 'https://thisweekinswingnyc.com/');
     await expect(page.getByRole('heading', { name: 'Dance calendars' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Live-music lists' })).toBeVisible();
     await expect(page.locator('#src-music').locator('xpath=..')).toContainText("Ira's List");
+    await expect(page.getByRole('link', { name: 'See the latest update numbers' })).toHaveAttribute('href', '/updates/');
     await expect(page.locator('#corrections')).toContainText('Remove my events');
     await expect(page.locator('#takedown')).toContainText('takedown request');
+  });
+
+  test('the public update page reports current numbers and explains hands-off publishing', async ({ pinned: page }) => {
+    await page.goto('/updates/');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Update status');
+    await expect(page.locator('.update-metrics')).toContainText('Last source check');
+    await expect(page.locator('.update-metrics')).toContainText('New records on the latest data day');
+    await expect(page.locator('.update-metrics')).toContainText('Sources switched on');
+    await expect(page.getByRole('heading', { name: 'What happens automatically' })).toBeVisible();
+    await expect(page.getByText(/do not need approval or a manual pull-request merge/i)).toBeVisible();
   });
 });
 

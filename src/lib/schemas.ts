@@ -468,6 +468,12 @@ export const sourceSchema = z.object({
   /** Keep / drop listings whose title or text matches (case-insensitive regex). */
   include: opt(z.string().max(200)),
   exclude: opt(z.string().max(200)),
+  /** Nearby towns a trusted source may add beyond Nassau and Suffolk (for example selected NYC listings). */
+  additionalTowns: list(z.string().min(2).max(80)),
+  /** Allow a dance source outside Long Island to publish the venue name without a local venue record. */
+  allowUnresearchedVenueNames: z.boolean().default(false),
+  /** Keep a trusted source's event name instead of replacing it with a generic generated title. */
+  preserveEventTitles: z.boolean().default(false),
   /** Catalog status (catalog/sources.json) and why the source is off. */
   catalogStatus: opt(z.enum(SOURCE_CATALOG_STATUSES)),
   permission: opt(

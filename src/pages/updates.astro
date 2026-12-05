@@ -1,0 +1,73 @@
+---
+import { getCollection } from '../lib/collections';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { breadcrumbJsonLd } from '../lib/seo';
+import { buildNow } from '../lib/content';
+
+const [sources, events] = await Promise.all([getCollection('sources'), getCollection('events')]);
+const enabled = sources.filter((source) => source.data.enabled);
+const checked = enabled.filter((source) => source.data.lastScraped);
+const latestCheck = checked.map((source) => source.data.lastScraped!).sort().at(-1);
+const latestDataDay = events.map((event) => event.data.firstSeen).filter(Boolean).sort().at(-1);
+const newOnLatestDay = latestDataDay ? events.filter((event) => event.data.firstSeen === latestDataDay).length : 0;
+const visible = events.filter((event) => event.data.status === 'active').length;
+const healthy = enabled.filter((source) => source.data.lastStatus === 'ok').length;
+const formatter = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'America/New_York',
+  weekday: 'long',
+  month: 'long',
+  day: 'numeric',
+  year: 'numeric',
+  hour: 'numeric',
+  minute: '2-digit',
+});
+const checkedLabel = latestCheck ? formatter.format(new Date(latestCheck)) : 'No collection run recorded yet';
+const builtLabel = formatter.format(buildNow());
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Update status', href: '/updates/' },
+];
+---
+<BaseLayout
+  title="Dance listing update status"
+  description="When Long Island Dance Events last collected listings, how many sources and events it tracks, and how automatic publishing works."
+  pageType="updates"
+  jsonLd={[breadcrumbJsonLd(crumbs, Astro.site!)]}
+>
+  <PageHeader
+    title="Update status"
+    lede="The routine event pipeline runs on a schedule, checks its own work and publishes successful content updates without waiting for a person."
+    crumbs={crumbs}
+  />
+  <div class="container section stack-l prose-wide">
+    <section aria-labelledby="latest-update">
+      <h2 id="latest-update">Latest numbers</h2>
+      <dl class="update-metrics">
+        <div class="panel"><dt>Last source check</dt><dd>{checkedLabel}</dd></div>
+        <div class="panel"><dt>New records on the latest data day</dt><dd>{newOnLatestDay.toLocaleString()}</dd></div>
+        <div class="panel"><dt>Sources switched on</dt><dd>{enabled.length.toLocaleString()} of {sources.length.toLocaleString()}</dd></div>
+        <div class="panel"><dt>Sources whose latest check worked</dt><dd>{healthy.toLocaleString()} of {enabled.length.toLocaleString()}</dd></div>
+        <div class="panel"><dt>Active event records</dt><dd>{visible.toLocaleString()}</dd></div>
+        <div class="panel"><dt>Current site snapshot built</dt><dd>{builtLabel}</dd></div>
+      </dl>
+      {latestDataDay && <p class="muted">“New records” means event files whose first-seen date is {latestDataDay}. A repeating dance counts as one record.</p>}
+    </section>
+
+    <section aria-labelledby="automatic">
+      <h2 id="automatic">What happens automatically</h2>
+      <ol class="steps">
+        <li><strong>Collect:</strong> daily, twice-weekly and weekly jobs read each source on its schedule. A monthly job also searches for safe new public sources.</li>
+        <li><strong>Check:</strong> the exact content commit must pass the repository's type, test, build and link checks. Only files under <code>src/content/</code> can use the unattended publisher.</li>
+        <li><strong>Publish:</strong> the trusted publisher confirms the exact commit, repository, branch and changed paths, merges it automatically, and the hosting workflow updates the site.</li>
+        <li><strong>Recover:</strong> a source that fails stays enabled and retries for 30 days. A success clears the failure streak; 30 continuous days automatically switches the source off without deleting its history.</li>
+      </ol>
+      <p>Routine collection, source onboarding and successful content publishing do not need approval or a manual pull-request merge. Security, robots rules, private-network blocking and takedown requests still fail closed.</p>
+    </section>
+
+    <section aria-labelledby="details">
+      <h2 id="details">See the details</h2>
+      <p><a href="/sources/">Where listings come from</a> shows every active source, its event count and its latest check. The site always links each event back to its source and reminds visitors to check with the organizer before going.</p>
+    </section>
+  </div>
+</BaseLayout>
