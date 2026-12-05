@@ -1,0 +1,22 @@
+{
+  "title": "Radio Active at Sand City South",
+  "summary": "Live music by Radio Active at Sand City South. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-03-13T19:00",
+  "timezone": "America/New_York",
+  "venueId": "sand-city-south-lindenhurst",
+  "town": "Lindenhurst",
+  "performerIds": [
+    "radio-active"
+  ],
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "radio-active",
+  "sourceUrl": "https://radioactiveny.com/",
+  "sourceName": "Radio Active - events calendar",
+  "sourceRef": "events page 2027-03-13",
+  "firstSeen": "2026-11-29",
+  "lastSeen": "2026-11-29",
+  "confidence": 0.8,
+  "matchKey": "radio-active|sand-city-south-lindenhurst||saturday|19:00|live-music|radio-active||2027-03-13"
+}

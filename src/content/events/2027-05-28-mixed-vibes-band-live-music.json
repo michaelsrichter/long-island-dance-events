@@ -1,0 +1,23 @@
+{
+  "title": "Mixed Vibes Band at Daisy's Nashville Lounge (Patchogue)",
+  "summary": "Live music by Mixed Vibes Band at Daisy's Nashville Lounge (Patchogue). The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-05-28",
+  "timezone": "America/New_York",
+  "venueId": "daisys-nashville-lounge-patchogue",
+  "town": "Patchogue",
+  "performerIds": [
+    "mixed-vibes-band"
+  ],
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "mixed-vibes-band",
+  "sourceUrl": "https://bnds.us/fm31j4",
+  "sourceName": "Mixed Vibes Band - live music calendar",
+  "sourceRef": "events page 2027-05-28",
+  "firstSeen": "2026-11-29",
+  "lastSeen": "2026-11-29",
+  "confidence": 0.6,
+  "matchKey": "mixed-vibes-band|daisys-nashville-lounge-patchogue||friday|tba|live-music|mixed-vibes-band||2027-05-28",
+  "reviewNotes": "No start time found."
+}

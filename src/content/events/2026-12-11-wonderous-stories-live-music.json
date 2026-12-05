@@ -1,0 +1,23 @@
+{
+  "title": "Wonderous Stories at The 3rd Rail Bar and Grille",
+  "summary": "Live music by Wonderous Stories at The 3rd Rail Bar and Grille in Bellmore. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "live-music",
+  "start": "2026-12-11T19:00",
+  "end": "2026-12-11T22:15",
+  "timezone": "America/New_York",
+  "venueId": "the-3rd-rail-bar-and-grille-bellmore",
+  "town": "Bellmore",
+  "performerIds": [
+    "wonderous-stories"
+  ],
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-03",
+  "lastSeen": "2026-12-05",
+  "confidence": 0.75,
+  "matchKey": "iraslist|2026-12-11|the-3rd-rail-bar-and-grille-bellmore|kevin-and-kenny-of-wonderous-stories|2026-12-11|special"
+}

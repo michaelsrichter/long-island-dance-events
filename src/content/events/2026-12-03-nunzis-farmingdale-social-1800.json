@@ -1,0 +1,27 @@
+{
+  "title": "Dance party at Nunzi's",
+  "summary": "A dance party at Nunzi's in Farmingdale. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "social-dance",
+  "danceStyles": [
+    "freestyle"
+  ],
+  "start": "2026-12-03T18:00",
+  "end": "2026-12-03T21:00",
+  "timezone": "America/New_York",
+  "venueId": "nunzis-farmingdale",
+  "town": "Farmingdale",
+  "skillLevel": "all-levels",
+  "status": "past",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-03",
+  "lastSeen": "2026-12-03",
+  "dancingCues": [
+    "dj"
+  ],
+  "confidence": 0.75,
+  "matchKey": "iraslist|2026-12-03|nunzis-farmingdale|dj-double-besties-group-holiday-happy|2026-12-03|special",
+  "reviewNotes": "New venue was added automatically. Check it."
+}

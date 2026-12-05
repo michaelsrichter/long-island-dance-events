@@ -1,0 +1,25 @@
+{
+  "title": "Live music at Craft Kitchen and Taphouse",
+  "summary": "Live music at Craft Kitchen and Taphouse. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-04T20:30",
+  "end": "2026-12-04T23:30",
+  "timezone": "America/New_York",
+  "venueId": "craft-kitchen-and-taphouse-lynbrook",
+  "town": "Lynbrook",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://outonthetownli.com/event/live-acoustic-music-at-craft-kitchen-tap-house-2/2026-12-04/",
+  "status": "past",
+  "sourceId": "out-on-the-town-li",
+  "sourceUrl": "https://outonthetownli.com/event/live-acoustic-music-at-craft-kitchen-tap-house-2/2026-12-04/",
+  "sourceName": "Out on the Town - Long Island event calendar",
+  "sourceRef": "calendar feed 2026-12-04",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "dancingCues": [
+    "acoustic"
+  ],
+  "confidence": 0.85,
+  "matchKey": "out-on-the-town-li|craft-kitchen-and-taphouse-lynbrook||friday|20:30|live-music|||2026-12-04",
+  "reviewNotes": "New venue was added automatically. Check it."
+}

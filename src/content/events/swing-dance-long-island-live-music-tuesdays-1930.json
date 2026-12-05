@@ -12,7 +12,10 @@
       "2026-10-13",
       "2026-11-03",
       "2026-11-10",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01",
+      "2026-12-08",
+      "2026-12-22"
     ]
   },
   "lessonTime": "19:30",
@@ -28,11 +31,11 @@
   "infoUrl": "https://www.sdli.org",
   "status": "active",
   "sourceId": "thedancecalendar",
-  "sourceUrl": "https://www.thedancecalendar.com/_files/ugd/bda0a7_b4a4dbcacff14843992f6a1b46fa6f07.pdf",
+  "sourceUrl": "https://www.thedancecalendar.com/_files/ugd/bda0a7_2f09448509904f9f99eb3af851017281.pdf",
   "sourceName": "The Dance Calendar, November 2026",
-  "sourceRef": "pages 15, 17, 21",
+  "sourceRef": "pages 13, 14, 15, 16, 17, 18, 21",
   "firstSeen": "2026-10-29",
-  "lastSeen": "2026-11-01",
+  "lastSeen": "2026-11-29",
   "confidence": 1,
   "matchKey": "thedancecalendar|huntington-moose-lodge|swing-dance-long-island|tuesday|19:30|live-music|east-coast|east-coast-swing||repeat"
 }

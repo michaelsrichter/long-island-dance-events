@@ -1,0 +1,23 @@
+{
+  "title": "Live music at Napper Tandy's Irish Pub",
+  "summary": "Live music at Napper Tandy's Irish Pub. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-04T22:00",
+  "end": "2026-12-04T01:00",
+  "timezone": "America/New_York",
+  "venueId": "napper-tandys-irish-pub-northport",
+  "town": "Northport",
+  "price": 3,
+  "priceMax": 7,
+  "skillLevel": "all-levels",
+  "infoUrl": "https://outonthetownli.com/event/dance-the-night-away-at-napper-tandys/2026-12-04/",
+  "status": "past",
+  "sourceId": "out-on-the-town-li",
+  "sourceUrl": "https://outonthetownli.com/event/dance-the-night-away-at-napper-tandys/2026-12-04/",
+  "sourceName": "Out on the Town - Long Island event calendar",
+  "sourceRef": "calendar feed 2026-12-04",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "confidence": 0.85,
+  "matchKey": "out-on-the-town-li|napper-tandys-irish-pub-northport||friday|22:00|live-music|||2026-12-04"
+}
