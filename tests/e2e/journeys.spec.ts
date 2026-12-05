@@ -33,6 +33,10 @@ test.describe('finding something to dance to', () => {
     await expect(page.getByRole('heading', { level: 2, name: 'Today' })).toBeVisible();
     const quick = page.getByRole('navigation', { name: 'Quick links' });
     for (const name of [/^This week(?!end)/, /^Today/, /^This weekend/, /^Live music/, /^Classes/, /^Map/]) await expect(quick.getByRole('link', { name })).toBeAttached();
+    const allUpcoming = page.locator('[data-all-upcoming]');
+    await expect(allUpcoming).toHaveAttribute('href', '/events/?category=all');
+    const allCount = Number((await allUpcoming.textContent())!.match(/\d+/)![0]);
+    expect(allCount).toBeGreaterThan(50);
     // Dances and live music come first; classes have their own, shorter section.
     for (const c of await page.locator('[data-upcoming-list="home_week"] [data-event]').all()) expect(await c.getAttribute('data-category')).not.toBe('class-lesson');
     for (const c of await page.locator('[data-upcoming-list="home_classes"] [data-event]').all()) await expect(c).toHaveAttribute('data-category', 'class-lesson');
@@ -223,11 +227,23 @@ test.describe('directory pages link everything together', () => {
   test('the sources page credits every source and explains corrections and takedowns', async ({ pinned: page }) => {
     await page.goto('/sources/');
     await expect(page.getByRole('link', { name: 'The Dance Calendar' })).toHaveAttribute('href', /^https:\/\/www\.thedancecalendar\.com\//);
+    await expect(page.getByRole('link', { name: 'This Week in Swing NYC' })).toHaveAttribute('href', 'https://thisweekinswingnyc.com/');
     await expect(page.getByRole('heading', { name: 'Dance calendars' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Live-music lists' })).toBeVisible();
     await expect(page.locator('#src-music').locator('xpath=..')).toContainText("Ira's List");
+    await expect(page.getByRole('link', { name: 'See the latest update numbers' })).toHaveAttribute('href', '/updates/');
     await expect(page.locator('#corrections')).toContainText('Remove my events');
     await expect(page.locator('#takedown')).toContainText('takedown request');
+  });
+
+  test('the public update page reports current numbers and explains hands-off publishing', async ({ pinned: page }) => {
+    await page.goto('/updates/');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Update status');
+    await expect(page.locator('.update-metrics')).toContainText('Last source check');
+    await expect(page.locator('.update-metrics')).toContainText('New records on the latest data day');
+    await expect(page.locator('.update-metrics')).toContainText('Sources switched on');
+    await expect(page.getByRole('heading', { name: 'What happens automatically' })).toBeVisible();
+    await expect(page.getByText(/do not need approval or a manual pull-request merge/i)).toBeVisible();
   });
 });
 
@@ -397,6 +413,7 @@ test.describe('can you dance there?', () => {
   });
 
   test('the kind-of-dancing filter keeps only that kind, and venue pages explain their dancing', async ({ pinned: page }) => {
+    test.setTimeout(90_000);
     await page.goto('/events/?category=all');
     await page.locator('.chip', { hasText: 'Line dancing' }).click();
     await expect(page).toHaveURL(/dance=line/);

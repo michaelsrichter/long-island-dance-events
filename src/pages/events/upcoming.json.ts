@@ -36,7 +36,7 @@ export const GET: APIRoute = async ({ site }) => {
   }));
   const body = {
     name: `${s.siteName}: upcoming events`,
-    description: 'Social dances, classes and live music in Nassau and Suffolk counties, Long Island, New York. Facts from public calendars; always check with the organizer before you go.',
+    description: 'Social dances, classes and live music in Nassau and Suffolk counties, plus selected nearby New York City swing events. Facts from public calendars; always check with the organizer before you go.',
     homePage: u('/'),
     updated: buildNow().toISOString(),
     timeZone: 'America/New_York',

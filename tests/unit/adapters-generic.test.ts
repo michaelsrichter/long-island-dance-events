@@ -10,6 +10,7 @@ import { eventSchema } from '../../src/lib/schemas';
 import { adapter as htmllist, actName, dateBlocks, findDates, inferDate, meaningfulLine } from '../../ingest/adapters/htmllist';
 import { adapter as ical, foundFromIcs, icsTimeToLocal, parseIcs, splitLocation } from '../../ingest/adapters/ical';
 import { adapter as jsonld, eventNodes, jsonLdBlocks, sitemapLinks } from '../../ingest/adapters/jsonld';
+import { adapter as thisWeekInSwingNyc, roundupEvents } from '../../ingest/adapters/thisweekinswingnyc';
 import { collapse } from '../../ingest/lib/collapse';
 import { displayActs, makeSummary, makeTitle } from '../../ingest/lib/describe';
 import { findTimes } from '../../ingest/lib/times';
@@ -71,6 +72,36 @@ describe('shared helpers', () => {
     expect(isoToLocal('2026-10-31T19:30:00')).toBe('2026-10-31T19:30');
     expect(isoToLocal('2026-11-07')).toBe('2026-11-07');
     expect(isoToLocal('next Friday')).toBeUndefined();
+  });
+
+  describe('This Week in Swing NYC', () => {
+    it('splits the weekly WordPress roundup into events and keeps only the configured NYC scope', async () => {
+      const raw = readFileSync(join(FIX, 'thisweekinswingnyc.xml'), 'utf8');
+      const found = roundupEvents(raw, '2026-12-05');
+      expect(found.map((event) => event.title)).toEqual(['Sample Swing Social', 'Brooklyn Balboa Night', 'Across the River Swing']);
+      expect(found[0]).toMatchObject({
+        start: '2026-12-12T20:00',
+        end: '2026-12-12T23:30',
+        locationName: 'Sample Dance Studio',
+        locality: 'New York City',
+      });
+
+      const ctx = context({
+        adapter: 'thisweekinswingnyc',
+        type: 'html',
+        focus: 'dance',
+        defaults: { town: 'New York City', danceStyles: ['lindy-hop'], category: 'social-dance' },
+        additionalTowns: ['New York City', 'Brooklyn', 'Queens', 'Bronx', 'Staten Island'],
+        allowUnresearchedVenueNames: true,
+        preserveEventTitles: true,
+      });
+      const result = await thisWeekInSwingNyc.normalize([doc('thisweekinswingnyc.xml', 'https://thisweekinswingnyc.example/feed/')], ctx);
+      expect(result.candidates.map((candidate) => candidate.title)).toEqual(['Sample Swing Social', 'Brooklyn Balboa Night']);
+      expect(result.candidates[0]).toMatchObject({ town: 'New York City' });
+      expect(result.candidates[0]?.confidence).toBeGreaterThanOrEqual(0.6);
+      expect(result.candidates[0]?.summary).toContain('Sample Dance Studio');
+      expect(result.outOfArea).toEqual([{ town: 'Hoboken', count: 1 }]);
+    });
   });
   it('finds Long Island towns in free text, but not look-alikes in other states', () => {
     expect(findPlaceInText('Sample Pub, Babylon NY 9pm')?.name).toBe('Babylon');

@@ -62,7 +62,7 @@ export function normalizeAddress(s: string): string {
 
 export interface Place {
   name: string;
-  county: County;
+  county?: County | undefined;
 }
 
 const places = new Map<string, Place>((placesFile.places as Place[]).map((p) => [normalizeText(p.name), p]));

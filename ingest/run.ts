@@ -17,6 +17,7 @@ import { collapse } from './lib/collapse';
 import { PoliteFetcher } from './lib/fetch';
 import { mergeDrafts, type MergeStats } from './lib/merge';
 import { Registry, ROOT } from './lib/registry';
+import { applySourceHealth } from './lib/source-health';
 import { writeEntity } from './lib/store';
 import type { Adapter, NormalizeResult } from './lib/types';
 
@@ -59,13 +60,13 @@ function args(argv: string[]) {
 
 export function reportMarkdown(r: RunReport): string {
   const lines = [`# Weekly event update: ${r.today}`, '', r.dryRun ? '_Dry run: no files were written._\n' : ''];
-  lines.push('| Source | Result | Listings found | Kept (Long Island) | New | Updated | Unchanged | Ended | Missing | Hidden automatically |');
+  lines.push('| Source | Result | Listings found | Kept (in scope) | New | Updated | Unchanged | Ended | Missing | Hidden automatically |');
   lines.push('| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |');
   for (const s of r.sources) {
     const m = s.merge;
     lines.push(`| ${s.name} | ${s.status === 'ok' ? 'OK' : `**${s.status.toUpperCase()}**`} | ${s.found} | ${s.kept} | ${m?.new ?? 0} | ${m?.updated ?? 0} | ${m?.unchanged ?? 0} | ${m?.expired ?? 0} | ${m?.missing ?? 0} | ${s.hidden.length} |`);
   }
-  lines.push('', 'What the columns mean: **Listings found** = everything in the source. **Kept** = listings in Nassau or Suffolk. **New** = events we had not seen before. **Updated** = events whose details changed. **Ended** = events whose last date has passed. **Missing** = listings that disappeared from current source coverage. **Hidden automatically** = uncertain, missing, or superseded listings kept in the history but not shown on the public site.', '');
+  lines.push('', 'What the columns mean: **Listings found** = everything in the source. **Kept** = listings in Nassau, Suffolk, or a narrowly approved nearby area for that source. **New** = events we had not seen before. **Updated** = events whose details changed. **Ended** = events whose last date has passed. **Missing** = listings that disappeared from current source coverage. **Hidden automatically** = uncertain, missing, or superseded listings kept in the history but not shown on the public site.', '');
   for (const s of r.sources) {
     if (s.message) lines.push(`- **${s.name}:** ${s.message}`);
     if (s.outOfArea.length) lines.push(`- ${s.name}: skipped ${s.outOfArea.reduce((n, o) => n + o.count, 0)} listings outside Long Island (${s.outOfArea.map((o) => `${o.town} ${o.count}`).join(', ')}).`);
@@ -125,6 +126,7 @@ export async function run(argv = process.argv.slice(2)): Promise<RunReport> {
       const docs = await mod.adapter.fetch(ctx);
       sr.documents = docs.map((d) => `${d.url}${d.meta.issue ? ` (${d.meta.issue})` : ''}`);
       if (docs.length === 0 && mod.adapter.quietWhenNoDocuments) {
+        sr.status = 'ok';
         sr.message = 'Nothing new to read this time (for example, no newsletter issue lately).';
         continue;
       }
@@ -169,12 +171,22 @@ export async function run(argv = process.argv.slice(2)): Promise<RunReport> {
       log(`ERROR ${id}: ${sr.message}`);
     } finally {
       if (sr.status !== 'skipped') {
-        registry.sources.set(id, sourceSchema.parse({
+        const checked = sourceSchema.parse({
           ...source,
           lastScraped: new Date().toISOString(),
           lastStatus: sr.status,
           lastMessage: sr.message,
           lastCounts: { found: sr.found, kept: sr.kept, outOfArea: sr.outOfArea.reduce((n, o) => n + o.count, 0), needsReview: sr.review.length },
+        });
+        const health = applySourceHealth(checked, sr, today);
+        if (health.outcome === 'retrying') {
+          sr.message = `${sr.message ?? 'The source check failed.'} It will be checked again on its normal schedule for up to ${30 - health.daysFailing} more days.`;
+        } else if (health.outcome === 'disabled') {
+          sr.message = `${sr.message ?? 'The source check failed.'} It was switched off automatically after ${health.daysFailing} continuous days without a successful check.`;
+        }
+        registry.sources.set(id, sourceSchema.parse({
+          ...health.source,
+          lastMessage: sr.message,
         }));
       }
     }

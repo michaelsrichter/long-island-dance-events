@@ -153,7 +153,7 @@ export function normalizeRows(rows: CalendarRow[], opts: NormalizeOptions): Norm
     if (venueId) confidence += 0.2;
     else {
       const g = guessVenue(text);
-      if (g) {
+      if (g && place.county) {
         const id = slugify(`${g.name.startsWith('Venue at') ? g.address : g.name} ${place.name}`, 60);
         if (!reg.venues.has(id)) {
           reg.venues.set(id, { name: g.name, aliases: [], address: g.address, town: place.name, county: place.county, state: 'NY', reviewNotes: `Added automatically from ${sourceName} (${ref}). Check the name and address, then geocode.` });

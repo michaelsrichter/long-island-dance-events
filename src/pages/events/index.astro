@@ -43,11 +43,11 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 ---
 <BaseLayout
   title={`Dance events on ${settings.region}`}
-  description={`${dances.length} upcoming social dances and live music nights in Nassau and Suffolk, plus dance classes. Filter by dance style, town, day, price and level.`}
+  description={`${dances.length} upcoming social dances and live music nights in Nassau and Suffolk, plus selected nearby NYC swing events and dance classes. Filter by dance style, town, day, price and level.`}
   pageType="events"
   jsonLd={[breadcrumbJsonLd(crumbs, Astro.site!)]}
 >
-  <PageHeader title="Upcoming dances" lede="Social dances, dance parties and live music in Nassau and Suffolk. Classes are one tap away." crumbs={crumbs}>
+  <PageHeader title="Upcoming dances" lede="Social dances, dance parties and live music in Nassau and Suffolk, plus selected nearby NYC swing events. Classes are one tap away." crumbs={crumbs}>
     <EventViews current="list" />
   </PageHeader>
 
@@ -99,7 +99,7 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
           <div class="field">
             <label for="f-county">County</label>
             <select id="f-county" name="county">
-              <option value="">Nassau and Suffolk</option>
+              <option value="">Any area</option>
               <option value="Nassau">Nassau</option>
               <option value="Suffolk">Suffolk</option>
             </select>

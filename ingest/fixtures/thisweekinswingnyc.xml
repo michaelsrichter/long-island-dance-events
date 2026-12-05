@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <item>
+      <link>https://thisweekinswingnyc.example/weekly/</link>
+      <content:encoded><![CDATA[
+        <hr><p><strong>Saturday, December 12</strong></p><h4>Sample Swing Social</h4><p>Beginner lesson 8 PM<br>Open dancing 8:30 PM to 11:30 PM</p><p>Sample Dance Studio<br>240 West 37th St, 2nd floor, New York, NY 10018</p><p>$20</p>
+        <hr><p><strong>Sunday, December 13</strong></p><h4>Brooklyn Balboa Night</h4><p>7 PM to 10 PM</p><p>Example Hall<br>1016 Beverly Road, Brooklyn, NY</p><p>$10</p>
+        <hr><p><strong>Monday, December 14</strong></p><h4>Across the River Swing</h4><p>8 PM</p><p>Example Room<br>12 River Road, Hoboken, New Jersey</p>
+      ]]></content:encoded>
+    </item>
+  </channel>
+</rss>

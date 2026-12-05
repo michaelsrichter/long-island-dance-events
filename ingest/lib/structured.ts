@@ -10,6 +10,8 @@
  *             performerIds, danceStyles, category. A defaults.venueId or performer id that is not
  *             in the registry yet is added automatically (named after the source) for an editor to check.
  *   include / exclude  case-insensitive regular expressions on the listing text.
+ *   additionalTowns / allowUnresearchedVenueNames  a narrow exception for trusted nearby-area
+ *             dance calendars whose venues do not belong in the Long Island directory.
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -77,6 +79,9 @@ export type SourceSettings = AdapterContext['source'] & {
   defaults?: SourceDefaults | undefined;
   include?: string | undefined;
   exclude?: string | undefined;
+  additionalTowns?: string[] | undefined;
+  allowUnresearchedVenueNames?: boolean | undefined;
+  preserveEventTitles?: boolean | undefined;
 };
 
 export const settingsOf = (ctx: AdapterContext): SourceSettings => ctx.source as SourceSettings;
@@ -467,6 +472,18 @@ export function toCandidates(found: FoundEvent[], ctx: AdapterContext, opts: ToC
   const allInOneCalendar = !defaults.venueId && !defaults.organizerId && !defaults.performerIds?.length;
   const include = regexOrUndefined(src.include);
   const exclude = regexOrUndefined(src.exclude);
+  const additionalTowns = new Map((src.additionalTowns ?? []).map((town) => [normalizeText(town), town]));
+  const additionalPlace = (value: string | undefined): Place | undefined => {
+    if (!value) return undefined;
+    const normalized = normalizeText(value.replace(/,?\s*(NY|New York)\s*\d{0,5}$/i, ''));
+    const exact = additionalTowns.get(normalized);
+    if (exact) return { name: exact };
+    for (const [key, name] of additionalTowns) {
+      if (new RegExp(`(^|\\s)${key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|\\s)`).test(normalized)) return { name };
+    }
+    return undefined;
+  };
+  const scopedPlace = (value: string | undefined) => lookupPlace(value) ?? additionalPlace(value);
   const horizon = addDays(ctx.today, opts.horizonDays ?? 180);
   const candidates: Candidate[] = [];
   const outOfArea = new Map<string, number>();
@@ -474,7 +491,7 @@ export function toCandidates(found: FoundEvent[], ctx: AdapterContext, opts: ToC
   const seen = new Set<string>();
   let last = ctx.today;
 
-  const defaultTown = lookupPlace(defaults.town) ?? townOfVenue(reg, defaults.venueId);
+  const defaultTown = scopedPlace(defaults.town) ?? townOfVenue(reg, defaults.venueId);
   const defaultVenue = defaults.venueId ? defaultVenueId(reg, defaults.venueId, src.name, defaultTown, ctx.log) : undefined;
   // A band's own gig list: the band itself (an existing file, or one named after the source).
   const defaultPerformers = (defaults.performerIds ?? [])
@@ -528,7 +545,7 @@ export function toCandidates(found: FoundEvent[], ctx: AdapterContext, opts: ToC
       skipped.push({ reason: 'no live music or dancing named in the listing', ref: `${ref} ${f.title}`.slice(0, 160) });
       continue;
     }
-    if (OFF_ISLAND.test(own)) {
+    if (OFF_ISLAND.test(own) && additionalTowns.size === 0) {
       outOfArea.set('outside Nassau and Suffolk', (outOfArea.get('outside Nassau and Suffolk') ?? 0) + 1);
       continue;
     }
@@ -536,7 +553,8 @@ export function toCandidates(found: FoundEvent[], ctx: AdapterContext, opts: ToC
     let confidence = opts.structured ? 0.6 : 0.5;
 
     // Where: the listing's own place first, then the source's default venue or town.
-    const ownPlace = lookupPlace(f.locality) ?? (f.address || f.locationName ? findPlaceInText(`${f.locationName ?? ''} ${f.address ?? ''}`) : undefined);
+    const placeText = `${f.locationName ?? ''} ${f.address ?? ''}`;
+    const ownPlace = scopedPlace(f.locality) ?? (f.address || f.locationName ? findPlaceInText(placeText) ?? additionalPlace(placeText) : undefined);
     const locName = cleanVenueName(f.locationName);
     let venueId: string | undefined;
     let place: Place | undefined = ownPlace;
@@ -560,7 +578,7 @@ export function toCandidates(found: FoundEvent[], ctx: AdapterContext, opts: ToC
       if (named && named !== defaultVenue && brand(named) === brand(defaultVenue)) venueId = named;
     }
     // A new venue only with a street address (never invented); it gets a review note.
-    if (!venueId && locName && hasStreetAddress(f.address) && place && locName.length <= 80) {
+    if (!venueId && locName && hasStreetAddress(f.address) && place?.county && locName.length <= 80) {
       const id = idFrom(`${locName} ${place.name}`);
       if (!reg.venues.has(id)) {
         reg.venues.set(id, {
@@ -586,14 +604,17 @@ export function toCandidates(found: FoundEvent[], ctx: AdapterContext, opts: ToC
       outOfArea.set('town not stated', (outOfArea.get('town not stated') ?? 0) + 1);
       continue;
     }
-    if (!venueId && (locName || focus === 'music')) {
+    const publishWithListedVenue = Boolean(src.allowUnresearchedVenueNames && focus === 'dance' && place && !place.county);
+    if (!venueId && (locName || focus === 'music') && !publishWithListedVenue) {
       const label = `${locName ?? 'venue not named'} (${place.name})`;
       unresearched.add(label);
       skipped.push({ reason: 'venue not researched yet', ref: `${ref} ${label}`.slice(0, 160) });
       continue;
     }
     if (venueId) confidence += 0.15;
-    else {
+    else if (publishWithListedVenue) {
+      notes.push('The venue name comes from this nearby-area source and is not part of the Long Island venue directory.');
+    } else {
       // Only a town: a person adds the venue before it is shown (the dancing score needs one).
       confidence -= 0.1;
       notes.push('Venue not found in the listing.');
@@ -679,7 +700,7 @@ export function toCandidates(found: FoundEvent[], ctx: AdapterContext, opts: ToC
       category,
       styles: danceStyles,
       theme,
-      venueName: venueId ? reg.venues.get(venueId)?.name : undefined,
+      venueName: venueId ? reg.venues.get(venueId)?.name : publishWithListedVenue ? locName : undefined,
       djs: djs.map((id) => name(id, reg.performers)),
       liveActs: [...liveActs.map((id) => name(id, reg.performers)), ...titleOnlyActs],
       instructors: [],
@@ -690,6 +711,10 @@ export function toCandidates(found: FoundEvent[], ctx: AdapterContext, opts: ToC
       focus,
     };
     const plain = { ...describe, theme: undefined };
+    const withListedVenue = (summary: string) =>
+      publishWithListedVenue && locName && !normalizeText(summary).includes(normalizeText(locName))
+        ? `${summary} At ${locName}.`
+        : summary;
     const venueKey = venueId ?? slugify(place.name);
     // The same listing often appears twice on a page (a list and a calendar grid).
     const dupKey = [date, start ?? '', venueKey, [...performerIds, ...titleOnlyActs.map(compactName)].sort().join('+'), category].join('|');
@@ -717,10 +742,10 @@ export function toCandidates(found: FoundEvent[], ctx: AdapterContext, opts: ToC
       isFree: prices.isFree,
       priceNotes: prices.notes.length ? prices.notes.join('. ').slice(0, 160) : undefined,
       skillLevel,
-      title: makeTitle(describe),
-      summary: makeSummary(describe),
-      seriesTitle: makeTitle(plain),
-      seriesSummary: makeSummary(plain),
+      title: src.preserveEventTitles ? f.title.slice(0, 110) : makeTitle(describe),
+      summary: withListedVenue(makeSummary(describe)),
+      seriesTitle: src.preserveEventTitles ? f.title.slice(0, 110) : makeTitle(plain),
+      seriesSummary: withListedVenue(makeSummary(plain)),
       theme,
       infoUrl: f.url && /^https?:\/\//.test(f.url) ? f.url : undefined,
       dancingCues: cuesFor({

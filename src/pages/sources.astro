@@ -31,11 +31,13 @@ const statusText: Record<string, string> = { ok: 'Worked', empty: 'Found nothing
     <section aria-labelledby="how-h">
       <h2 id="how-h">How it works</h2>
       <ol class="steps">
-        <li><strong>Once a week</strong>, a computer program visits the sources below. It follows each website's rules for robots, waits between requests, and says who it is.</li>
-        <li><strong>It reads the facts:</strong> date, time, place, price, dance style and who is teaching or playing. It skips anything outside Nassau and Suffolk counties.</li>
+        <li><strong>On a schedule</strong>, a computer program visits the sources below. It follows each website's rules for robots, waits between requests, and says who it is.</li>
+        <li><strong>It reads the facts:</strong> date, time, place, price, dance style and who is teaching or playing. It normally skips anything outside Nassau and Suffolk counties; the owner-requested NYC swing source is the one nearby exception.</li>
         <li><strong>It writes a short summary in our own words.</strong> We never copy the original text. Each event page says where the listing came from, with a link.</li>
-        <li><strong>Anything unclear waits for a person.</strong> If the program is not sure, the listing stays hidden until someone checks it.</li>
+        <li><strong>Routine publishing is automatic.</strong> Clear listings pass exact-commit checks and publish without approval. Uncertain listings stay hidden automatically.</li>
       </ol>
+      <p>One owner-requested exception adds selected New York City swing events from This Week in Swing NYC. Other sources stay limited to Nassau and Suffolk.</p>
+      <p><a class="button button--secondary" href="/updates/">See the latest update numbers</a></p>
     </section>
 
     <section aria-labelledby="src-h">
@@ -60,7 +62,7 @@ const statusText: Record<string, string> = { ok: 'Worked', empty: 'Found nothing
         </section>
       ))}
       <p class="muted mt-3">"Listings" counts the events we show from each source, including repeating events counted once.</p>
-      {offCount > 0 && <p class="muted" data-testid="sources-off">We also know about {offCount} more {offCount === 1 ? 'calendar' : 'calendars'} that we do not read yet. Some are waiting for the owner's permission, and some we add by hand from flyers.</p>}
+      {offCount > 0 && <p class="muted" data-testid="sources-off">We also know about {offCount} more {offCount === 1 ? 'calendar' : 'calendars'} that are switched off because they are blocked, unavailable, seasonal or do not yet have a safe public format the collector can use.</p>}
     </section>
 
     <section aria-labelledby="corrections" id="corrections">
