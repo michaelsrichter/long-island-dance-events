@@ -1,0 +1,11 @@
+{
+  "name": "Coral House",
+  "address": "70 Milburn Ave",
+  "county": "Nassau",
+  "reviewNotes": "Added automatically from Ira's List's calendar. Check the name and address; research the dance floor.",
+  "state": "NY",
+  "town": "Baldwin",
+  "latitude": 40.651785,
+  "longitude": -73.603913,
+  "coordinatesSource": "OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL)"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "The Lighter Side at Huntington Moose Lodge",
+  "summary": "Live music by The Lighter Side at Huntington Moose Lodge in Greenlawn. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "live-music",
+  "start": "2026-12-11T18:30",
+  "end": "2026-12-11T21:30",
+  "timezone": "America/New_York",
+  "venueId": "huntington-moose-lodge",
+  "town": "Greenlawn",
+  "skillLevel": "all-levels",
+  "status": "hidden",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-02",
+  "lastSeen": "2026-12-02",
+  "confidence": 0.7,
+  "matchKey": "iraslist|2026-12-11|huntington-moose-lodge|the-lighter-side-at-riverhead-moose|2026-12-11|special",
+  "reviewNotes": "Band or DJ not researched yet: The Lighter Side. Hidden automatically because it was not found in the latest iraslist run on 2026-12-03; it may have been cancelled or moved."
+}

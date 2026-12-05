@@ -1,0 +1,27 @@
+{
+  "title": "Dance party with Sarah & Sofia and DJ Prince at Off The Brook Bistro & Cocktails",
+  "summary": "A dance party with Sarah & Sofia and DJ Prince at Off The Brook Bistro & Cocktails in Merrick. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "social-dance",
+  "danceStyles": [
+    "freestyle"
+  ],
+  "start": "2026-12-31T18:30",
+  "end": "2026-12-31T23:30",
+  "timezone": "America/New_York",
+  "venueId": "off-the-brook-merrick",
+  "town": "Merrick",
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-05",
+  "dancingCues": [
+    "dj"
+  ],
+  "confidence": 0.7,
+  "matchKey": "iraslist|2026-12-31|off-the-brook-merrick|sarah-and-sofia-dj-prince|2026-12-31|special",
+  "reviewNotes": "Band or DJ not researched yet: Sarah & Sofia, DJ Prince."
+}

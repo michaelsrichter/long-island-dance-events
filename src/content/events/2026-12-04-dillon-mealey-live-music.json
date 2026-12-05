@@ -1,0 +1,24 @@
+{
+  "title": "Dillon Mealey at Black Pearl Seafood Chophouse",
+  "summary": "Live music by Dillon Mealey at Black Pearl Seafood Chophouse. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-04T18:30",
+  "end": "2026-12-04T21:30",
+  "timezone": "America/New_York",
+  "venueId": "black-pearl-port-jefferson",
+  "town": "Port Jefferson",
+  "performerIds": [
+    "dillon-mealey"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/0589dd7b-577e-463f-be81-26566142d256",
+  "status": "past",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/0589dd7b-577e-463f-be81-26566142d256",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-04",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "confidence": 0.9,
+  "matchKey": "webtunes-li|black-pearl-port-jefferson||friday|18:30|live-music|dillon-mealey||2026-12-04"
+}

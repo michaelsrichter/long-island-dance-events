@@ -1,0 +1,11 @@
+{
+  "name": "Lidl",
+  "address": "450 Commack Road",
+  "county": "Suffolk",
+  "reviewNotes": "Added automatically from Out on the Town - Long Island event calendar. Check the name and address; research the dance floor.",
+  "state": "NY",
+  "town": "Deer Park",
+  "latitude": 40.762905,
+  "longitude": -73.312358,
+  "coordinatesSource": "U.S. Census Bureau Geocoder"
+}
