@@ -1,0 +1,30 @@
+{
+  "title": "Dance party with Disco Unlimited at Coral House",
+  "summary": "A dance party with Disco Unlimited at Coral House in Baldwin. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "social-dance",
+  "danceStyles": [
+    "freestyle"
+  ],
+  "start": "2026-12-31T20:00",
+  "end": "2026-12-31T23:30",
+  "timezone": "America/New_York",
+  "venueId": "coral-house-baldwin",
+  "town": "Baldwin",
+  "performerIds": [
+    "disco-unlimited"
+  ],
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-05",
+  "lastSeen": "2026-12-05",
+  "dancingCues": [
+    "dance-party"
+  ],
+  "confidence": 0.75,
+  "matchKey": "iraslist|2026-12-31|coral-house-baldwin|disco-unlimited|2026-12-31|special",
+  "reviewNotes": "New venue was added automatically. Check it."
+}
