@@ -1,0 +1,24 @@
+{
+  "title": "The Differents at Amici Restaurant",
+  "summary": "Live music by The Differents at Amici Restaurant. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-11T18:30",
+  "end": "2026-12-11T21:30",
+  "timezone": "America/New_York",
+  "venueId": "amici-restaurant-mount-sinai",
+  "town": "Mount Sinai",
+  "performerIds": [
+    "the-differents"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://amicirestaurant.org/event/the-differents-sonny-vivonetto-and-miranda-gatewood-3/",
+  "status": "active",
+  "sourceId": "amici-restaurant-mount-sinai",
+  "sourceUrl": "https://amicirestaurant.org/event/the-differents-sonny-vivonetto-and-miranda-gatewood-3/",
+  "sourceName": "Amici Restaurant (Mount Sinai) - live music calendar",
+  "sourceRef": "calendar feed 2026-12-11",
+  "firstSeen": "2026-12-06",
+  "lastSeen": "2026-12-06",
+  "confidence": 0.9,
+  "matchKey": "amici-restaurant-mount-sinai|amici-restaurant-mount-sinai||friday|18:30|live-music|the-differents||2026-12-11"
+}

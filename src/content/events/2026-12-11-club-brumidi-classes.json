@@ -1,0 +1,32 @@
+{
+  "title": "Ballroom, Hustle and West Coast Swing classes at Brumidi Lodge (Sons of Italy)",
+  "summary": "Group class in Ballroom, Hustle and West Coast Swing. Food is included, and there is a cash bar.",
+  "category": "class-lesson",
+  "danceStyles": [
+    "ballroom",
+    "hustle",
+    "west-coast-swing"
+  ],
+  "start": "2026-12-11T19:00",
+  "end": "2026-12-11T23:00",
+  "timezone": "America/New_York",
+  "venueId": "brumidi-lodge",
+  "town": "Deer Park",
+  "organizerId": "club-brumidi",
+  "performerIds": [
+    "louis-del-prete"
+  ],
+  "price": 25,
+  "priceNotes": "Free lesson included",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://sonsofitalyli.com/event/friday-night-dance-with-louis-del-prete/",
+  "status": "active",
+  "sourceId": "brumidi-lodge-deer-park",
+  "sourceUrl": "https://sonsofitalyli.com/event/friday-night-dance-with-louis-del-prete/",
+  "sourceName": "Club Brumidi at Brumidi Lodge (Deer Park) - events",
+  "sourceRef": "event page 2026-12-11",
+  "firstSeen": "2026-12-06",
+  "lastSeen": "2026-12-06",
+  "confidence": 0.8,
+  "matchKey": "brumidi-lodge-deer-park|brumidi-lodge|club-brumidi|friday|19:00|class-lesson|louis-del-prete|ballroom+hustle+west-coast-swing|2026-12-11"
+}

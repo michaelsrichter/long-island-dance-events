@@ -12,10 +12,10 @@
     "found": 5,
     "kept": 0,
     "needsReview": 0,
-    "outOfArea": 3
+    "outOfArea": 2
   },
   "lastMessage": "The adapter found 5 listings but none could be used. The source layout may have changed.",
-  "lastScraped": "2026-11-29T18:13:18.309Z",
+  "lastScraped": "2026-12-06T18:13:13.736Z",
   "lastStatus": "empty",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it because it has several Long Island public line-dance events and current dated listings.",

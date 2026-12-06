@@ -16,11 +16,11 @@
   "skillLevel": "all-levels",
   "status": "active",
   "sourceId": "ballroom-legacy-sea-cliff",
-  "sourceUrl": "https://www.ballroomlegacy.us/event-details-registration/friday-night-latin-dance-fever-2027-04-02-19-30",
+  "sourceUrl": "https://www.ballroomlegacy.us/event-details-registration/friday-night-latin-dance-fever-2027-01-01-19-30",
   "sourceName": "Ballroom Legacy Dance Studio (Sea Cliff) - events",
-  "sourceRef": "event data on the page 2027-04-02",
+  "sourceRef": "event data on the page 2027-01-01",
   "firstSeen": "2026-10-04",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-12-06",
   "confidence": 0.9,
   "matchKey": "ballroom-legacy-sea-cliff|ballroom-legacy-sea-cliff||friday|19:30|social-dance||ballroom+latin-ballroom|repeat"
 }

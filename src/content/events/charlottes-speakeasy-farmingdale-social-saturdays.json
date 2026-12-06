@@ -7,20 +7,21 @@
   "timezone": "America/New_York",
   "recurrence": {
     "rdates": [
-      "2026-12-05"
+      "2026-12-05",
+      "2027-01-02",
+      "2027-03-06"
     ]
   },
   "venueId": "charlottes-speakeasy-farmingdale",
   "town": "Farmingdale",
   "skillLevel": "all-levels",
-  "status": "hidden",
+  "status": "active",
   "sourceId": "dancemanhattan-li-swing",
   "sourceUrl": "http://dancemanhattan.com/calendar/event/113",
   "sourceName": "Dance Manhattan - Long Island swing dances list",
-  "sourceRef": "events page 2026-11-07",
+  "sourceRef": "events page 2027-01-02",
   "firstSeen": "2026-10-04",
-  "lastSeen": "2026-11-01",
+  "lastSeen": "2026-12-06",
   "confidence": 0.75,
-  "matchKey": "dancemanhattan-li-swing|charlottes-speakeasy-farmingdale||saturday|19:30|social-dance|||repeat",
-  "reviewNotes": "Hidden automatically because it was not found in the latest dancemanhattan-li-swing run on 2026-11-15; it may have been cancelled or moved."
+  "matchKey": "dancemanhattan-li-swing|charlottes-speakeasy-farmingdale||saturday|19:30|social-dance|||repeat"
 }

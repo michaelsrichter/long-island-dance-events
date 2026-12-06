@@ -1,0 +1,24 @@
+{
+  "title": "Nina Et cetera at Bayman’s Clam Bar",
+  "summary": "Live music by Nina Et cetera at Bayman’s Clam Bar. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-11T18:30",
+  "end": "2026-12-11T21:30",
+  "timezone": "America/New_York",
+  "venueId": "baymans-clam-bar-patchogue",
+  "town": "Patchogue",
+  "performerIds": [
+    "nina-et-cetera"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://www.theragtimes.net/event/nina-et-cetera-at-baymans-clam-bar-li-2/",
+  "status": "active",
+  "sourceId": "the-rag-times-patchogue",
+  "sourceUrl": "https://www.theragtimes.net/event/nina-et-cetera-at-baymans-clam-bar-li-2/",
+  "sourceName": "The Rag Times - live music calendar",
+  "sourceRef": "calendar feed 2026-12-11",
+  "firstSeen": "2026-12-06",
+  "lastSeen": "2026-12-06",
+  "confidence": 0.9,
+  "matchKey": "the-rag-times-patchogue|baymans-clam-bar-patchogue||friday|18:30|live-music|nina-et-cetera||2026-12-11"
+}

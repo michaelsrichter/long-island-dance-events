@@ -15,11 +15,11 @@
   "focus": "dance",
   "lastCounts": {
     "found": 20,
-    "kept": 6,
+    "kept": 5,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-11-29T18:06:42.889Z",
+  "lastScraped": "2026-12-06T18:06:43.397Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it. The Wix page is JS-heavy, but the event sitemap confirms future Latin Dance Fever pages.",

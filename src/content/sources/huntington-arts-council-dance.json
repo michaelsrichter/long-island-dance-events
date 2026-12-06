@@ -15,7 +15,7 @@
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-11-29T18:13:25.099Z",
+  "lastScraped": "2026-12-06T18:13:20.729Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep only as a fallback. The feed is clean but mostly duplicates SDLI.",

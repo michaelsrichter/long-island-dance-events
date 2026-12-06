@@ -14,12 +14,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 15,
+    "found": 11,
     "kept": 1,
     "needsReview": 0,
     "outOfArea": 1
   },
-  "lastScraped": "2026-11-29T18:13:08.074Z",
+  "lastScraped": "2026-12-06T18:13:03.231Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: North Fork band calendar lists multiple dated brewery, taproom and lodge gigs through October.",

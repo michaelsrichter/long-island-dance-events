@@ -1,0 +1,28 @@
+{
+  "title": "Cold Spring Harbor Band at Plattduetsche Park Restaurant",
+  "summary": "Live music by Cold Spring Harbor Band at Plattduetsche Park Restaurant. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-01-16",
+  "timezone": "America/New_York",
+  "venueId": "plattduetsche-park-franklin-square",
+  "town": "Franklin Square",
+  "performerIds": [
+    "cold-spring-harbor-band"
+  ],
+  "price": 8,
+  "skillLevel": "all-levels",
+  "infoUrl": "https://parkrestaurant.com/events/cold-spring-harbor-band-live/",
+  "status": "active",
+  "sourceId": "plattduetsche-park-restaurant-franklin-square",
+  "sourceUrl": "https://parkrestaurant.com/events/cold-spring-harbor-band-live/",
+  "sourceName": "Plattduetsche Park Restaurant - live music calendar",
+  "sourceRef": "event data on the page 2027-01-16",
+  "firstSeen": "2026-12-06",
+  "lastSeen": "2026-12-06",
+  "dancingCues": [
+    "outdoor"
+  ],
+  "confidence": 0.7,
+  "matchKey": "plattduetsche-park-restaurant-franklin-square|plattduetsche-park-franklin-square||saturday|tba|live-music|cold-spring-harbor-band||2027-01-16",
+  "reviewNotes": "No start time found."
+}

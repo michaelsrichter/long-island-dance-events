@@ -17,13 +17,14 @@
   ],
   "price": 25,
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "thedancecalendar",
   "sourceUrl": "https://www.thedancecalendar.com/_files/ugd/bda0a7_924408ea6fe4454a9ec5d21a0d0049b7.pdf",
   "sourceName": "The Dance Calendar, December 2026",
   "sourceRef": "page 15",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-12-06",
   "confidence": 1,
-  "matchKey": "thedancecalendar|waterfalls-ballroom|waterfalls-ballroom-dancing|saturday|19:00|social-dance|dj-valerie|ballroom+latin-ballroom||2026-12-12|christmas"
+  "matchKey": "thedancecalendar|waterfalls-ballroom|waterfalls-ballroom-dancing|saturday|19:00|social-dance|dj-valerie|ballroom+latin-ballroom||2026-12-12|christmas",
+  "reviewNotes": "Hidden automatically because the organizer's or band's own calendar now lists this (waterfalls-ballroom-dancing-social-saturdays), so that listing is shown instead of this copy."
 }

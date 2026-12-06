@@ -14,12 +14,12 @@
   "focus": "music",
   "include": "\\blive\\b|music|band|\\bdj\\b|danc|disco|accordion|concert|orchestra|polka",
   "lastCounts": {
-    "found": 11,
-    "kept": 5,
+    "found": 12,
+    "kept": 8,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-11-29T18:11:26.441Z",
+  "lastScraped": "2026-12-06T18:11:21.204Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Franklin Square venue calendar has frequent Oktoberfest bands, German dancing demonstrations and live bands through December.",
