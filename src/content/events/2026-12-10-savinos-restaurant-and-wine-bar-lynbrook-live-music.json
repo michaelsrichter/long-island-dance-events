@@ -1,0 +1,21 @@
+{
+  "title": "The Shoobies at SaVino's Restaurant & Wine Bar",
+  "summary": "Live music by The Shoobies at SaVino's Restaurant & Wine Bar in Lynbrook. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "live-music",
+  "start": "2026-12-10T18:30",
+  "end": "2026-12-10T21:30",
+  "timezone": "America/New_York",
+  "venueId": "savinos-restaurant-and-wine-bar-lynbrook",
+  "town": "Lynbrook",
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "confidence": 0.7,
+  "matchKey": "iraslist|2026-12-10|savinos-restaurant-and-wine-bar-lynbrook|the-shoobies|2026-12-10|special",
+  "reviewNotes": "Band or DJ not researched yet: The Shoobies."
+}

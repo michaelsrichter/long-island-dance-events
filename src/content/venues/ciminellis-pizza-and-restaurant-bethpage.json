@@ -1,0 +1,11 @@
+{
+  "name": "Ciminelli's Pizza & Restaurant",
+  "address": "427 Central Ave",
+  "county": "Nassau",
+  "reviewNotes": "Added automatically from Ira's List's calendar. Check the name and address; research the dance floor.",
+  "state": "NY",
+  "town": "Bethpage",
+  "latitude": 40.739051,
+  "longitude": -73.486821,
+  "coordinatesSource": "U.S. Census Bureau Geocoder"
+}
