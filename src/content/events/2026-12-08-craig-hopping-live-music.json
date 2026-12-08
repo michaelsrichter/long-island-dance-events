@@ -1,0 +1,24 @@
+{
+  "title": "Craig Hopping at Katie's of Smithtown",
+  "summary": "Live music by Craig Hopping at Katie's of Smithtown. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-08T21:00",
+  "end": "2026-12-08T00:00",
+  "timezone": "America/New_York",
+  "venueId": "katies-of-smithtown-smithtown",
+  "town": "Smithtown",
+  "performerIds": [
+    "craig-hopping"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/fff74979-333f-4f77-b793-3b4a35f7338d",
+  "status": "active",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/fff74979-333f-4f77-b793-3b4a35f7338d",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-08",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "confidence": 0.9,
+  "matchKey": "webtunes-li|katies-of-smithtown-smithtown||tuesday|21:00|live-music|craig-hopping||2026-12-08"
+}

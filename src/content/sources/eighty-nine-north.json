@@ -13,12 +13,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 35,
-    "kept": 33,
+    "found": 32,
+    "kept": 31,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-04T07:16:31.263Z",
+  "lastScraped": "2026-12-08T00:04:41.040Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it because it has many future Long Island music and dance events in an easy calendar format.",

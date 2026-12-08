@@ -1,0 +1,29 @@
+{
+  "title": "Lisa Polizzi Duo at Daisy's Nashville Lounge (Miller Place)",
+  "summary": "Live music by Lisa Polizzi Duo at Daisy's Nashville Lounge (Miller Place). The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-13T13:00",
+  "end": "2026-12-13T17:00",
+  "timezone": "America/New_York",
+  "venueId": "daisys-nashville-lounge-miller-place",
+  "town": "Miller Place",
+  "performerIds": [
+    "lisa-polizzi-duo",
+    "lisa-polizzi"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://daisysli.com/event/lisa-polizzi-duo-2/",
+  "status": "active",
+  "sourceId": "daisys-miller-place",
+  "sourceUrl": "https://daisysli.com/event/lisa-polizzi-duo-2/",
+  "sourceName": "Daisy's (Miller Place) - live music calendar",
+  "sourceRef": "calendar feed 2026-12-13",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "dancingCues": [
+    "acoustic",
+    "afternoon"
+  ],
+  "confidence": 0.9,
+  "matchKey": "daisys-miller-place|daisys-nashville-lounge-miller-place||sunday|13:00|live-music|lisa-polizzi+lisa-polizzi-duo||2026-12-13"
+}

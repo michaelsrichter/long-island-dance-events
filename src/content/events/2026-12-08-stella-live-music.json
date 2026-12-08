@@ -1,0 +1,24 @@
+{
+  "title": "Stella at Bacaro Italian Tavern",
+  "summary": "Live music by Stella at Bacaro Italian Tavern. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-08T17:30",
+  "end": "2026-12-08T20:30",
+  "timezone": "America/New_York",
+  "venueId": "bacaro-italian-tavern-massapequa-park",
+  "town": "Massapequa Park",
+  "performerIds": [
+    "stella"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/eaf55c51-76d6-42e0-9c27-b197c7de1f3f",
+  "status": "active",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/eaf55c51-76d6-42e0-9c27-b197c7de1f3f",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-08",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "confidence": 0.9,
+  "matchKey": "webtunes-li|bacaro-italian-tavern-massapequa-park||tuesday|17:30|live-music|stella||2026-12-08"
+}

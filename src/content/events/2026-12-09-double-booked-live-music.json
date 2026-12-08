@@ -1,0 +1,24 @@
+{
+  "title": "Double Booked at Bacaro Italian Tavern",
+  "summary": "Live music by Double Booked at Bacaro Italian Tavern. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-09T18:00",
+  "end": "2026-12-09T21:00",
+  "timezone": "America/New_York",
+  "venueId": "bacaro-italian-tavern-massapequa-park",
+  "town": "Massapequa Park",
+  "performerIds": [
+    "double-booked"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/808c6b8d-e55a-4b5b-a9ca-0364e0cea49f",
+  "status": "active",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/808c6b8d-e55a-4b5b-a9ca-0364e0cea49f",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-09",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "confidence": 0.9,
+  "matchKey": "webtunes-li|bacaro-italian-tavern-massapequa-park||wednesday|18:00|live-music|double-booked||2026-12-09"
+}

@@ -14,12 +14,12 @@
   "feedUrl": "https://mulcahyslongisland.com/events/?ical=1",
   "focus": "music",
   "lastCounts": {
-    "found": 30,
-    "kept": 26,
+    "found": 29,
+    "kept": 25,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-04T07:16:47.575Z",
+  "lastScraped": "2026-12-08T00:04:57.502Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it. It is a high-volume Long Island venue with structured future events and clear dance-party listings.",
