@@ -15,11 +15,11 @@
   "focus": "music",
   "lastCounts": {
     "found": 30,
-    "kept": 11,
+    "kept": 14,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-08T00:04:34.988Z",
+  "lastScraped": "2026-12-11T03:55:05.435Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it. It has many current Long Island events, a feed, and clear dance-floor wording.",

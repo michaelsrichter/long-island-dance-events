@@ -1,0 +1,25 @@
+{
+  "title": "Club Slayyyyy at Stereo Garden",
+  "summary": "Live music by Club Slayyyyy at Stereo Garden. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-11T09:00",
+  "end": "2026-12-11T12:00",
+  "timezone": "America/New_York",
+  "venueId": "stereo-garden-patchogue",
+  "town": "Patchogue",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/e6dc52962d3bb8d3c8fc5aa0272ccdbceb508d72",
+  "status": "active",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/e6dc52962d3bb8d3c8fc5aa0272ccdbceb508d72",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-11",
+  "firstSeen": "2026-12-10",
+  "lastSeen": "2026-12-10",
+  "dancingCues": [
+    "afternoon"
+  ],
+  "confidence": 0.85,
+  "matchKey": "webtunes-li|stereo-garden-patchogue||friday|09:00|live-music|clubslayyyyy||2026-12-11",
+  "reviewNotes": "Band or DJ not researched yet: Club Slayyyyy."
+}

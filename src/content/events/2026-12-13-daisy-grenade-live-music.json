@@ -9,8 +9,6 @@
   "performerIds": [
     "daisy-grenade"
   ],
-  "price": 21,
-  "priceMax": 26,
   "skillLevel": "all-levels",
   "status": "active",
   "sourceId": "amityville-music-hall",
@@ -18,7 +16,7 @@
   "sourceName": "Amityville Music Hall - show list",
   "sourceRef": "events page 2026-12-13",
   "firstSeen": "2026-10-29",
-  "lastSeen": "2026-12-07",
+  "lastSeen": "2026-12-10",
   "confidence": 0.6,
   "matchKey": "amityville-music-hall|amityville-music-hall-amityville||sunday|tba|live-music|daisy-grenade||2026-12-13",
   "reviewNotes": "No start time found."
