@@ -1,12 +1,15 @@
 {
-  "title": "OFF THE RECORD at Bacaro Italian Tavern",
-  "summary": "Live music by OFF THE RECORD at Bacaro Italian Tavern in Massapequa Park. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "title": "Off the Record at Bacaro Italian Tavern",
+  "summary": "Live music by Off the Record at Bacaro Italian Tavern in Massapequa Park. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
   "category": "live-music",
   "start": "2026-12-11T18:30",
   "end": "2026-12-11T22:30",
   "timezone": "America/New_York",
   "venueId": "bacaro-italian-tavern-massapequa-park",
   "town": "Massapequa Park",
+  "performerIds": [
+    "off-the-record"
+  ],
   "skillLevel": "all-levels",
   "status": "active",
   "sourceId": "iraslist",
@@ -14,8 +17,7 @@
   "sourceName": "Ira's List calendar",
   "sourceRef": "calendar",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-10",
-  "confidence": 0.7,
-  "matchKey": "iraslist|2026-12-11|bacaro-italian-tavern-massapequa-park|off-the-record|2026-12-11|special",
-  "reviewNotes": "Band or DJ not researched yet: OFF THE RECORD."
+  "lastSeen": "2026-12-11",
+  "confidence": 0.75,
+  "matchKey": "iraslist|2026-12-11|bacaro-italian-tavern-massapequa-park|off-the-record|2026-12-11|special"
 }
