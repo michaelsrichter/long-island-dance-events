@@ -1,0 +1,23 @@
+{
+  "title": "Live music at Bellmore Movies & Showplace",
+  "summary": "Live music by live music at Bellmore Movies & Showplace in Bellmore. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "live-music",
+  "start": "2027-01-16T20:00",
+  "end": "2027-01-16T23:00",
+  "timezone": "America/New_York",
+  "venueId": "bellmore-movies-showplace-bellmore",
+  "town": "Bellmore",
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-09",
+  "lastSeen": "2026-12-11",
+  "dancingCues": [
+    "theater"
+  ],
+  "confidence": 0.75,
+  "matchKey": "iraslist|2027-01-16|bellmore-movies-showplace-bellmore|streetfighter-rolls-into-the-bellmore|2027-01-16|special"
+}

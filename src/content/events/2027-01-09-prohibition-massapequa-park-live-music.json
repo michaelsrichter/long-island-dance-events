@@ -1,0 +1,21 @@
+{
+  "title": "Aqua Viva Kicks off 2027 at Prohibition",
+  "summary": "Live music by Aqua Viva Kicks off 2027 at Prohibition in Massapequa Park. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "live-music",
+  "start": "2027-01-09T20:30",
+  "end": "2027-01-09T23:30",
+  "timezone": "America/New_York",
+  "venueId": "prohibition-massapequa-park",
+  "town": "Massapequa Park",
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-09",
+  "lastSeen": "2026-12-11",
+  "confidence": 0.7,
+  "matchKey": "iraslist|2027-01-09|prohibition-massapequa-park|aqua-viva-kicks-off-2027|2027-01-09|special",
+  "reviewNotes": "Band or DJ not researched yet: Aqua Viva Kicks off 2027."
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Live music at Beau's Bar",
+  "summary": "Live music at Beau's Bar. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-13T20:00",
+  "end": "2026-12-13T23:00",
+  "timezone": "America/New_York",
+  "venueId": "beaus-bar-greenlawn",
+  "town": "Greenlawn",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://www.theragtimes.net/event/ed-travers-band-at-beaus-bar-li/",
+  "status": "active",
+  "sourceId": "the-rag-times-patchogue",
+  "sourceUrl": "https://www.theragtimes.net/event/ed-travers-band-at-beaus-bar-li/",
+  "sourceName": "The Rag Times - live music calendar",
+  "sourceRef": "calendar feed 2026-12-13",
+  "firstSeen": "2026-12-06",
+  "lastSeen": "2026-12-06",
+  "confidence": 0.85,
+  "matchKey": "the-rag-times-patchogue|beaus-bar-greenlawn||sunday|20:00|live-music|||2026-12-13"
+}

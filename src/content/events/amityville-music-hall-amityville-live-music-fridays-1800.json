@@ -18,7 +18,7 @@
   "performerIds": [
     "plan-your-visit"
   ],
-  "price": 20.99,
+  "price": 27.99,
   "skillLevel": "all-levels",
   "status": "active",
   "sourceId": "amityville-music-hall",
@@ -26,7 +26,7 @@
   "sourceName": "Amityville Music Hall - show list",
   "sourceRef": "pages 2026, 2027",
   "firstSeen": "2026-10-29",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-10",
   "confidence": 0.8,
   "matchKey": "amityville-music-hall|amityville-music-hall-amityville||friday|18:00|live-music|plan-your-visit||repeat"
 }

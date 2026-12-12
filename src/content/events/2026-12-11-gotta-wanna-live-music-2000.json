@@ -1,0 +1,24 @@
+{
+  "title": "Gotta Wanna at Fadeley’s Deli Pub",
+  "summary": "Live music by Gotta Wanna at Fadeley’s Deli Pub. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-11T20:00",
+  "end": "2026-12-11T23:00",
+  "timezone": "America/New_York",
+  "venueId": "fadeleys-deli-pub-patchogue",
+  "town": "Patchogue",
+  "performerIds": [
+    "gotta-wanna"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://www.theragtimes.net/event/gotta-wanna-at-fadeleys-li-5/",
+  "status": "active",
+  "sourceId": "the-rag-times-patchogue",
+  "sourceUrl": "https://www.theragtimes.net/event/gotta-wanna-at-fadeleys-li-5/",
+  "sourceName": "The Rag Times - live music calendar",
+  "sourceRef": "calendar feed 2026-12-11",
+  "firstSeen": "2026-12-06",
+  "lastSeen": "2026-12-06",
+  "confidence": 0.9,
+  "matchKey": "the-rag-times-patchogue|fadeleys-deli-pub-patchogue||friday|20:00|live-music|gotta-wanna||2026-12-11"
+}

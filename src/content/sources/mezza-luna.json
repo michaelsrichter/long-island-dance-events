@@ -14,13 +14,13 @@
   "focus": "music",
   "include": "danc|music|concert|band|swing|ballroom|line|salsa|tango|jazz|blues|country|dj|latin|polka|rock|motown|doo.?wop|party",
   "lastCounts": {
-    "found": 28,
+    "found": 29,
     "kept": 0,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastMessage": "The adapter found 28 listings but none could be used. The source layout may have changed.",
-  "lastScraped": "2026-11-29T18:11:05.251Z",
+  "lastMessage": "The adapter found 29 listings but none could be used. The source layout may have changed.",
+  "lastScraped": "2026-12-06T18:11:05.354Z",
   "lastStatus": "empty",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep only as low priority. It is structured and current, but it is dinner music rather than dance.",

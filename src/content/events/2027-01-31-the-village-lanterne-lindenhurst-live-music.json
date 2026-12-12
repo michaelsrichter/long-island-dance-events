@@ -7,6 +7,9 @@
   "timezone": "America/New_York",
   "venueId": "the-village-lanterne-lindenhurst",
   "town": "Lindenhurst",
+  "performerIds": [
+    "gotcha-covered"
+  ],
   "skillLevel": "all-levels",
   "status": "active",
   "sourceId": "iraslist",
@@ -14,8 +17,7 @@
   "sourceName": "Ira's List calendar",
   "sourceRef": "calendar",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-05",
-  "confidence": 0.7,
-  "matchKey": "iraslist|2027-01-31|the-village-lanterne-lindenhurst|gotcha-covered|2027-01-31|special",
-  "reviewNotes": "Band or DJ not researched yet: Gotcha Covered."
+  "lastSeen": "2026-12-11",
+  "confidence": 0.75,
+  "matchKey": "iraslist|2027-01-31|the-village-lanterne-lindenhurst|gotcha-covered|2027-01-31|special"
 }

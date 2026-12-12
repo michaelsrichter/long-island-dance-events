@@ -14,12 +14,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 8,
+    "found": 4,
     "kept": 1,
     "needsReview": 0,
     "outOfArea": 1
   },
-  "lastScraped": "2026-11-29T18:08:03.392Z",
+  "lastScraped": "2026-12-06T18:08:01.943Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Long Island band schedule explicitly invites people to dance and lists Shelter Island, Sag Harbor, Patchogue, and Amagansett shows.",

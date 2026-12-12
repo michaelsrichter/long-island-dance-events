@@ -6,7 +6,7 @@
   "end": "2026-11-28T21:00",
   "timezone": "America/New_York",
   "recurrence": {
-    "rrule": "FREQ=WEEKLY;BYDAY=SA;UNTIL=20261212"
+    "rrule": "FREQ=WEEKLY;BYDAY=SA;UNTIL=20261219"
   },
   "venueId": "canoe-place-inn-cottages-hampton-bays",
   "town": "Hampton Bays",
@@ -14,15 +14,14 @@
     "jeff-leblanc"
   ],
   "skillLevel": "all-levels",
-  "infoUrl": "https://canoeplace.com/event/holidays-in-the-study/2026-11-28/",
-  "status": "hidden",
+  "infoUrl": "https://canoeplace.com/event/holidays-in-the-study/2026-12-12/",
+  "status": "active",
   "sourceId": "canoe-place-inn-cottages-hampton-bays",
-  "sourceUrl": "https://canoeplace.com/event/holidays-in-the-study/2026-11-28/",
+  "sourceUrl": "https://canoeplace.com/event/holidays-in-the-study/2026-12-12/",
   "sourceName": "Canoe Place Inn & Cottages - live music calendar",
-  "sourceRef": "calendar feed 2026-11-28",
+  "sourceRef": "calendar feed 2026-12-12",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-10-05",
+  "lastSeen": "2026-12-06",
   "confidence": 0.9,
-  "matchKey": "canoe-place-inn-cottages-hampton-bays|canoe-place-inn-cottages-hampton-bays||saturday|18:00|live-music|jeff-leblanc||repeat",
-  "reviewNotes": "Hidden automatically because it was not found in the latest canoe-place-inn-cottages-hampton-bays run on 2026-11-02; it may have been cancelled or moved."
+  "matchKey": "canoe-place-inn-cottages-hampton-bays|canoe-place-inn-cottages-hampton-bays||saturday|18:00|live-music|jeff-leblanc||repeat"
 }

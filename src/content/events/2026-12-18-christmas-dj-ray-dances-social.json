@@ -1,6 +1,6 @@
 {
   "title": "Christmas East Coast Swing, Hustle and more social dance at Massapequa Elks Lodge",
-  "summary": "An evening of East Coast Swing, Hustle and more social dancing with music by DJ Ray and DJ Ray Christmas. Snacks are included, and there is an open bar. You do not need a partner.",
+  "summary": "An evening of East Coast Swing, Hustle and more social dancing with music by DJ Ray Christmas and DJ Ray. Snacks are included, and there is an open bar. You do not need a partner.",
   "category": "social-dance",
   "danceStyles": [
     "east-coast-swing",
@@ -17,8 +17,8 @@
   "town": "Massapequa",
   "organizerId": "dj-ray-dances",
   "performerIds": [
-    "dj-ray",
-    "dj-ray-christmas"
+    "dj-ray-christmas",
+    "dj-ray"
   ],
   "skillLevel": "all-levels",
   "status": "active",
@@ -27,7 +27,7 @@
   "sourceName": "The Dance Calendar, December 2026",
   "sourceRef": "page 17",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-12-06",
   "confidence": 0.95,
   "matchKey": "thedancecalendar|massapequa-elks-lodge|dj-ray-dances|friday|20:00|social-dance|dj-ray+dj-ray-christmas|country-two-step+east-coast-swing+hustle+latin-ballroom+line-dancing+west-coast-swing||2026-12-18|christmas"
 }

@@ -10,7 +10,7 @@
     "venueId": "the-pridwin-shelter-island"
   },
   "description": "Shelter Island resort calendar lists weekly live music at The Pridwin with multiple October dates.",
-  "enabled": true,
+  "enabled": false,
   "focus": "music",
   "include": "music|jam|band|musical|concert|acoustic|singer|songwriter|jazz|blues|dj|dance|trio|duo|quartet|guitar|piano",
   "lastCounts": {
@@ -20,9 +20,9 @@
     "outOfArea": 0
   },
   "lastMessage": "HTTP 403 for https://www.caperesorts.com/pridwin/events-calendar",
-  "lastScraped": "2026-11-29T18:12:35.498Z",
+  "lastScraped": "2026-12-06T18:12:30.226Z",
   "lastStatus": "error",
   "rateLimitSeconds": 5,
-  "reviewNotes": "Town-by-town search 2026-10-05: Shelter Island resort calendar lists weekly live music at The Pridwin with multiple October dates.",
+  "reviewNotes": "Town-by-town search 2026-10-05: Shelter Island resort calendar lists weekly live music at The Pridwin with multiple October dates. Paused on 2026-12-06 after 3 failed runs in a row (issue #105).",
   "url": "https://www.caperesorts.com/pridwin/events-calendar"
 }

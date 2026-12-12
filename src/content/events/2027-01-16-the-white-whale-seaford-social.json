@@ -1,0 +1,27 @@
+{
+  "title": "Dance party with Birthday Celebration Michelle & DJ MDW at The White Whale",
+  "summary": "A dance party with Birthday Celebration Michelle & DJ MDW at The White Whale in Seaford. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "social-dance",
+  "danceStyles": [
+    "freestyle"
+  ],
+  "start": "2027-01-16T20:00",
+  "end": "2027-01-16T23:00",
+  "timezone": "America/New_York",
+  "venueId": "the-white-whale-seaford",
+  "town": "Seaford",
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-09",
+  "lastSeen": "2026-12-11",
+  "dancingCues": [
+    "dj"
+  ],
+  "confidence": 0.7,
+  "matchKey": "iraslist|2027-01-16|the-white-whale-seaford|birthday-celebration-michelle-and-dj-mdw|2027-01-16|special",
+  "reviewNotes": "Band or DJ not researched yet: Birthday Celebration Michelle & DJ MDW."
+}

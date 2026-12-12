@@ -15,12 +15,12 @@
   "feedUrl": "https://genecasey.com/events/list/?ical=1",
   "focus": "music",
   "lastCounts": {
-    "found": 20,
-    "kept": 11,
+    "found": 16,
+    "kept": 9,
     "needsReview": 0,
     "outOfArea": 2
   },
-  "lastScraped": "2026-11-29T18:07:42.221Z",
+  "lastScraped": "2026-12-06T18:07:40.411Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep as a filtered band source. Use a venue allowlist so only dance-friendly LI gigs are imported.",

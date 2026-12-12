@@ -1,0 +1,27 @@
+{
+  "title": "Gene Casey & the Lone Sharks at Bay Street Theater & Sag Harbor Center for the Arts",
+  "summary": "Live music by Gene Casey & the Lone Sharks at Bay Street Theater & Sag Harbor Center for the Arts. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-01-02T20:00",
+  "end": "2027-01-02T20:00",
+  "timezone": "America/New_York",
+  "venueId": "bay-street-theater-sag-harbor",
+  "town": "Sag Harbor",
+  "performerIds": [
+    "gene-casey-and-the-lone-sharks"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://genecasey.com/event/nancy-atlas-fireside-sessions-bay-st-sag-habor-special-guest-gene-casey/",
+  "status": "active",
+  "sourceId": "gene-casey-lone-sharks",
+  "sourceUrl": "https://genecasey.com/event/nancy-atlas-fireside-sessions-bay-st-sag-habor-special-guest-gene-casey/",
+  "sourceName": "Gene Casey & the Lone Sharks - show calendar",
+  "sourceRef": "calendar feed 2027-01-02",
+  "firstSeen": "2026-12-06",
+  "lastSeen": "2026-12-06",
+  "dancingCues": [
+    "theater"
+  ],
+  "confidence": 0.9,
+  "matchKey": "gene-casey-lone-sharks|bay-street-theater-sag-harbor||saturday|20:00|live-music|gene-casey-and-the-lone-sharks||2027-01-02"
+}
