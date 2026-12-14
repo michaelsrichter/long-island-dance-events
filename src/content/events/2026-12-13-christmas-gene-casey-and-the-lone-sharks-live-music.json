@@ -12,7 +12,7 @@
   ],
   "skillLevel": "all-levels",
   "infoUrl": "https://genecasey.com/event/another-rockabilly-christmas-at-the-suffolk/",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "gene-casey-lone-sharks",
   "sourceUrl": "https://genecasey.com/event/another-rockabilly-christmas-at-the-suffolk/",
   "sourceName": "Gene Casey & the Lone Sharks - show calendar",
@@ -23,5 +23,6 @@
     "theater"
   ],
   "confidence": 0.9,
-  "matchKey": "gene-casey-lone-sharks|suffolk-theater-riverhead||sunday|17:00|live-music|gene-casey-and-the-lone-sharks||2026-12-13|christmas"
+  "matchKey": "gene-casey-lone-sharks|suffolk-theater-riverhead||sunday|17:00|live-music|gene-casey-and-the-lone-sharks||2026-12-13|christmas",
+  "reviewNotes": "Hidden automatically because it was not found in the latest gene-casey-lone-sharks run on 2026-12-13; it may have been cancelled or moved."
 }

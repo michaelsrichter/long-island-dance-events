@@ -12,7 +12,7 @@
   "price": 8,
   "skillLevel": "all-levels",
   "infoUrl": "https://parkrestaurant.com/events/touch-the-80s-live-10/",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "plattduetsche-park-restaurant-franklin-square",
   "sourceUrl": "https://parkrestaurant.com/events/touch-the-80s-live-10/",
   "sourceName": "Plattduetsche Park Restaurant - live music calendar",
@@ -24,5 +24,5 @@
   ],
   "confidence": 0.7,
   "matchKey": "plattduetsche-park-restaurant-franklin-square|plattduetsche-park-franklin-square||saturday|tba|live-music|touch-the-80s||2027-01-09",
-  "reviewNotes": "No start time found."
+  "reviewNotes": "No start time found. Hidden automatically because it was not found in the latest plattduetsche-park-restaurant-franklin-square run on 2026-12-13; it may have been cancelled or moved."
 }

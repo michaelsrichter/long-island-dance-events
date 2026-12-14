@@ -12,7 +12,7 @@
   "price": 8,
   "skillLevel": "all-levels",
   "infoUrl": "https://parkrestaurant.com/events/the-mystic-live-9/",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "plattduetsche-park-restaurant-franklin-square",
   "sourceUrl": "https://parkrestaurant.com/events/the-mystic-live-9/",
   "sourceName": "Plattduetsche Park Restaurant - live music calendar",
@@ -24,5 +24,5 @@
   ],
   "confidence": 0.7,
   "matchKey": "plattduetsche-park-restaurant-franklin-square|plattduetsche-park-franklin-square||friday|tba|live-music|the-mystic||2027-01-08",
-  "reviewNotes": "No start time found."
+  "reviewNotes": "No start time found. Hidden automatically because it was not found in the latest plattduetsche-park-restaurant-franklin-square run on 2026-12-13; it may have been cancelled or moved."
 }

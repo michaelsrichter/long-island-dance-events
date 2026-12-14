@@ -13,12 +13,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 17,
-    "kept": 17,
+    "found": 16,
+    "kept": 16,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-06T18:07:34.750Z",
+  "lastScraped": "2026-12-14T01:16:32.575Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Saint James wine bar lists weekly Thursday live-music sets from October through December.",

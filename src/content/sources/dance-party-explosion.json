@@ -14,13 +14,14 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 13,
-    "kept": 1,
+    "found": 12,
+    "kept": 0,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-06T18:07:12.308Z",
-  "lastStatus": "ok",
+  "lastMessage": "The adapter found 12 listings but none could be used. The source layout may have changed.",
+  "lastScraped": "2026-12-14T01:16:10.910Z",
+  "lastStatus": "empty",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep because the schedule is clean JSON-LD and the band has an explicit dance-floor signal.",
   "url": "https://dpe-li.com/upcoming-shows/"
