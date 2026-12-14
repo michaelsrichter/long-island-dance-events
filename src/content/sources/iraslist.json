@@ -10,12 +10,12 @@
   "feedUrl": "https://calendar.google.com/calendar/ical/iraslistli%40gmail.com/public/basic.ics",
   "focus": "music",
   "lastCounts": {
-    "found": 572,
-    "kept": 411,
+    "found": 545,
+    "kept": 386,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-13T01:59:28.935Z",
+  "lastScraped": "2026-12-14T01:52:45.435Z",
   "lastStatus": "ok",
   "permission": {
     "note": "Ira's List publishes this calendar publicly. Google documents the public iCal address as the way for other apps to subscribe (support.google.com/calendar/answer/37083). We read only that feed, once per run, with caching.",
