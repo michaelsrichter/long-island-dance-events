@@ -1,0 +1,24 @@
+{
+  "title": "Joey Dee at Bacaro Italian Tavern",
+  "summary": "Live music by Joey Dee at Bacaro Italian Tavern. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-16T18:00",
+  "end": "2026-12-16T21:00",
+  "timezone": "America/New_York",
+  "venueId": "bacaro-italian-tavern-massapequa-park",
+  "town": "Massapequa Park",
+  "performerIds": [
+    "joey-dee"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/7d3358da-fd45-4e10-90c1-cbef2568a417",
+  "status": "active",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/7d3358da-fd45-4e10-90c1-cbef2568a417",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-16",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "confidence": 0.9,
+  "matchKey": "webtunes-li|bacaro-italian-tavern-massapequa-park||wednesday|18:00|live-music|joey-dee||2026-12-16"
+}
