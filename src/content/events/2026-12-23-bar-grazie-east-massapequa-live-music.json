@@ -1,0 +1,25 @@
+{
+  "title": "Steve Beach Family Duo at Bar Grazie",
+  "summary": "Live music by Steve Beach Family Duo at Bar Grazie in East Massapequa. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "live-music",
+  "start": "2026-12-23T19:00",
+  "end": "2026-12-23T22:00",
+  "timezone": "America/New_York",
+  "venueId": "bar-grazie-east-massapequa",
+  "town": "East Massapequa",
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "dancingCues": [
+    "acoustic",
+    "outdoor"
+  ],
+  "confidence": 0.7,
+  "matchKey": "iraslist|2026-12-23|bar-grazie-east-massapequa|steve-beach-family-duo|2026-12-23|special",
+  "reviewNotes": "Band or DJ not researched yet: Steve Beach Family Duo. New venue was added automatically. Check it."
+}
