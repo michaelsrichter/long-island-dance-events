@@ -8,7 +8,7 @@
   "venueId": "rocky-point-ale-house-rocky-point",
   "town": "Rocky Point",
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "iraslist",
   "sourceUrl": "https://www.iraslistli.com/",
   "sourceName": "Ira's List calendar",
@@ -20,5 +20,5 @@
   ],
   "confidence": 0.7,
   "matchKey": "iraslist|2027-01-13|rocky-point-ale-house-rocky-point|posp-rocky-point-ale-house-open-mic-jam|2027-01-13|special",
-  "reviewNotes": "Band or DJ not researched yet: Jam."
+  "reviewNotes": "Band or DJ not researched yet: Jam. Hidden automatically because it was not found in the latest iraslist run on 2026-12-16; it may have been cancelled or moved."
 }
