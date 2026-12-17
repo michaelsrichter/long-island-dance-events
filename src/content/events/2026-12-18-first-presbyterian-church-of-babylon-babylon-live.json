@@ -1,0 +1,22 @@
+{
+  "title": "Live music at First Presbyterian Church Of Babylon",
+  "summary": "Live music at First Presbyterian Church Of Babylon. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-18T19:00",
+  "end": "2026-12-18T19:00",
+  "timezone": "America/New_York",
+  "venueId": "first-presbyterian-church-of-babylon-babylon",
+  "town": "Babylon",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://ilovebabylon.com/event/long-island-resound-handbell-ensemble-believe/",
+  "status": "active",
+  "sourceId": "i-love-babylon",
+  "sourceUrl": "https://ilovebabylon.com/event/long-island-resound-handbell-ensemble-believe/",
+  "sourceName": "I Love Babylon events",
+  "sourceRef": "calendar feed 2026-12-18",
+  "firstSeen": "2026-12-17",
+  "lastSeen": "2026-12-17",
+  "confidence": 0.85,
+  "matchKey": "i-love-babylon|first-presbyterian-church-of-babylon-babylon||friday|19:00|live-music|||2026-12-18",
+  "reviewNotes": "New venue was added automatically. Check it."
+}

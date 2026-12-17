@@ -1,0 +1,25 @@
+{
+  "title": "Christmas show with Second Verse Sound and Lavish Life Christmas at Daisy's Nashville Lounge (Miller Place)",
+  "summary": "Live music by Second Verse Sound and Lavish Life Christmas at Daisy's Nashville Lounge (Miller Place). The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-26T19:00",
+  "end": "2026-12-26T23:59",
+  "timezone": "America/New_York",
+  "venueId": "daisys-nashville-lounge-miller-place",
+  "town": "Miller Place",
+  "performerIds": [
+    "second-verse-sound"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://daisysli.com/event/second-verse-sound-lavish-life-christmas/",
+  "status": "active",
+  "sourceId": "daisys-miller-place",
+  "sourceUrl": "https://daisysli.com/event/second-verse-sound-lavish-life-christmas/",
+  "sourceName": "Daisy's (Miller Place) - live music calendar",
+  "sourceRef": "calendar feed 2026-12-26",
+  "firstSeen": "2026-12-17",
+  "lastSeen": "2026-12-17",
+  "confidence": 0.9,
+  "matchKey": "daisys-miller-place|daisys-nashville-lounge-miller-place||saturday|19:00|live-music|lavishlifechristmas+second-verse-sound||2026-12-26|christmas",
+  "reviewNotes": "Band or DJ not researched yet: Lavish Life Christmas."
+}

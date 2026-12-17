@@ -13,14 +13,13 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 0,
-    "kept": 0,
+    "found": 5,
+    "kept": 5,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastMessage": "The adapter found 0 listings but none could be used. The source layout may have changed.",
-  "lastScraped": "2026-12-15T08:00:24.821Z",
-  "lastStatus": "empty",
+  "lastScraped": "2026-12-17T16:57:53.880Z",
+  "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Patchogue barbecue venue calendar lists live bands and jams most Wednesdays, Fridays, and Saturdays through October.",
   "url": "https://www.bobbique.com/upcoming-events/"

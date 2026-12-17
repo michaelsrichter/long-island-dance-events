@@ -12,7 +12,7 @@
   ],
   "skillLevel": "all-levels",
   "infoUrl": "https://daisysli.com/event/upside-down-band-3/",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "daisys-miller-place",
   "sourceUrl": "https://daisysli.com/event/upside-down-band-3/",
   "sourceName": "Daisy's (Miller Place) - live music calendar",
@@ -20,5 +20,6 @@
   "firstSeen": "2026-12-10",
   "lastSeen": "2026-12-15",
   "confidence": 0.9,
-  "matchKey": "daisys-miller-place|daisys-nashville-lounge-miller-place||friday|19:00|live-music|upside-down-band||2026-12-18"
+  "matchKey": "daisys-miller-place|daisys-nashville-lounge-miller-place||friday|19:00|live-music|upside-down-band||2026-12-18",
+  "reviewNotes": "Hidden automatically because it was not found in the latest daisys-miller-place run on 2026-12-17; it may have been cancelled or moved."
 }

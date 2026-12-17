@@ -14,14 +14,13 @@
   "focus": "music",
   "include": "\\b(danc\\w*|ballroom|swing|music|concerts?|bands?|tributes?|jazz|blues|rock|rock (?:and|n|&) roll|rockin'?|motown|doo.?wop|country|orchestra|symphony|tenors|acoustic|unplugged|singers?|songs)\\b",
   "lastCounts": {
-    "found": 0,
-    "kept": 0,
+    "found": 25,
+    "kept": 10,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastMessage": "The adapter found 0 listings but none could be used. The source layout may have changed.",
-  "lastScraped": "2026-12-15T08:01:04.820Z",
-  "lastStatus": "empty",
+  "lastScraped": "2026-12-17T16:58:32.270Z",
+  "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep only as low priority for live music. It is a listening/theatre source rather than a dance source.",
   "url": "https://www.patchoguetheatre.org/events/"

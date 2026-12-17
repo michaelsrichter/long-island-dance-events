@@ -1,0 +1,27 @@
+{
+  "title": "Social dance with DJ Carter at Daisy's Nashville Lounge (Miller Place)",
+  "summary": "An evening of social dancing with music by DJ Carter.",
+  "category": "social-dance",
+  "start": "2026-12-19T21:00",
+  "end": "2026-12-19T23:00",
+  "timezone": "America/New_York",
+  "venueId": "daisys-nashville-lounge-miller-place",
+  "town": "Miller Place",
+  "performerIds": [
+    "dj-carter"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://daisysli.com/event/the-right-mixx-2/",
+  "status": "active",
+  "sourceId": "daisys-miller-place",
+  "sourceUrl": "https://daisysli.com/event/the-right-mixx-2/",
+  "sourceName": "Daisy's (Miller Place) - live music calendar",
+  "sourceRef": "calendar feed 2026-12-19",
+  "firstSeen": "2026-12-17",
+  "lastSeen": "2026-12-17",
+  "dancingCues": [
+    "dj"
+  ],
+  "confidence": 0.9,
+  "matchKey": "daisys-miller-place|daisys-nashville-lounge-miller-place||saturday|21:00|social-dance|dj-carter||2026-12-19"
+}

@@ -10,7 +10,7 @@
     "caveman-experiment"
   ],
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "bartini-babylon",
   "sourceUrl": "https://www.bartinibabylon.com/event-calendar",
   "sourceName": "Bartini Bar & Lounge (Babylon) - event calendar",
@@ -18,5 +18,6 @@
   "firstSeen": "2026-10-29",
   "lastSeen": "2026-12-15",
   "confidence": 0.8,
-  "matchKey": "bartini-babylon|bartini-babylon||sunday|20:30|live-music|caveman-experiment||2026-12-27"
+  "matchKey": "bartini-babylon|bartini-babylon||sunday|20:30|live-music|caveman-experiment||2026-12-27",
+  "reviewNotes": "Hidden automatically because it was not found in the latest bartini-babylon run on 2026-12-17; it may have been cancelled or moved."
 }
