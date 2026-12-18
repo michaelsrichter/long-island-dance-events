@@ -10,7 +10,7 @@
     "the-max-the-ultimate-90s-party"
   ],
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "the-max-the-ultimate-90s-party",
   "sourceUrl": "https://wearethemaxny.com/shows",
   "sourceName": "The Max: The Ultimate 90's Party - live music calendar",
@@ -18,5 +18,6 @@
   "firstSeen": "2026-11-22",
   "lastSeen": "2026-11-22",
   "confidence": 0.8,
-  "matchKey": "the-max-the-ultimate-90s-party|89-north-music-venue-patchogue||saturday|20:00|live-music|the-max-the-ultimate-90s-party||2026-12-12"
+  "matchKey": "the-max-the-ultimate-90s-party|89-north-music-venue-patchogue||saturday|20:00|live-music|the-max-the-ultimate-90s-party||2026-12-12",
+  "reviewNotes": "Hidden automatically because it was not found in the latest the-max-the-ultimate-90s-party run on 2026-12-06; it may have been cancelled or moved."
 }

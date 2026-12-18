@@ -14,12 +14,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 6,
+    "found": 5,
     "kept": 1,
     "needsReview": 0,
     "outOfArea": 1
   },
-  "lastScraped": "2026-11-29T18:07:25.413Z",
+  "lastScraped": "2026-12-14T01:16:21.266Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep because it has many LI public dates soon and useful repeat venue signals.",

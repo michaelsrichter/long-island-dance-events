@@ -1,0 +1,26 @@
+{
+  "title": "One Track Mind at Repeal XVIII",
+  "summary": "Live music by One Track Mind at Repeal XVIII in Huntington. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "live-music",
+  "danceStyles": [
+    "freestyle"
+  ],
+  "start": "2027-02-06T20:30",
+  "end": "2027-02-06T23:30",
+  "timezone": "America/New_York",
+  "venueId": "repeal-xviii-huntington",
+  "town": "Huntington",
+  "performerIds": [
+    "one-track-mind"
+  ],
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-17",
+  "lastSeen": "2026-12-18",
+  "confidence": 0.75,
+  "matchKey": "iraslist|2027-02-06|repeal-xviii-huntington|one-track-mind|2027-02-06|special"
+}

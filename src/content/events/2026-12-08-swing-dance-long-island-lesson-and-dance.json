@@ -14,13 +14,13 @@
     "east-coast"
   ],
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "past",
   "sourceId": "sdli-events",
   "sourceUrl": "https://www.sdli.org/index.php/sdli/events/",
   "sourceName": "Swing Dance Long Island (SDLI) - upcoming events",
   "sourceRef": "events page 2026-12-08",
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-12-06",
   "confidence": 0.6,
   "matchKey": "sdli-events|huntington-moose-lodge|swing-dance-long-island|tuesday|tba|lesson-party|east-coast|east-coast-swing|2026-12-08",
   "reviewNotes": "No start time found."

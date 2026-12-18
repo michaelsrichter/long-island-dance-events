@@ -1,0 +1,11 @@
+{
+  "name": "First Presbyterian Church Of Babylon",
+  "address": "79 E Main St",
+  "county": "Suffolk",
+  "reviewNotes": "Added automatically from I Love Babylon events. Check the name and address; research the dance floor.",
+  "state": "NY",
+  "town": "Babylon",
+  "latitude": 40.696905,
+  "longitude": -73.321872,
+  "coordinatesSource": "U.S. Census Bureau Geocoder"
+}

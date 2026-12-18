@@ -1,0 +1,26 @@
+{
+  "title": "One Track Mind at Memories 2 Bar & Grill",
+  "summary": "Live music by One Track Mind at Memories 2 Bar & Grill in Williston Park. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "live-music",
+  "danceStyles": [
+    "freestyle"
+  ],
+  "start": "2027-01-29T20:30",
+  "end": "2027-01-29T23:30",
+  "timezone": "America/New_York",
+  "venueId": "memories-2-bar-and-grill-williston-park",
+  "town": "Williston Park",
+  "performerIds": [
+    "one-track-mind"
+  ],
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-17",
+  "lastSeen": "2026-12-18",
+  "confidence": 0.75,
+  "matchKey": "iraslist|2027-01-29|memories-2-bar-and-grill-williston-park|one-track-mind|2027-01-29|special"
+}

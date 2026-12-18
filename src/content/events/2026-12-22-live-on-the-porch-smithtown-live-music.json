@@ -8,7 +8,7 @@
   "town": "Smithtown",
   "price": 63.35,
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "live-on-the-porch",
   "sourceUrl": "https://liveontheporch.com/events/",
   "sourceName": "Live On The Porch (Smithtown) - show calendar",
@@ -17,5 +17,5 @@
   "lastSeen": "2026-11-29",
   "confidence": 0.85,
   "matchKey": "live-on-the-porch|live-on-the-porch-smithtown||tuesday|20:00|live-music|johnvspaul||2026-12-22",
-  "reviewNotes": "Band or DJ not researched yet: John vs Paul."
+  "reviewNotes": "Band or DJ not researched yet: John vs Paul. Hidden automatically because it was not found in the latest live-on-the-porch run on 2026-12-06; it may have been cancelled or moved."
 }

@@ -1,0 +1,23 @@
+{
+  "title": "Gen X at Daisy's Nashville Lounge (Miller Place)",
+  "summary": "Live music by Gen X at Daisy's Nashville Lounge (Miller Place) in Miller Place. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "live-music",
+  "start": "2027-01-29T20:00",
+  "end": "2027-01-29T23:00",
+  "timezone": "America/New_York",
+  "venueId": "daisys-nashville-lounge-miller-place",
+  "town": "Miller Place",
+  "performerIds": [
+    "gen-x"
+  ],
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-18",
+  "confidence": 0.75,
+  "matchKey": "iraslist|2027-01-29|daisys-nashville-lounge-miller-place|gen-x-daisys-miller-place|2027-01-29|special"
+}

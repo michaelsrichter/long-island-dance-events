@@ -8,14 +8,14 @@
   "venueId": "off-the-brook-merrick",
   "town": "Merrick",
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "iraslist",
   "sourceUrl": "https://www.iraslistli.com/",
   "sourceName": "Ira's List calendar",
   "sourceRef": "calendar",
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-06",
   "confidence": 0.7,
   "matchKey": "iraslist|2026-12-19|off-the-brook-merrick|j-ess-and-mia|2026-12-19|special",
-  "reviewNotes": "Band or DJ not researched yet: J ess & Mia."
+  "reviewNotes": "Band or DJ not researched yet: J ess & Mia. Hidden automatically because it was not found in the latest iraslist run on 2026-12-07; it may have been cancelled or moved."
 }

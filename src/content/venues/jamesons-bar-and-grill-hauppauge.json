@@ -1,0 +1,11 @@
+{
+  "name": "Jameson's Bar & Grill",
+  "address": "661 Old Willets Path",
+  "county": "Suffolk",
+  "reviewNotes": "Added automatically from Ira's List's calendar. Check the name and address; research the dance floor.",
+  "state": "NY",
+  "town": "Hauppauge",
+  "latitude": 40.81293,
+  "longitude": -73.232958,
+  "coordinatesSource": "U.S. Census Bureau Geocoder"
+}

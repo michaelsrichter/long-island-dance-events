@@ -15,7 +15,7 @@
   ],
   "skillLevel": "all-levels",
   "infoUrl": "https://genecasey.com/event/gene-casey-at-bedell-cellars-2/",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "gene-casey-lone-sharks",
   "sourceUrl": "https://genecasey.com/event/gene-casey-at-bedell-cellars-2/",
   "sourceName": "Gene Casey & the Lone Sharks - show calendar",
@@ -26,5 +26,6 @@
     "afternoon"
   ],
   "confidence": 0.9,
-  "matchKey": "gene-casey-lone-sharks|bedell-cellars-cutchogue||sunday|13:00|live-music|gene-casey-and-the-lone-sharks|latin-ballroom|2026-12-13"
+  "matchKey": "gene-casey-lone-sharks|bedell-cellars-cutchogue||sunday|13:00|live-music|gene-casey-and-the-lone-sharks|latin-ballroom|2026-12-13",
+  "reviewNotes": "Hidden automatically because it was not found in the latest gene-casey-lone-sharks run on 2026-12-06; it may have been cancelled or moved."
 }
