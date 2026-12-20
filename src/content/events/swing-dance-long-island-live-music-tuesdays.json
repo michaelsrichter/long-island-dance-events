@@ -17,7 +17,7 @@
   "town": "Greenlawn",
   "organizerId": "swing-dance-long-island",
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "sdli-events",
   "sourceUrl": "https://www.sdli.org/index.php/sdli/events/",
   "sourceName": "Swing Dance Long Island (SDLI) - upcoming events",
@@ -26,5 +26,5 @@
   "lastSeen": "2026-12-13",
   "confidence": 0.6,
   "matchKey": "sdli-events|huntington-moose-lodge|swing-dance-long-island|tuesday|tba|live-music||east-coast-swing+lindy-hop|repeat",
-  "reviewNotes": "No start time found."
+  "reviewNotes": "No start time found. Hidden automatically because it was not found in the latest sdli-events run on 2026-12-20; it may have been cancelled or moved."
 }

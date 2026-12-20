@@ -15,11 +15,11 @@
   "focus": "music",
   "lastCounts": {
     "found": 10,
-    "kept": 5,
+    "kept": 3,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-14T01:20:36.149Z",
+  "lastScraped": "2026-12-20T15:30:23.646Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep as a strong source with many public LI bar gigs and repeat venues.",

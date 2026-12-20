@@ -13,12 +13,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 5,
-    "kept": 5,
+    "found": 4,
+    "kept": 4,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-14T01:21:36.100Z",
+  "lastScraped": "2026-12-20T15:31:22.253Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Wantagh restaurant page lists weekly dated bands and singers from October into December.",

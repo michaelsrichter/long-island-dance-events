@@ -14,12 +14,13 @@
   "focus": "music",
   "lastCounts": {
     "found": 1,
-    "kept": 1,
+    "kept": 0,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-14T01:17:12.010Z",
-  "lastStatus": "ok",
+  "lastMessage": "The adapter found 1 listings but none could be used. The source layout may have changed.",
+  "lastScraped": "2026-12-20T15:26:59.896Z",
+  "lastStatus": "empty",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep only as low priority. It is current but is a listening-room jazz source.",
   "url": "https://jazzatthebarn.com/"

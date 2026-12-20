@@ -14,12 +14,12 @@
   "feedUrl": "https://amicirestaurant.org/events/?ical=1",
   "focus": "music",
   "lastCounts": {
-    "found": 10,
-    "kept": 3,
+    "found": 8,
+    "kept": 1,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-14T01:13:39.671Z",
+  "lastScraped": "2026-12-20T15:23:31.394Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Mount Sinai restaurant calendar lists weekly Friday and Saturday live music events through October.",

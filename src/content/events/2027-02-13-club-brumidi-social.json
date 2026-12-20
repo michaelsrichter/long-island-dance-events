@@ -13,7 +13,7 @@
   "organizerId": "club-brumidi",
   "skillLevel": "all-levels",
   "infoUrl": "https://sonsofitalyli.com/event/valentines-dinner-dance/",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "brumidi-lodge-deer-park",
   "sourceUrl": "https://sonsofitalyli.com/event/valentines-dinner-dance/",
   "sourceName": "Club Brumidi at Brumidi Lodge (Deer Park) - events",
@@ -22,5 +22,5 @@
   "lastSeen": "2026-12-13",
   "confidence": 0.6,
   "matchKey": "brumidi-lodge-deer-park|brumidi-lodge|club-brumidi|saturday|tba|social-dance||ballroom+latin-ballroom|2027-02-13",
-  "reviewNotes": "No start time found."
+  "reviewNotes": "No start time found. Hidden automatically because it was not found in the latest brumidi-lodge-deer-park run on 2026-12-20; it may have been cancelled or moved."
 }

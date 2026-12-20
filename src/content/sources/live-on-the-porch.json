@@ -13,12 +13,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 9,
-    "kept": 9,
+    "found": 13,
+    "kept": 13,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-14T01:19:58.982Z",
+  "lastScraped": "2026-12-20T15:29:46.987Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep only as low priority for live music. It is structured and current, but it is a listening/concert room.",

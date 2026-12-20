@@ -1,0 +1,26 @@
+{
+  "title": "Ballroom and Latin dance with live music at Brumidi Lodge (Sons of Italy)",
+  "summary": "Dance to live music. Dance styles: Ballroom and Latin. Food is included, and there is a cash bar.",
+  "category": "live-music",
+  "danceStyles": [
+    "ballroom",
+    "latin-ballroom"
+  ],
+  "start": "2027-02-13T18:00",
+  "end": "2027-02-13T22:00",
+  "timezone": "America/New_York",
+  "venueId": "brumidi-lodge",
+  "town": "Deer Park",
+  "organizerId": "club-brumidi",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://sonsofitalyli.com/event/valentines-dinner-dance/",
+  "status": "active",
+  "sourceId": "brumidi-lodge-deer-park",
+  "sourceUrl": "https://sonsofitalyli.com/event/valentines-dinner-dance/",
+  "sourceName": "Club Brumidi at Brumidi Lodge (Deer Park) - events",
+  "sourceRef": "event page 2027-02-13",
+  "firstSeen": "2026-12-20",
+  "lastSeen": "2026-12-20",
+  "confidence": 0.8,
+  "matchKey": "brumidi-lodge-deer-park|brumidi-lodge|club-brumidi|saturday|18:00|live-music||ballroom+latin-ballroom|2027-02-13"
+}

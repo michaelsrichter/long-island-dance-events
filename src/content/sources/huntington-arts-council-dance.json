@@ -10,12 +10,12 @@
   "feedUrl": "https://www.huntingtonarts.org/events/category/dance/?ical=1",
   "focus": "dance",
   "lastCounts": {
-    "found": 6,
-    "kept": 6,
+    "found": 5,
+    "kept": 5,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-14T01:22:15.341Z",
+  "lastScraped": "2026-12-20T15:32:01.269Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep only as a fallback. The feed is clean but mostly duplicates SDLI.",
