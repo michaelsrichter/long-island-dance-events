@@ -1,0 +1,11 @@
+{
+  "name": "A New Year's Eve Gala",
+  "address": "200 E Shore Drive",
+  "county": "Nassau",
+  "reviewNotes": "Added automatically from Ira's List's calendar. Check the name and address; research the dance floor.",
+  "state": "NY",
+  "town": "Massapequa",
+  "latitude": 40.658083,
+  "longitude": -73.433058,
+  "coordinatesSource": "U.S. Census Bureau Geocoder"
+}

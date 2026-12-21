@@ -8,7 +8,7 @@
   "venueId": "neighborhood-tavern-farmingdale",
   "town": "Farmingdale",
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "iraslist",
   "sourceUrl": "https://www.iraslistli.com/",
   "sourceName": "Ira's List calendar",
@@ -17,5 +17,5 @@
   "lastSeen": "2026-12-20",
   "confidence": 0.7,
   "matchKey": "iraslist|2027-01-30|neighborhood-tavern-farmingdale|time-machine-debut|2027-01-30|special",
-  "reviewNotes": "Band or DJ not researched yet: Time Machine Debut."
+  "reviewNotes": "Band or DJ not researched yet: Time Machine Debut. Hidden automatically because it was not found in the latest iraslist run on 2026-12-21; it may have been cancelled or moved."
 }

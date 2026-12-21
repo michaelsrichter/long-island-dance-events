@@ -1,0 +1,26 @@
+{
+  "title": "Dance party at Farrell's W Islip",
+  "summary": "A dance party at Farrell's W Islip in West Islip. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "social-dance",
+  "danceStyles": [
+    "freestyle"
+  ],
+  "start": "2027-01-09T20:00",
+  "end": "2027-01-09T23:00",
+  "timezone": "America/New_York",
+  "venueId": "farrells-w-islip-west-islip",
+  "town": "West Islip",
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-21",
+  "dancingCues": [
+    "dj"
+  ],
+  "confidence": 0.75,
+  "matchKey": "iraslist|2027-01-09|farrells-w-islip-west-islip|dj|2027-01-09|special"
+}

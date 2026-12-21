@@ -8,7 +8,7 @@
   "venueId": "bellmore-movies-showplace-bellmore",
   "town": "Bellmore",
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "iraslist",
   "sourceUrl": "https://www.iraslistli.com/",
   "sourceName": "Ira's List calendar",
@@ -19,5 +19,6 @@
     "theater"
   ],
   "confidence": 0.75,
-  "matchKey": "iraslist|2027-01-16|bellmore-movies-showplace-bellmore|streetfighter-rolls-into-the-bellmore|2027-01-16|special"
+  "matchKey": "iraslist|2027-01-16|bellmore-movies-showplace-bellmore|streetfighter-rolls-into-the-bellmore|2027-01-16|special",
+  "reviewNotes": "Hidden automatically because it was not found in the latest iraslist run on 2026-12-21; it may have been cancelled or moved."
 }
