@@ -14,11 +14,11 @@
   "focus": "music",
   "lastCounts": {
     "found": 11,
-    "kept": 11,
+    "kept": 9,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-17T16:57:45.885Z",
+  "lastScraped": "2026-12-21T19:58:21.681Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it. The event-calendar page has many current local bar-band dates, but the dance signal is indirect.",

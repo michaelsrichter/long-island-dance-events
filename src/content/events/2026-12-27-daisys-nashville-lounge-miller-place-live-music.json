@@ -1,0 +1,29 @@
+{
+  "title": "Live music at Daisy's Nashville Lounge (Miller Place)",
+  "summary": "Live music at Daisy's Nashville Lounge (Miller Place). The dancing score on this page says whether people usually dance. Dance styles: Line Dancing.",
+  "category": "live-music",
+  "danceStyles": [
+    "line-dancing"
+  ],
+  "start": "2026-12-27T16:00",
+  "end": "2026-12-27T20:00",
+  "timezone": "America/New_York",
+  "venueId": "daisys-nashville-lounge-miller-place",
+  "town": "Miller Place",
+  "isFree": true,
+  "skillLevel": "all-levels",
+  "infoUrl": "https://daisysli.com/event/line-dance-night/",
+  "status": "active",
+  "sourceId": "daisys-miller-place",
+  "sourceUrl": "https://daisysli.com/event/line-dance-night/",
+  "sourceName": "Daisy's (Miller Place) - live music calendar",
+  "sourceRef": "calendar feed 2026-12-27",
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-21",
+  "dancingCues": [
+    "afternoon",
+    "dance-party"
+  ],
+  "confidence": 0.9,
+  "matchKey": "daisys-miller-place|daisys-nashville-lounge-miller-place||sunday|16:00|live-music||line-dancing|2026-12-27"
+}

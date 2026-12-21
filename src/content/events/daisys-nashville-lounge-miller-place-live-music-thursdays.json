@@ -6,7 +6,7 @@
   "end": "2026-11-05T21:00",
   "timezone": "America/New_York",
   "recurrence": {
-    "rrule": "FREQ=WEEKLY;BYDAY=TH;UNTIL=20261224",
+    "rrule": "FREQ=WEEKLY;BYDAY=TH;UNTIL=20261231",
     "exdates": [
       "2026-12-03"
     ]
@@ -16,14 +16,14 @@
   "price": 5,
   "priceMax": 12,
   "skillLevel": "all-levels",
-  "infoUrl": "https://daisysli.com/event/thursdays-with-two-social/2026-12-17/",
+  "infoUrl": "https://daisysli.com/event/thursdays-with-two-social/2026-12-24/",
   "status": "active",
   "sourceId": "daisys-miller-place",
-  "sourceUrl": "https://daisysli.com/event/thursdays-with-two-social/2026-12-17/",
+  "sourceUrl": "https://daisysli.com/event/thursdays-with-two-social/2026-12-24/",
   "sourceName": "Daisy's (Miller Place) - live music calendar",
-  "sourceRef": "calendar feed 2026-12-17",
+  "sourceRef": "calendar feed 2026-12-24",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-17",
+  "lastSeen": "2026-12-21",
   "confidence": 0.85,
   "matchKey": "daisys-miller-place|daisys-nashville-lounge-miller-place||thursday|21:00|live-music|||repeat"
 }

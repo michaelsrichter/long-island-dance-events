@@ -1,0 +1,11 @@
+{
+  "name": "VERN Restaurant & Bar",
+  "address": "301 Bergen Ave",
+  "county": "Suffolk",
+  "reviewNotes": "Added automatically from I Love Babylon events. Check the name and address; research the dance floor.",
+  "state": "NY",
+  "town": "West Babylon",
+  "latitude": 40.679469,
+  "longitude": -73.340029,
+  "coordinatesSource": "U.S. Census Bureau Geocoder"
+}
