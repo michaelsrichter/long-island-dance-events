@@ -1,0 +1,24 @@
+{
+  "title": "Lisa Polizzi at Bayman’s Clam Bar",
+  "summary": "Live music by Lisa Polizzi at Bayman’s Clam Bar. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-26T18:30",
+  "end": "2026-12-26T21:30",
+  "timezone": "America/New_York",
+  "venueId": "baymans-clam-bar-patchogue",
+  "town": "Patchogue",
+  "performerIds": [
+    "lisa-polizzi"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/073af02b980cc518eb6863a1d0370744f59bcefb",
+  "status": "active",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/073af02b980cc518eb6863a1d0370744f59bcefb",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-26",
+  "firstSeen": "2026-12-24",
+  "lastSeen": "2026-12-24",
+  "confidence": 0.9,
+  "matchKey": "webtunes-li|baymans-clam-bar-patchogue||saturday|18:30|live-music|lisa-polizzi||2026-12-26"
+}

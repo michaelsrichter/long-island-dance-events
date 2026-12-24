@@ -14,13 +14,14 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 8,
-    "kept": 1,
+    "found": 4,
+    "kept": 0,
     "needsReview": 0,
     "outOfArea": 1
   },
-  "lastScraped": "2026-11-29T18:08:03.392Z",
-  "lastStatus": "ok",
+  "lastMessage": "The adapter found 4 listings but none could be used. The source layout may have changed.",
+  "lastScraped": "2026-12-20T15:26:49.597Z",
+  "lastStatus": "empty",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Long Island band schedule explicitly invites people to dance and lists Shelter Island, Sag Harbor, Patchogue, and Amagansett shows.",
   "url": "https://hoodooloungers.com/schedule"

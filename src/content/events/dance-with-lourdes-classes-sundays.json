@@ -1,0 +1,34 @@
+{
+  "title": "Beginner West Coast Swing class at Huntington Moose Lodge",
+  "summary": "Group class in West Coast Swing for beginners.",
+  "category": "class-lesson",
+  "danceStyles": [
+    "west-coast-swing"
+  ],
+  "start": "2027-01-31T14:00",
+  "end": "2027-01-31T17:00",
+  "timezone": "America/New_York",
+  "recurrence": {
+    "rdates": [
+      "2027-02-28",
+      "2027-03-28",
+      "2027-04-18"
+    ]
+  },
+  "venueId": "huntington-moose-lodge",
+  "town": "Greenlawn",
+  "organizerId": "dance-with-lourdes",
+  "skillLevel": "beginner",
+  "status": "active",
+  "sourceId": "diva-lourdes-gcal",
+  "sourceUrl": "https://calendar.google.com/calendar/ical/0q5vgpcdjbs2ioqoebrgv8bn0s%40group.calendar.google.com/public/basic.ics",
+  "sourceName": "DiVa Ballroom / Dance with Lourdes Cruz - Long Island Google Calendar",
+  "sourceRef": "calendar feed 2027-03-28",
+  "firstSeen": "2026-12-20",
+  "lastSeen": "2026-12-20",
+  "dancingCues": [
+    "afternoon"
+  ],
+  "confidence": 0.9,
+  "matchKey": "diva-lourdes-gcal|huntington-moose-lodge|dance-with-lourdes|sunday|14:00|class-lesson||west-coast-swing|repeat"
+}

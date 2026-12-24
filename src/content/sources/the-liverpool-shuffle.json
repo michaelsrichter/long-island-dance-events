@@ -14,13 +14,14 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 33,
-    "kept": 1,
+    "found": 32,
+    "kept": 0,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-11-29T18:12:20.069Z",
-  "lastStatus": "ok",
+  "lastMessage": "The adapter found 32 listings but none could be used. The source layout may have changed.",
+  "lastScraped": "2026-12-20T15:31:01.507Z",
+  "lastStatus": "empty",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Beatles tribute band calendar lists multiple Long Island restaurant, beach and cruise gigs into 2027.",
   "url": "https://www.theliverpoolshuffle.com/calendar/"

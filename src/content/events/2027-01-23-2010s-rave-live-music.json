@@ -1,0 +1,24 @@
+{
+  "title": "2010's RAVE at Mulcahy's",
+  "summary": "Live music by 2010's RAVE at Mulcahy's. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-01-23T21:00",
+  "end": "2027-01-23T23:30",
+  "timezone": "America/New_York",
+  "venueId": "mulcahys-wantagh",
+  "town": "Wantagh",
+  "performerIds": [
+    "2010s-rave"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://mulcahyslongisland.com/event/2010s-rave/",
+  "status": "active",
+  "sourceId": "mulcahys-wantagh",
+  "sourceUrl": "https://mulcahyslongisland.com/event/2010s-rave/",
+  "sourceName": "Mulcahy's (Wantagh) - concerts and dance parties",
+  "sourceRef": "calendar feed 2027-01-23",
+  "firstSeen": "2026-12-17",
+  "lastSeen": "2026-12-21",
+  "confidence": 0.9,
+  "matchKey": "mulcahys-wantagh|mulcahys-wantagh||saturday|21:00|live-music|2010s-rave||2027-01-23"
+}

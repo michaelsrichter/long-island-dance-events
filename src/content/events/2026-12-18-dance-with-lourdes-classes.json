@@ -16,13 +16,13 @@
   "organizerId": "dance-with-lourdes",
   "price": 25,
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "past",
   "sourceId": "diva-lourdes-gcal",
   "sourceUrl": "https://calendar.google.com/calendar/ical/0q5vgpcdjbs2ioqoebrgv8bn0s%40group.calendar.google.com/public/basic.ics",
   "sourceName": "DiVa Ballroom / Dance with Lourdes Cruz - Long Island Google Calendar",
   "sourceRef": "calendar feed 2026-12-18",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-12-13",
   "confidence": 0.9,
   "matchKey": "diva-lourdes-gcal|brumidi-lodge|dance-with-lourdes|friday|19:00|class-lesson||ballroom+hustle+latin-ballroom+west-coast-swing|2026-12-18"
 }

@@ -1,0 +1,28 @@
+{
+  "title": "Wonderous Stories at Plattduetsche Park Restaurant",
+  "summary": "Live music by Wonderous Stories at Plattduetsche Park Restaurant. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-02-13",
+  "timezone": "America/New_York",
+  "venueId": "plattduetsche-park-franklin-square",
+  "town": "Franklin Square",
+  "performerIds": [
+    "wonderous-stories"
+  ],
+  "price": 8,
+  "skillLevel": "all-levels",
+  "infoUrl": "https://parkrestaurant.com/events/wonderous-stories-live-4/",
+  "status": "active",
+  "sourceId": "plattduetsche-park-restaurant-franklin-square",
+  "sourceUrl": "https://parkrestaurant.com/events/wonderous-stories-live-4/",
+  "sourceName": "Plattduetsche Park Restaurant - live music calendar",
+  "sourceRef": "event data on the page 2027-02-13",
+  "firstSeen": "2026-12-20",
+  "lastSeen": "2026-12-20",
+  "dancingCues": [
+    "outdoor"
+  ],
+  "confidence": 0.7,
+  "matchKey": "plattduetsche-park-restaurant-franklin-square|plattduetsche-park-franklin-square||saturday|tba|live-music|wonderous-stories||2027-02-13",
+  "reviewNotes": "No start time found."
+}

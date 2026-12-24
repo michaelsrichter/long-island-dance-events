@@ -14,13 +14,14 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 15,
-    "kept": 1,
+    "found": 7,
+    "kept": 0,
     "needsReview": 0,
-    "outOfArea": 1
+    "outOfArea": 0
   },
-  "lastScraped": "2026-11-29T18:13:08.074Z",
-  "lastStatus": "ok",
+  "lastMessage": "The adapter found 7 listings but none could be used. The source layout may have changed.",
+  "lastScraped": "2026-12-20T15:31:44.357Z",
+  "lastStatus": "empty",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: North Fork band calendar lists multiple dated brewery, taproom and lodge gigs through October.",
   "url": "https://whoarethoseguys.com/calendar"

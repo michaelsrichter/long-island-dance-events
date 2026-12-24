@@ -9,15 +9,15 @@
   "performerIds": [
     "mike-delguidice"
   ],
-  "price": 45,
+  "price": 49.5,
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "past",
   "sourceId": "live-on-the-porch",
   "sourceUrl": "https://liveontheporch.com/events/",
   "sourceName": "Live On The Porch (Smithtown) - show calendar",
   "sourceRef": "event data on the page 2026-12-23",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-12-20",
   "confidence": 0.9,
   "matchKey": "live-on-the-porch|live-on-the-porch-smithtown||wednesday|19:30|live-music|mike-delguidice||2026-12-23|christmas"
 }

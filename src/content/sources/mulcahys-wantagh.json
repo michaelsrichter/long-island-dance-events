@@ -14,13 +14,14 @@
   "feedUrl": "https://mulcahyslongisland.com/events/?ical=1",
   "focus": "music",
   "lastCounts": {
-    "found": 30,
-    "kept": 26,
+    "found": 0,
+    "kept": 0,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-04T07:16:47.575Z",
-  "lastStatus": "ok",
+  "lastMessage": "https://mulcahyslongisland.com/events/?ical=1 is not a calendar feed (no BEGIN:VCALENDAR). The site may have moved its feed.",
+  "lastScraped": "2026-12-24T17:28:50.543Z",
+  "lastStatus": "error",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it. It is a high-volume Long Island venue with structured future events and clear dance-party listings.",
   "url": "https://mulcahyslongisland.com/concert-events/"

@@ -13,12 +13,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 39,
-    "kept": 9,
+    "found": 34,
+    "kept": 4,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-04T07:17:04.148Z",
+  "lastScraped": "2026-12-24T17:29:06.277Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it. It has many future events and several are clearly dance parties, not just concerts.",

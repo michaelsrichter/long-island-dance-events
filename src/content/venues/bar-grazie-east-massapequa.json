@@ -1,0 +1,11 @@
+{
+  "name": "Bar Grazie",
+  "address": "5074 Sunrise Hwy",
+  "county": "Nassau",
+  "reviewNotes": "Added automatically from Ira's List's calendar. Check the name and address; research the dance floor.",
+  "state": "NY",
+  "town": "East Massapequa",
+  "latitude": 40.677832,
+  "longitude": -73.446416,
+  "coordinatesSource": "U.S. Census Bureau Geocoder"
+}

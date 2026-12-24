@@ -10,13 +10,14 @@
     "radio-active"
   ],
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "radio-active",
   "sourceUrl": "https://radioactiveny.com/",
   "sourceName": "Radio Active - events calendar",
   "sourceRef": "events page 2027-03-20",
   "firstSeen": "2026-10-29",
-  "lastSeen": "2026-11-29",
+  "lastSeen": "2026-12-13",
   "confidence": 0.8,
-  "matchKey": "radio-active|daisys-nashville-lounge-miller-place||saturday|20:00|live-music|radio-active||2027-03-20|st-patricks"
+  "matchKey": "radio-active|daisys-nashville-lounge-miller-place||saturday|20:00|live-music|radio-active||2027-03-20|st-patricks",
+  "reviewNotes": "Hidden automatically because it was not found in the latest radio-active run on 2026-12-20; it may have been cancelled or moved."
 }

@@ -1,0 +1,25 @@
+{
+  "title": "Ballroom and Latin classes at Brumidi Lodge (Sons of Italy)",
+  "summary": "Group class in Ballroom and Latin.",
+  "category": "class-lesson",
+  "danceStyles": [
+    "ballroom",
+    "latin-ballroom"
+  ],
+  "start": "2027-01-09T19:00",
+  "timezone": "America/New_York",
+  "venueId": "brumidi-lodge",
+  "town": "Deer Park",
+  "organizerId": "club-brumidi",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://sonsofitalyli.com/event/western-dance/",
+  "status": "active",
+  "sourceId": "brumidi-lodge-deer-park",
+  "sourceUrl": "https://sonsofitalyli.com/event/western-dance/",
+  "sourceName": "Club Brumidi at Brumidi Lodge (Deer Park) - events",
+  "sourceRef": "event page 2027-01-09",
+  "firstSeen": "2026-12-13",
+  "lastSeen": "2026-12-20",
+  "confidence": 0.8,
+  "matchKey": "brumidi-lodge-deer-park|brumidi-lodge|club-brumidi|saturday|19:00|class-lesson||ballroom+latin-ballroom|2027-01-09"
+}

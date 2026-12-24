@@ -1,0 +1,23 @@
+{
+  "title": "Sanctified at Amityville Music Hall",
+  "summary": "Live music by Sanctified at Amityville Music Hall. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-02-20",
+  "timezone": "America/New_York",
+  "venueId": "amityville-music-hall-amityville",
+  "town": "Amityville",
+  "performerIds": [
+    "sanctified"
+  ],
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "amityville-music-hall",
+  "sourceUrl": "https://amh.live/",
+  "sourceName": "Amityville Music Hall - show list",
+  "sourceRef": "events page 2027-02-20",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-24",
+  "confidence": 0.6,
+  "matchKey": "amityville-music-hall|amityville-music-hall-amityville||saturday|tba|live-music|sanctified||2027-02-20",
+  "reviewNotes": "No start time found."
+}

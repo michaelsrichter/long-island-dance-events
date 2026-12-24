@@ -14,12 +14,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 44,
-    "kept": 8,
+    "found": 40,
+    "kept": 7,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-11-29T18:04:52.669Z",
+  "lastScraped": "2026-12-20T15:23:41.893Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Local band shows page lists multiple Long Island brewery, festival and tavern gigs through November.",

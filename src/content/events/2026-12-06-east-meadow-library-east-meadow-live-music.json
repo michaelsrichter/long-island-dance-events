@@ -8,13 +8,13 @@
   "venueId": "east-meadow-library-east-meadow",
   "town": "East Meadow",
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "past",
   "sourceId": "iraslist",
   "sourceUrl": "https://www.iraslistli.com/",
   "sourceName": "Ira's List calendar",
   "sourceRef": "calendar",
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-06",
   "dancingCues": [
     "library"
   ],
