@@ -14,12 +14,12 @@
   "feedUrl": "https://daisysli.com/events/?ical=1",
   "focus": "music",
   "lastCounts": {
-    "found": 30,
+    "found": 23,
     "kept": 9,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-21T19:58:36.029Z",
+  "lastScraped": "2026-12-24T17:28:29.447Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it. It has many current Long Island events, a feed, and clear dance-floor wording.",

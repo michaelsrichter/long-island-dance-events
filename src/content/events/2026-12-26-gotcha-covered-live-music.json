@@ -1,0 +1,24 @@
+{
+  "title": "Gotcha Covered at Bacaro Italian Tavern",
+  "summary": "Live music by Gotcha Covered at Bacaro Italian Tavern. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-26T18:30",
+  "end": "2026-12-26T21:30",
+  "timezone": "America/New_York",
+  "venueId": "bacaro-italian-tavern-massapequa-park",
+  "town": "Massapequa Park",
+  "performerIds": [
+    "gotcha-covered"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/adb2fbfd-3f24-4518-b5dc-64d661aef7df",
+  "status": "active",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/adb2fbfd-3f24-4518-b5dc-64d661aef7df",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-26",
+  "firstSeen": "2026-12-24",
+  "lastSeen": "2026-12-24",
+  "confidence": 0.9,
+  "matchKey": "webtunes-li|bacaro-italian-tavern-massapequa-park||saturday|18:30|live-music|gotcha-covered||2026-12-26"
+}
