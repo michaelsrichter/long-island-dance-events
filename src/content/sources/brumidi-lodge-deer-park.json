@@ -16,11 +16,11 @@
   "focus": "dance",
   "lastCounts": {
     "found": 7,
-    "kept": 5,
+    "kept": 6,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-20T15:25:43.410Z",
+  "lastScraped": "2026-12-27T16:30:17.064Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it. Club Brumidi lists weekly socials, classes, live-music dances, and closures in plain text.",

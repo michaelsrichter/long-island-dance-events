@@ -20,7 +20,7 @@
     "needsReview": 0,
     "outOfArea": 4
   },
-  "lastScraped": "2026-12-20T15:26:28.939Z",
+  "lastScraped": "2026-12-27T16:31:02.392Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep as a filtered band source. Use a venue allowlist so only dance-friendly LI gigs are imported.",

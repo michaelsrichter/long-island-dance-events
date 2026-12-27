@@ -1,0 +1,22 @@
+{
+  "title": "Holiday Social dance at Huntington Holiday Spectacular",
+  "summary": "An evening of social dancing.",
+  "category": "social-dance",
+  "start": "2026-12-27T17:30",
+  "end": "2026-12-27T18:00",
+  "timezone": "America/New_York",
+  "venueId": "huntington-holiday-spectacular-huntington",
+  "town": "Huntington",
+  "isFree": true,
+  "skillLevel": "all-levels",
+  "infoUrl": "https://huntingtonmatters.com/events/dance-show-fred-astaire-dance-studio-holiday-spectacular-free/?occurrence=2026-12-27",
+  "status": "active",
+  "sourceId": "huntington-matters",
+  "sourceUrl": "https://huntingtonmatters.com/events/dance-show-fred-astaire-dance-studio-holiday-spectacular-free/?occurrence=2026-12-27",
+  "sourceName": "Huntington Matters events",
+  "sourceRef": "event data on the page 2026-12-27",
+  "firstSeen": "2026-12-27",
+  "lastSeen": "2026-12-27",
+  "confidence": 0.85,
+  "matchKey": "huntington-matters|huntington-holiday-spectacular-huntington||sunday|17:30|social-dance|||2026-12-27|holiday"
+}

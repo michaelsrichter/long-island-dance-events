@@ -14,12 +14,12 @@
   "focus": "music",
   "include": "music|jam|band|musical|concert|acoustic|singer|songwriter|jazz|blues|dj|dance|trio|duo|quartet|guitar|piano",
   "lastCounts": {
-    "found": 26,
+    "found": 40,
     "kept": 16,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-20T15:30:39.603Z",
+  "lastScraped": "2026-12-27T16:35:13.997Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Cutchogue winery calendar lists weekly Friday live-music nights into December.",

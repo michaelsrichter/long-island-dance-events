@@ -1,0 +1,27 @@
+{
+  "title": "Beginner Salsa class at Ballet Factory, 97-12 Roosevelt Avenue, Queens, NY 11368, US",
+  "summary": "Group class in Salsa for beginners.",
+  "category": "class-lesson",
+  "danceStyles": [
+    "salsa"
+  ],
+  "start": "2026-12-31T19:00",
+  "end": "2026-12-31T20:00",
+  "timezone": "America/New_York",
+  "recurrence": {
+    "rrule": "FREQ=WEEKLY;BYDAY=TH;UNTIL=20270107"
+  },
+  "venueId": "ballet-factory-97-12-roosevelt-avenue-queens-ny-11368-us",
+  "town": "Roosevelt",
+  "skillLevel": "beginner",
+  "infoUrl": "https://sabaki.dance/event/511542f0-918b-4f6a-ab04-000d97cd861a",
+  "status": "active",
+  "sourceId": "sabaki-dance",
+  "sourceUrl": "https://sabaki.dance/event/511542f0-918b-4f6a-ab04-000d97cd861a",
+  "sourceName": "sabaki.dance (Latin dance aggregator) - city pages",
+  "sourceRef": "pages 2026, 2027",
+  "firstSeen": "2026-12-27",
+  "lastSeen": "2026-12-27",
+  "confidence": 0.9,
+  "matchKey": "sabaki-dance|ballet-factory-97-12-roosevelt-avenue-queens-ny-11368-us||thursday|19:00|class-lesson||salsa|repeat"
+}

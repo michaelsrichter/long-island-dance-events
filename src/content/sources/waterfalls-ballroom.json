@@ -16,12 +16,13 @@
   "include": "danc|ballroom|latin|swing|social",
   "lastCounts": {
     "found": 3,
-    "kept": 1,
+    "kept": 0,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-20T15:31:34.107Z",
-  "lastStatus": "ok",
+  "lastMessage": "The adapter found 3 listings but none could be used. The source layout may have changed.",
+  "lastScraped": "2026-12-27T16:36:09.160Z",
+  "lastStatus": "empty",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep as a low-volume confirmation source; reliable but mostly duplicate.",
   "url": "https://waterfallsapartments.com/event-calendar/"

@@ -14,12 +14,12 @@
   "enabled": true,
   "focus": "dance",
   "lastCounts": {
-    "found": 8,
-    "kept": 3,
+    "found": 6,
+    "kept": 2,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-20T15:30:45.175Z",
+  "lastScraped": "2026-12-27T16:35:19.434Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep it. SDLI has its own dated Tuesday swing schedule with lessons, bands, and venue details.",

@@ -14,12 +14,12 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 5,
+    "found": 6,
     "kept": 1,
     "needsReview": 0,
     "outOfArea": 3
   },
-  "lastScraped": "2026-12-20T15:30:56.064Z",
+  "lastScraped": "2026-12-27T16:35:30.096Z",
   "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep because it has several public LI oldies dates, but many listings are outside LI.",

@@ -1,0 +1,25 @@
+{
+  "title": "East Coast Swing and Lindy Hop social dance with a lesson at Huntington Moose Lodge",
+  "summary": "A group lesson, then open social dancing. Dance styles: East Coast Swing and Lindy Hop.",
+  "category": "lesson-party",
+  "danceStyles": [
+    "east-coast-swing",
+    "lindy-hop"
+  ],
+  "start": "2027-01-26",
+  "timezone": "America/New_York",
+  "venueId": "huntington-moose-lodge",
+  "town": "Greenlawn",
+  "organizerId": "swing-dance-long-island",
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "sdli-events",
+  "sourceUrl": "https://www.sdli.org/index.php/sdli/events/",
+  "sourceName": "Swing Dance Long Island (SDLI) - upcoming events",
+  "sourceRef": "events page 2027-01-26",
+  "firstSeen": "2026-12-27",
+  "lastSeen": "2026-12-27",
+  "confidence": 0.6,
+  "matchKey": "sdli-events|huntington-moose-lodge|swing-dance-long-island|tuesday|tba|lesson-party||east-coast-swing+lindy-hop|2027-01-26",
+  "reviewNotes": "No start time found."
+}

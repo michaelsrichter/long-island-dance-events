@@ -11,7 +11,7 @@
   ],
   "price": 35,
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "live-on-the-porch",
   "sourceUrl": "https://liveontheporch.com/events/",
   "sourceName": "Live On The Porch (Smithtown) - show calendar",
@@ -19,5 +19,6 @@
   "firstSeen": "2026-12-20",
   "lastSeen": "2026-12-20",
   "confidence": 0.9,
-  "matchKey": "live-on-the-porch|live-on-the-porch-smithtown||saturday|20:00|live-music|lovesong||2027-02-27"
+  "matchKey": "live-on-the-porch|live-on-the-porch-smithtown||saturday|20:00|live-music|lovesong||2027-02-27",
+  "reviewNotes": "Hidden automatically because it was not found in the latest live-on-the-porch run on 2026-12-27; it may have been cancelled or moved."
 }
