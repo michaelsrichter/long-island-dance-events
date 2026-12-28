@@ -11,14 +11,13 @@
   "focus": "music",
   "include": "danc|music|concert|band|swing|ballroom|line|salsa|tango|jazz|blues|country|dj|latin|polka|rock|motown|doo.?wop|party",
   "lastCounts": {
-    "found": 0,
-    "kept": 0,
+    "found": 30,
+    "kept": 1,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastMessage": "fetch failed",
-  "lastScraped": "2026-12-24T17:29:47.767Z",
-  "lastStatus": "error",
+  "lastScraped": "2026-12-28T21:12:26.082Z",
+  "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep with filters; feed is easy but only a subset is relevant.",
   "url": "https://ilovebabylon.com/events/"

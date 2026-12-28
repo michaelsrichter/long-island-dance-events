@@ -1,0 +1,25 @@
+{
+  "title": "The Rhythm Method at Bobbique",
+  "summary": "Live music by The Rhythm Method at Bobbique. The dancing score on this page says whether people usually dance. Dance styles: Latin.",
+  "category": "live-music",
+  "danceStyles": [
+    "latin-ballroom"
+  ],
+  "start": "2027-01-04T20:00",
+  "timezone": "America/New_York",
+  "venueId": "bobbique-patchogue",
+  "town": "Patchogue",
+  "performerIds": [
+    "the-rhythm-method"
+  ],
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "bobbique-patchogue",
+  "sourceUrl": "https://www.bobbique.com/upcoming-events/",
+  "sourceName": "BOBBIQUE (Patchogue) - live music calendar",
+  "sourceRef": "events page 2027-01-04",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28",
+  "confidence": 0.8,
+  "matchKey": "bobbique-patchogue|bobbique-patchogue||monday|20:00|live-music|the-rhythm-method|latin-ballroom|2027-01-04"
+}

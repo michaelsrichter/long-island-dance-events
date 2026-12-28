@@ -1,0 +1,27 @@
+{
+  "title": "Live music at Babylon Public Library",
+  "summary": "Live music at Babylon Public Library. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-30T11:00",
+  "end": "2026-12-30T12:30",
+  "timezone": "America/New_York",
+  "venueId": "babylon-public-library-babylon",
+  "town": "Babylon",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://ilovebabylon.com/event/new-years-eve-dance-party-kids-noon-year/",
+  "status": "active",
+  "sourceId": "i-love-babylon",
+  "sourceUrl": "https://ilovebabylon.com/event/new-years-eve-dance-party-kids-noon-year/",
+  "sourceName": "I Love Babylon events",
+  "sourceRef": "calendar feed 2026-12-30",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28",
+  "dancingCues": [
+    "afternoon",
+    "dance-party",
+    "library"
+  ],
+  "confidence": 0.85,
+  "matchKey": "i-love-babylon|babylon-public-library-babylon||wednesday|11:00|live-music|||2026-12-30",
+  "reviewNotes": "New venue was added automatically. Check it."
+}
