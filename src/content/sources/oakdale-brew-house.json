@@ -15,13 +15,12 @@
   "focus": "music",
   "lastCounts": {
     "found": 31,
-    "kept": 0,
+    "kept": 1,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastMessage": "The adapter found 31 listings but none could be used. The source layout may have changed.",
-  "lastScraped": "2026-12-28T21:12:04.574Z",
-  "lastStatus": "empty",
+  "lastScraped": "2026-12-31T18:16:18.499Z",
+  "lastStatus": "ok",
   "rateLimitSeconds": 5,
   "reviewNotes": "Town-by-town search 2026-10-05: Oakdale brewery calendar has live music almost every Friday and Saturday plus music bingo through October.",
   "url": "https://www.oakdalebrewhouse.com/events"

@@ -1,0 +1,21 @@
+{
+  "title": "Live music at Bartini Bar & Lounge",
+  "summary": "Live music at Bartini Bar & Lounge. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-01-15T19:00",
+  "end": "2027-01-15T22:45",
+  "timezone": "America/New_York",
+  "venueId": "bartini-babylon",
+  "town": "Babylon",
+  "price": 5,
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "bartini-babylon",
+  "sourceUrl": "https://www.bartinibabylon.com/event-calendar",
+  "sourceName": "Bartini Bar & Lounge (Babylon) - event calendar",
+  "sourceRef": "events page 2027-01-15",
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "confidence": 0.75,
+  "matchKey": "bartini-babylon|bartini-babylon||friday|19:00|live-music|||2027-01-15"
+}

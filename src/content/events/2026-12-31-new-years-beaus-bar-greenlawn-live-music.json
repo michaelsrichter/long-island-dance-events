@@ -1,0 +1,22 @@
+{
+  "title": "New Year's show with New Years Eve Bash at Beau's Bar",
+  "summary": "Live music by New Years Eve Bash at Beau's Bar. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-31T20:00",
+  "end": "2026-12-31T23:00",
+  "timezone": "America/New_York",
+  "venueId": "beaus-bar-greenlawn",
+  "town": "Greenlawn",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/43f78e4b-3ec6-47ca-9f86-eddb04bc6a0e",
+  "status": "active",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/43f78e4b-3ec6-47ca-9f86-eddb04bc6a0e",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-31",
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "confidence": 0.85,
+  "matchKey": "webtunes-li|beaus-bar-greenlawn||thursday|20:00|live-music|newyearsevebash||2026-12-31|new-years",
+  "reviewNotes": "Band or DJ not researched yet: New Years Eve Bash."
+}
