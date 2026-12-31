@@ -1,0 +1,30 @@
+{
+  "title": "Salsa and Bachata classes at 90 Mill Rd, Freeport, NY 11520-4616, United States",
+  "summary": "Group class in Salsa and Bachata.",
+  "category": "class-lesson",
+  "danceStyles": [
+    "salsa",
+    "bachata"
+  ],
+  "start": "2027-01-09T10:30",
+  "end": "2027-01-09T17:00",
+  "timezone": "America/New_York",
+  "venueId": "90-mill-rd-freeport-ny-11520-4616-united-states-freeport",
+  "town": "Freeport",
+  "price": 70,
+  "skillLevel": "all-levels",
+  "infoUrl": "https://sabaki.dance/event/f2a07d2d-950b-4ff8-8393-e85f69984689",
+  "status": "active",
+  "sourceId": "sabaki-dance",
+  "sourceUrl": "https://sabaki.dance/event/f2a07d2d-950b-4ff8-8393-e85f69984689",
+  "sourceName": "sabaki.dance (Latin dance aggregator) - city pages",
+  "sourceRef": "event data on the page 2027-01-09",
+  "firstSeen": "2026-12-27",
+  "lastSeen": "2026-12-27",
+  "dancingCues": [
+    "afternoon"
+  ],
+  "confidence": 0.9,
+  "matchKey": "sabaki-dance|90-mill-rd-freeport-ny-11520-4616-united-states-freeport||saturday|10:30|class-lesson||bachata+salsa|2027-01-09",
+  "reviewNotes": "New venue was added automatically. Check it."
+}

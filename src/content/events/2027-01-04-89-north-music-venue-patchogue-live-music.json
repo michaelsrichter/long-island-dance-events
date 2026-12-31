@@ -1,0 +1,20 @@
+{
+  "title": "Live music at 89 North Music Venue",
+  "summary": "Live music by live music at 89 North Music Venue in Patchogue. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "live-music",
+  "start": "2027-01-04T19:00",
+  "end": "2027-01-04T22:00",
+  "timezone": "America/New_York",
+  "venueId": "89-north-music-venue-patchogue",
+  "town": "Patchogue",
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-24",
+  "confidence": 0.75,
+  "matchKey": "iraslist|2027-01-04|89-north-music-venue-patchogue|wiggum-for-dead-monday-2027|2027-01-04|special"
+}

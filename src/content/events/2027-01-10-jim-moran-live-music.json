@@ -11,16 +11,17 @@
     "jim-moran"
   ],
   "skillLevel": "all-levels",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "iraslist",
   "sourceUrl": "https://www.iraslistli.com/",
   "sourceName": "Ira's List calendar",
   "sourceRef": "calendar",
   "firstSeen": "2026-11-11",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-13",
   "dancingCues": [
     "jam"
   ],
   "confidence": 0.75,
-  "matchKey": "iraslist|2027-01-10|frogzz-bar-n-grill-yaphank|jim-moran-jam|2027-01-10|special"
+  "matchKey": "iraslist|2027-01-10|frogzz-bar-n-grill-yaphank|jim-moran-jam|2027-01-10|special",
+  "reviewNotes": "Hidden automatically because it was not found in the latest iraslist run on 2026-12-15; it may have been cancelled or moved."
 }

@@ -1,0 +1,24 @@
+{
+  "title": "Andrew Ward at Bacaro Italian Tavern",
+  "summary": "Live music by Andrew Ward at Bacaro Italian Tavern. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-21T17:00",
+  "end": "2026-12-21T20:00",
+  "timezone": "America/New_York",
+  "venueId": "bacaro-italian-tavern-massapequa-park",
+  "town": "Massapequa Park",
+  "performerIds": [
+    "andrew-ward"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/f0a3bf71-8a34-4ec6-abed-8c635c55ad82",
+  "status": "past",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/f0a3bf71-8a34-4ec6-abed-8c635c55ad82",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-21",
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-21",
+  "confidence": 0.9,
+  "matchKey": "webtunes-li|bacaro-italian-tavern-massapequa-park||monday|17:00|live-music|andrew-ward||2026-12-21"
+}

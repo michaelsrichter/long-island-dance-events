@@ -1,0 +1,24 @@
+{
+  "title": "MK-Ultra at Beau's Bar",
+  "summary": "Live music by MK-Ultra at Beau's Bar. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-29T20:00",
+  "end": "2026-12-29T23:00",
+  "timezone": "America/New_York",
+  "venueId": "beaus-bar-greenlawn",
+  "town": "Greenlawn",
+  "performerIds": [
+    "mk-ultra"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://webtunes.com/events/001c1942-35f3-49a2-b375-8bef0bd4897c",
+  "status": "past",
+  "sourceId": "webtunes-li",
+  "sourceUrl": "https://webtunes.com/events/001c1942-35f3-49a2-b375-8bef0bd4897c",
+  "sourceName": "Webtunes - Long Island live music",
+  "sourceRef": "event data on the page 2026-12-29",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28",
+  "confidence": 0.9,
+  "matchKey": "webtunes-li|beaus-bar-greenlawn||tuesday|20:00|live-music|mk-ultra||2026-12-29"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "HEATED DANCE PARTY: The Ultimate Rivalry Night at Mulcahy's",
+  "summary": "A dance party with HEATED DANCE PARTY: The Ultimate Rivalry Night at Mulcahy's in Wantagh. Listed on Ira's List. Times and lineups change, so check with the venue before you go.",
+  "category": "social-dance",
+  "danceStyles": [
+    "freestyle"
+  ],
+  "start": "2027-02-12T20:30",
+  "end": "2027-02-12T23:30",
+  "timezone": "America/New_York",
+  "venueId": "mulcahys-wantagh",
+  "town": "Wantagh",
+  "skillLevel": "all-levels",
+  "status": "active",
+  "sourceId": "iraslist",
+  "sourceUrl": "https://www.iraslistli.com/",
+  "sourceName": "Ira's List calendar",
+  "sourceRef": "calendar",
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-24",
+  "dancingCues": [
+    "dance-party"
+  ],
+  "confidence": 0.7,
+  "matchKey": "iraslist|2027-02-12|mulcahys-wantagh|heated-dance-party-the-ultimate-rivalry|2027-02-12|special",
+  "reviewNotes": "Band or DJ not researched yet: HEATED DANCE PARTY: The Ultimate Rivalry Night."
+}

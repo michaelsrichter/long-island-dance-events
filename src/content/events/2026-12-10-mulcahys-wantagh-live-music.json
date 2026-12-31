@@ -9,7 +9,7 @@
   "town": "Wantagh",
   "skillLevel": "all-levels",
   "infoUrl": "https://mulcahyslongisland.com/event/taking-back-sunday/",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "mulcahys-wantagh",
   "sourceUrl": "https://mulcahyslongisland.com/event/taking-back-sunday/",
   "sourceName": "Mulcahy's (Wantagh) - concerts and dance parties",
@@ -17,5 +17,6 @@
   "firstSeen": "2026-10-04",
   "lastSeen": "2026-12-04",
   "confidence": 0.85,
-  "matchKey": "mulcahys-wantagh|mulcahys-wantagh||thursday|20:00|live-music|||2026-12-10"
+  "matchKey": "mulcahys-wantagh|mulcahys-wantagh||thursday|20:00|live-music|||2026-12-10",
+  "reviewNotes": "Hidden automatically because it was not found in the latest mulcahys-wantagh run on 2026-12-07; it may have been cancelled or moved."
 }

@@ -19,7 +19,7 @@
   "price": 25,
   "skillLevel": "all-levels",
   "infoUrl": "https://sonsofitalyli.com/event/friday-night-dance-with-louis-del-prete/",
-  "status": "active",
+  "status": "hidden",
   "sourceId": "brumidi-lodge-deer-park",
   "sourceUrl": "https://sonsofitalyli.com/event/friday-night-dance-with-louis-del-prete/",
   "sourceName": "Club Brumidi at Brumidi Lodge (Deer Park) - events",
@@ -27,5 +27,6 @@
   "firstSeen": "2026-11-22",
   "lastSeen": "2026-11-29",
   "confidence": 0.8,
-  "matchKey": "brumidi-lodge-deer-park|brumidi-lodge|club-brumidi|friday|19:00|live-music|louis-del-prete|ballroom+hustle+west-coast-swing|2026-12-11"
+  "matchKey": "brumidi-lodge-deer-park|brumidi-lodge|club-brumidi|friday|19:00|live-music|louis-del-prete|ballroom+hustle+west-coast-swing|2026-12-11",
+  "reviewNotes": "Hidden automatically because it was not found in the latest brumidi-lodge-deer-park run on 2026-12-06; it may have been cancelled or moved."
 }

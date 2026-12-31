@@ -1,0 +1,11 @@
+{
+  "name": "Huntington Public Library",
+  "address": "338 Main Street",
+  "county": "Suffolk",
+  "reviewNotes": "Added automatically from Huntington Matters events. Check the name and address; research the dance floor.",
+  "state": "NY",
+  "town": "Huntington",
+  "latitude": 40.870735,
+  "longitude": -73.429918,
+  "coordinatesSource": "U.S. Census Bureau Geocoder"
+}

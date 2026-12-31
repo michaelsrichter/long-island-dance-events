@@ -1,0 +1,24 @@
+{
+  "title": "Sensations at Mulcahy's",
+  "summary": "Live music by Sensations at Mulcahy's. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-02-19T21:00",
+  "end": "2027-02-19T23:30",
+  "timezone": "America/New_York",
+  "venueId": "mulcahys-wantagh",
+  "town": "Wantagh",
+  "performerIds": [
+    "sensations"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://mulcahyslongisland.com/event/sensations/",
+  "status": "active",
+  "sourceId": "mulcahys-wantagh",
+  "sourceUrl": "https://mulcahyslongisland.com/event/sensations/",
+  "sourceName": "Mulcahy's (Wantagh) - concerts and dance parties",
+  "sourceRef": "calendar feed 2027-02-19",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28",
+  "confidence": 0.9,
+  "matchKey": "mulcahys-wantagh|mulcahys-wantagh||friday|21:00|live-music|sensations||2027-02-19"
+}

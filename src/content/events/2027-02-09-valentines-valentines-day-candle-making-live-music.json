@@ -1,0 +1,24 @@
+{
+  "title": "Valentine's show with Valentine's Day Candle Making at Oakdale Brew House",
+  "summary": "Live music by Valentine's Day Candle Making at Oakdale Brew House. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-02-09T18:30",
+  "end": "2027-02-09T20:30",
+  "timezone": "America/New_York",
+  "venueId": "oakdale-brew-house-oakdale",
+  "town": "Oakdale",
+  "performerIds": [
+    "valentines-day-candle-making"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://www.oakdalebrewhouse.com/events/2027/2/9/valentines-candle-making",
+  "status": "active",
+  "sourceId": "oakdale-brew-house",
+  "sourceUrl": "https://www.oakdalebrewhouse.com/events/2027/2/9/valentines-candle-making",
+  "sourceName": "Oakdale Brew House (Oakdale) - live music calendar",
+  "sourceRef": "events page 2027-02-09",
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "confidence": 0.8,
+  "matchKey": "oakdale-brew-house|oakdale-brew-house-oakdale||tuesday|18:30|live-music|valentines-day-candle-making||2027-02-09|valentines"
+}

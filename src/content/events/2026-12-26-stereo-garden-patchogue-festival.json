@@ -1,0 +1,24 @@
+{
+  "title": "Festival at Stereo Garden",
+  "summary": "A larger event with live music at Stereo Garden.",
+  "category": "festival",
+  "start": "2026-12-26",
+  "timezone": "America/New_York",
+  "venueId": "stereo-garden-patchogue",
+  "town": "Patchogue",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://www.stereogardenli.com/stereo-garden-li-events/2025/10/5/life-of-agony-jasta-rollin-coffin-ft-tim-williams-of-vod-xfe2a-c2wl5-ksdrb-6b67d-aaa4w-p55fz-d7586-wtkwb-7w3ze-stm4a-7w83k-2bdfa-y8hl3-xnkgx-pbbt7-nzsgd",
+  "status": "hidden",
+  "sourceId": "stereo-garden-patchogue",
+  "sourceUrl": "https://www.stereogardenli.com/stereo-garden-li-events/2025/10/5/life-of-agony-jasta-rollin-coffin-ft-tim-williams-of-vod-xfe2a-c2wl5-ksdrb-6b67d-aaa4w-p55fz-d7586-wtkwb-7w3ze-stm4a-7w83k-2bdfa-y8hl3-xnkgx-pbbt7-nzsgd",
+  "sourceName": "Stereo Garden (Patchogue) - concerts and dance parties",
+  "sourceRef": "events page 2026-12-26",
+  "firstSeen": "2026-12-24",
+  "lastSeen": "2026-12-24",
+  "dancingCues": [
+    "festival"
+  ],
+  "confidence": 0.55,
+  "matchKey": "stereo-garden-patchogue|stereo-garden-patchogue||saturday|tba|festival|||2026-12-26",
+  "reviewNotes": "No start time found. Hidden automatically because its confidence score (0.55) is below the 0.60 publishing threshold."
+}

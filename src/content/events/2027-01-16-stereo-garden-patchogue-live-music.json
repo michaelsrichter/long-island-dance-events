@@ -1,0 +1,24 @@
+{
+  "title": "Live music at Stereo Garden",
+  "summary": "Live music at Stereo Garden. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-01-16T16:30",
+  "end": "2027-01-16T23:00",
+  "timezone": "America/New_York",
+  "venueId": "stereo-garden-patchogue",
+  "town": "Patchogue",
+  "skillLevel": "all-levels",
+  "infoUrl": "https://www.stereogardenli.com/stereo-garden-li-events/2025/10/5/life-of-agony-jasta-rollin-coffin-ft-tim-williams-of-vod-xfe2a-c2wl5-ksdrb-6b67d-aaa4w-p55fz-d7586-wtkwb-7w3ze-stm4a-7w83k-2bdfa-y8hl3-xnkgx-pbbt7-n6e2w",
+  "status": "active",
+  "sourceId": "stereo-garden-patchogue",
+  "sourceUrl": "https://www.stereogardenli.com/stereo-garden-li-events/2025/10/5/life-of-agony-jasta-rollin-coffin-ft-tim-williams-of-vod-xfe2a-c2wl5-ksdrb-6b67d-aaa4w-p55fz-d7586-wtkwb-7w3ze-stm4a-7w83k-2bdfa-y8hl3-xnkgx-pbbt7-n6e2w",
+  "sourceName": "Stereo Garden (Patchogue) - concerts and dance parties",
+  "sourceRef": "events page 2027-01-16",
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "dancingCues": [
+    "afternoon"
+  ],
+  "confidence": 0.75,
+  "matchKey": "stereo-garden-patchogue|stereo-garden-patchogue||saturday|16:30|live-music|||2027-01-16"
+}

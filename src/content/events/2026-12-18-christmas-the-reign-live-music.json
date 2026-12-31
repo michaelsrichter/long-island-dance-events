@@ -1,0 +1,22 @@
+{
+  "title": "Christmas show with The Reign at Bartini Bar & Lounge",
+  "summary": "Live music by The Reign at Bartini Bar & Lounge. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-18T21:00",
+  "timezone": "America/New_York",
+  "venueId": "bartini-babylon",
+  "town": "Babylon",
+  "performerIds": [
+    "the-reign"
+  ],
+  "skillLevel": "all-levels",
+  "status": "past",
+  "sourceId": "bartini-babylon",
+  "sourceUrl": "https://www.bartinibabylon.com/event-calendar",
+  "sourceName": "Bartini Bar & Lounge (Babylon) - event calendar",
+  "sourceRef": "events page 2026-12-18",
+  "firstSeen": "2026-12-17",
+  "lastSeen": "2026-12-17",
+  "confidence": 0.8,
+  "matchKey": "bartini-babylon|bartini-babylon||friday|21:00|live-music|the-reign||2026-12-18|christmas"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Sarah Gross & The Killjoys at People’s Pub",
+  "summary": "Live music by Sarah Gross & The Killjoys at People’s Pub. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2026-12-20T18:00",
+  "end": "2026-12-20T22:00",
+  "timezone": "America/New_York",
+  "venueId": "peoples-pub-bayport",
+  "town": "Bayport",
+  "performerIds": [
+    "sarah-gross-and-the-killjoys"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://www.theragtimes.net/event/sarah-gross-the-killjoys-at-peoples-pub-li/",
+  "status": "past",
+  "sourceId": "the-rag-times-patchogue",
+  "sourceUrl": "https://www.theragtimes.net/event/sarah-gross-the-killjoys-at-peoples-pub-li/",
+  "sourceName": "The Rag Times - live music calendar",
+  "sourceRef": "calendar feed 2026-12-20",
+  "firstSeen": "2026-12-20",
+  "lastSeen": "2026-12-20",
+  "confidence": 0.9,
+  "matchKey": "the-rag-times-patchogue|peoples-pub-bayport||sunday|18:00|live-music|sarah-gross-and-the-killjoys||2026-12-20"
+}

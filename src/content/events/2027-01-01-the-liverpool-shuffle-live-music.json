@@ -1,0 +1,24 @@
+{
+  "title": "The Liverpool Shuffle at Garden Grill",
+  "summary": "Live music by The Liverpool Shuffle at Garden Grill. The dancing score on this page says whether people usually dance.",
+  "category": "live-music",
+  "start": "2027-01-01",
+  "timezone": "America/New_York",
+  "venueId": "garden-grill-smithtown",
+  "town": "Smithtown",
+  "performerIds": [
+    "the-liverpool-shuffle"
+  ],
+  "skillLevel": "all-levels",
+  "infoUrl": "https://www.theliverpoolshuffle.com/calendar/rubber-soul-the-garden-grill",
+  "status": "active",
+  "sourceId": "the-liverpool-shuffle",
+  "sourceUrl": "https://www.theliverpoolshuffle.com/calendar/rubber-soul-the-garden-grill",
+  "sourceName": "The Liverpool Shuffle - live music calendar",
+  "sourceRef": "events page 2027-01-01",
+  "firstSeen": "2026-12-27",
+  "lastSeen": "2026-12-27",
+  "confidence": 0.6,
+  "matchKey": "the-liverpool-shuffle|garden-grill-smithtown||friday|tba|live-music|the-liverpool-shuffle||2027-01-01",
+  "reviewNotes": "No start time found."
+}

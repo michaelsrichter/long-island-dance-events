@@ -13,13 +13,14 @@
   "enabled": true,
   "focus": "music",
   "lastCounts": {
-    "found": 71,
-    "kept": 36,
+    "found": 61,
+    "kept": 32,
     "needsReview": 0,
     "outOfArea": 0
   },
-  "lastScraped": "2026-12-04T07:16:06.863Z",
-  "lastStatus": "ok",
+  "lastMessage": "Use a repeat rule such as FREQ=WEEKLY;BYDAY=TU;UNTIL=20261027 or FREQ=MONTHLY;BYDAY=1FR,3FR. Supported parts: FREQ (WEEKLY or MONTHLY), INTERVAL, BYDAY, UNTIL, COUNT.",
+  "lastScraped": "2026-12-31T18:15:35.770Z",
+  "lastStatus": "error",
   "rateLimitSeconds": 5,
   "reviewNotes": "Catalog check 2026-10-03: Keep only if the site wants broader live music. It is a concert source, not a social-dance source.",
   "url": "https://amh.live/"
